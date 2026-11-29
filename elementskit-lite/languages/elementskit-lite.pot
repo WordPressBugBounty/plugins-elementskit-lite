@@ -2,9 +2,9 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ElementsKit Lite 4.2.0\n"
+"Project-Id-Version: ElementsKit Lite 4.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/elementskit-lite\n"
-"POT-Creation-Date: 2026-11-17 06:19:02+00:00\n"
+"POT-Creation-Date: 2026-11-29 08:57:58+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -191,36 +191,36 @@ msgstr ""
 msgid "Please tell us why..."
 msgstr ""
 
-#: elementskit-lite.php:362
+#: elementskit-lite.php:363
 msgid "Activate Elementor"
 msgstr ""
 
-#: elementskit-lite.php:365
+#: elementskit-lite.php:366
 msgid "Install Elementor"
 msgstr ""
 
-#: elementskit-lite.php:372
+#: elementskit-lite.php:373
 msgid "ElementsKit requires Elementor version"
 msgstr ""
 
-#: elementskit-lite.php:374
+#: elementskit-lite.php:375
 msgid "which is currently NOT RUNNING."
 msgstr ""
 
-#: elementskit-lite.php:392
+#: elementskit-lite.php:393
 msgid "ElementsKit requires PHP version"
 msgstr ""
 
-#: elementskit-lite.php:394
+#: elementskit-lite.php:395
 msgid "which is currently NOT RUNNING on this server."
 msgstr ""
 
-#: elementskit-lite.php:421 libs/framework/attr.php:77
+#: elementskit-lite.php:422 libs/framework/attr.php:77
 #: libs/framework/views/onboard-steps/step-05.php:25 mcp/abilities.php:64
 msgid "ElementsKit"
 msgstr ""
 
-#: elementskit-lite.php:429
+#: elementskit-lite.php:430
 msgid "ElementsKit Header Footer"
 msgstr ""
 
@@ -442,7 +442,7 @@ msgstr ""
 
 #: libs/forms/pages/template.php:394
 #: libs/framework/views/layout-settings.php:39 libs/pro-label/views/modal.php:9
-#: plugin.php:193
+#: plugin.php:196
 msgid "Go Premium"
 msgstr ""
 
@@ -748,7 +748,7 @@ msgid ""
 "Gutenberg."
 msgstr ""
 
-#: libs/framework/views/onboard-steps/step-03.php:87 plugin.php:264
+#: libs/framework/views/onboard-steps/step-03.php:87 plugin.php:267
 msgid "Design popups that convert, right in your WordPress dashboard."
 msgstr ""
 
@@ -766,7 +766,7 @@ msgid ""
 "coding."
 msgstr ""
 
-#: libs/framework/views/onboard-steps/step-03.php:155 plugin.php:243
+#: libs/framework/views/onboard-steps/step-03.php:155 plugin.php:246
 msgid "Manage appointments, agents, payments, and calendars from one dashboard."
 msgstr ""
 
@@ -939,7 +939,7 @@ msgstr ""
 msgid "Get started"
 msgstr ""
 
-#: libs/framework/views/settings-sections/dashboard.php:26 plugin.php:159
+#: libs/framework/views/settings-sections/dashboard.php:26 plugin.php:162
 msgid "Video Tutorials"
 msgstr ""
 
@@ -1448,7 +1448,7 @@ msgstr ""
 msgid "Blog"
 msgstr ""
 
-#: libs/stories/views/template.php:145 plugin.php:189
+#: libs/stories/views/template.php:145 plugin.php:192
 msgid "Facebook Community"
 msgstr ""
 
@@ -1886,12 +1886,12 @@ msgstr ""
 msgid "Loading"
 msgstr ""
 
-#: modules/controls/widget-area-utils.php:31
-#: modules/controls/widget-area-utils.php:107
+#: modules/controls/widget-area-utils.php:61
+#: modules/controls/widget-area-utils.php:180
 msgid "Click on the Edit Content button to edit/add the content."
 msgstr ""
 
-#: modules/controls/widget-area-utils.php:64
+#: modules/controls/widget-area-utils.php:147
 msgid "Edit Content"
 msgstr ""
 
@@ -1904,116 +1904,119 @@ msgid "ElementsKit Paste"
 msgstr ""
 
 #: modules/dynamic-content/cpt-api.php:17
+#: modules/layout-manager/library-source.php:669
 msgid "You must be logged in."
 msgstr ""
 
-#: modules/dynamic-content/cpt-api.php:24
-msgid "You are not allowed to access this page."
+#: modules/dynamic-content/cpt-api.php:28
+msgid ""
+"Your user role can not edit this content. Please ask an Editor or "
+"Administrator."
 msgstr ""
 
-#: modules/dynamic-content/cpt-api.php:72
+#: modules/dynamic-content/cpt-api.php:76
 msgid "You are not allowed to edit this content."
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:19 modules/dynamic-content/cpt.php:20
-#: modules/dynamic-content/cpt.php:52
+#: modules/dynamic-content/cpt.php:43 modules/dynamic-content/cpt.php:44
+#: modules/dynamic-content/cpt.php:76
 msgid "ElementsKit item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:21
+#: modules/dynamic-content/cpt.php:45
 msgid "Item Archives"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:22
+#: modules/dynamic-content/cpt.php:46
 msgid "Item Attributes"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:23
+#: modules/dynamic-content/cpt.php:47
 msgid "Parent Item:"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:24
+#: modules/dynamic-content/cpt.php:48
 msgid "All Items"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:25
+#: modules/dynamic-content/cpt.php:49
 msgid "Add New Item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:26 modules/header-footer/cpt.php:22
+#: modules/dynamic-content/cpt.php:50 modules/header-footer/cpt.php:22
 #: modules/widget-builder/cpt.php:21
 msgid "Add New"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:27
+#: modules/dynamic-content/cpt.php:51
 msgid "New Item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:28
+#: modules/dynamic-content/cpt.php:52
 msgid "Edit Item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:29
+#: modules/dynamic-content/cpt.php:53
 msgid "Update Item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:30
+#: modules/dynamic-content/cpt.php:54
 msgid "View Item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:31
+#: modules/dynamic-content/cpt.php:55
 msgid "View Items"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:32
+#: modules/dynamic-content/cpt.php:56
 msgid "Search Item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:33
+#: modules/dynamic-content/cpt.php:57
 msgid "Not found"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:34
+#: modules/dynamic-content/cpt.php:58
 msgid "Not found in Trash"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:35 widgets/blog-posts/blog-posts.php:1131
+#: modules/dynamic-content/cpt.php:59 widgets/blog-posts/blog-posts.php:1131
 msgid "Featured Image"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:36
+#: modules/dynamic-content/cpt.php:60
 msgid "Set featured image"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:37
+#: modules/dynamic-content/cpt.php:61
 msgid "Remove featured image"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:38
+#: modules/dynamic-content/cpt.php:62
 msgid "Use as featured image"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:39
+#: modules/dynamic-content/cpt.php:63
 msgid "Insert into item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:40
+#: modules/dynamic-content/cpt.php:64
 msgid "Uploaded to this item"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:41
+#: modules/dynamic-content/cpt.php:65
 msgid "Items list"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:42
+#: modules/dynamic-content/cpt.php:66
 msgid "Items list navigation"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:43
+#: modules/dynamic-content/cpt.php:67
 msgid "Filter items list"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:53
+#: modules/dynamic-content/cpt.php:77
 msgid "elementskit_content"
 msgstr ""
 
@@ -2189,12 +2192,21 @@ msgstr ""
 msgid "You do not have permission to access this resource"
 msgstr ""
 
-#: modules/layout-manager/library-source.php:16
+#: modules/layout-manager/library-source.php:47
 msgid "ElementsKit Layout Manager"
 msgstr ""
 
-#: modules/layout-manager/library-source.php:82
+#: modules/layout-manager/library-source.php:109
+#. translators: %d: HTTP response code.
+msgid "Template API request failed with status code %d."
+msgstr ""
+
+#: modules/layout-manager/library-source.php:142
 msgid "Template does not have any content"
+msgstr ""
+
+#: modules/layout-manager/library-source.php:676
+msgid "You are not allowed to access this page."
 msgstr ""
 
 #: modules/megamenu/api.php:59
@@ -2740,53 +2752,53 @@ msgstr ""
 msgid "You are not allowed to perform this action."
 msgstr ""
 
-#: plugin.php:151
+#: plugin.php:154
 msgid "Join the Community"
 msgstr ""
 
-#: plugin.php:153
+#: plugin.php:156
 msgid ""
 "Join our Facebook group to get 20% discount coupon on premium products. "
 "Follow us to get more exciting offers."
 msgstr ""
 
-#: plugin.php:161
+#: plugin.php:164
 msgid ""
 "Learn the step by step process for developing your site easily from video "
 "tutorials."
 msgstr ""
 
-#: plugin.php:167
+#: plugin.php:170
 msgid "Request a feature"
 msgstr ""
 
-#: plugin.php:169
+#: plugin.php:172
 msgid "Have any special feature in mind? Let us know through the feature request."
 msgstr ""
 
-#: plugin.php:175 plugin.php:188
+#: plugin.php:178 plugin.php:191
 msgid "Documentation"
 msgstr ""
 
-#: plugin.php:177
+#: plugin.php:180
 msgid ""
 "Detailed documentation to help you understand the functionality of each "
 "feature."
 msgstr ""
 
-#: plugin.php:183
+#: plugin.php:186
 msgid "Public Roadmap"
 msgstr ""
 
-#: plugin.php:185
+#: plugin.php:188
 msgid "Check our upcoming new features, detailed development stories and tasks"
 msgstr ""
 
-#: plugin.php:190
+#: plugin.php:193
 msgid "Rate the plugin ★★★★★"
 msgstr ""
 
-#: plugin.php:191 widgets/button/button.php:93
+#: plugin.php:194 widgets/button/button.php:93
 #: widgets/client-logo/client-logo.php:202 widgets/funfact/funfact.php:276
 #: widgets/icon-box/icon-box.php:344
 #: widgets/image-comparison/image-comparison.php:147
@@ -2795,119 +2807,119 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: plugin.php:214
+#: plugin.php:217
 msgid "Our Plugins"
 msgstr ""
 
-#: plugin.php:217
+#: plugin.php:220
 msgid "Take Your WordPress Website To Next Level!"
 msgstr ""
 
-#: plugin.php:220
+#: plugin.php:223
 msgid ""
 "Our diverse range of plugins has every solution for WordPress, Gutenberg, "
 "Elementor, and WooCommerce."
 msgstr ""
 
-#: plugin.php:226
+#: plugin.php:229
 msgid "GutenKit"
 msgstr ""
 
-#: plugin.php:229
+#: plugin.php:232
 msgid ""
 "Gutenberg blocks, patterns, and templates that extend the page-building "
 "experience using the WordPress block editor."
 msgstr ""
 
-#: plugin.php:233
+#: plugin.php:236
 msgid "Dynamic CPT Fields Engine"
 msgstr ""
 
-#: plugin.php:236
+#: plugin.php:239
 msgid ""
 "Build custom post types, fields, taxonomies, and dynamic frontend layouts "
 "for WordPress, with zero coding and full AI-generated schema."
 msgstr ""
 
-#: plugin.php:240
+#: plugin.php:243
 msgid "Rox Appointment Booking"
 msgstr ""
 
-#: plugin.php:247
+#: plugin.php:250
 msgid "MetForm"
 msgstr ""
 
-#: plugin.php:250
+#: plugin.php:253
 msgid ""
 "Drag & drop form builder for Elementor to create contact forms, multi-step "
 "forms, and more — smoother, faster, and better!"
 msgstr ""
 
-#: plugin.php:254
+#: plugin.php:257
 msgid "ShopEngine"
 msgstr ""
 
-#: plugin.php:257
+#: plugin.php:260
 msgid ""
 "Complete WooCommerce solution for Elementor to fully customize any pages "
 "including cart, checkout, shop page, and so on."
 msgstr ""
 
-#: plugin.php:261
+#: plugin.php:264
 msgid "PopupKit"
 msgstr ""
 
-#: plugin.php:268
+#: plugin.php:271
 msgid "TableKit"
 msgstr ""
 
-#: plugin.php:271
+#: plugin.php:274
 msgid ""
 "Fully Customizable. Multi-Media Integration. Synch Any Data Files. All "
 "Within Block Editor."
 msgstr ""
 
-#: plugin.php:275
+#: plugin.php:278
 msgid "GetGenie AI"
 msgstr ""
 
-#: plugin.php:278
+#: plugin.php:281
 msgid ""
 "Your personal AI assistant for content and SEO. Write content that ranks on "
 "Google with NLP keywords and SERP analysis data."
 msgstr ""
 
-#: plugin.php:282
+#: plugin.php:285
 msgid "EmailKit"
 msgstr ""
 
-#: plugin.php:285
+#: plugin.php:288
 msgid ""
 "Advanced email customizer for WooCommerce and WordPress. Build, customize, "
 "and send emails from WordPress to boost your sales!"
 msgstr ""
 
-#: plugin.php:289
+#: plugin.php:292
 msgid "WP Social"
 msgstr ""
 
-#: plugin.php:292
+#: plugin.php:295
 msgid ""
 "Add social share, login, and engagement counter — unified solution for all "
 "social media with tons of different styles for your website."
 msgstr ""
 
-#: plugin.php:296
+#: plugin.php:299
 msgid "Blocks for ShopEngine"
 msgstr ""
 
-#: plugin.php:299
+#: plugin.php:302
 msgid ""
 "All in one WooCommerce solution for Gutenberg! Build your WooCommerce pages "
 "in a block editor with full customization."
 msgstr ""
 
-#: plugin.php:420
+#: plugin.php:423
 msgid "Disabled"
 msgstr ""
 
@@ -9110,12 +9122,12 @@ msgstr ""
 msgid "https://wpmet.com/"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:17
+#: modules/dynamic-content/cpt.php:41
 msgctxt "Post Type General Name"
 msgid "ElementsKit items"
 msgstr ""
 
-#: modules/dynamic-content/cpt.php:18
+#: modules/dynamic-content/cpt.php:42
 msgctxt "Post Type Singular Name"
 msgid "ElementsKit item"
 msgstr ""

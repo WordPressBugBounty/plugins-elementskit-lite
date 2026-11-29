@@ -41,6 +41,9 @@ class Plugin {
 		// migrate old settings db to new format.
 		new Compatibility\Data_Migration\Settings_Db();
 
+		// fill empty Widget Area values saved by older versions.
+		new Compatibility\Data_Migration\Widget_Area_Values();
+
 		// compatibility for element manager.
 		new Compatibility\Element_Manager\Init();
 

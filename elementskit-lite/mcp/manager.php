@@ -87,7 +87,7 @@ class Manager {
 		$printed = true;
 
 		$config = [
-			'restUrl'  => esc_url_raw( get_rest_url( null, Rest_Proxy::NAMESPACE . Rest_Proxy::ROUTE ) ),
+			'restUrl'  => esc_url_raw( get_rest_url( null, Rest_Proxy::REST_NAMESPACE . Rest_Proxy::ROUTE ) ),
 			'nonce'    => wp_create_nonce( 'wp_rest' ),
 			'adminUrl' => esc_url_raw( admin_url() ),
 		];

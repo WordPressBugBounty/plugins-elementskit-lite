@@ -18,7 +18,7 @@ defined( 'ABSPATH' ) || exit;
  */
 class Rest_Proxy {
 
-	const NAMESPACE = 'elementskit/v1';
+	const REST_NAMESPACE = 'elementskit/v1';
 	const ROUTE     = '/mcp-proxy';
 
 	/**
@@ -53,7 +53,7 @@ class Rest_Proxy {
 
 	public function register_routes() {
 		register_rest_route(
-			self::NAMESPACE,
+			self::REST_NAMESPACE,
 			self::ROUTE,
 			[
 				'methods'             => \WP_REST_Server::CREATABLE,

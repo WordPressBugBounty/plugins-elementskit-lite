@@ -468,22 +468,24 @@ if ( ! empty( $contact_forms ) && ! is_wp_error( $contact_forms ) ) {
 	}
 
 	/**
-	* Get a page/post by slug (new method).
-	*
-	* @since 3.6.1
-	*
-	* @param string $slug      Post slug.
-	* @param string $post_type Post type. Default 'page'.
-	* @return WP_Post|null     WP_Post object if found, null otherwise.
-	*/
-	public static function get_page_by_title( $slug, $post_type = 'page' ) {
+	 * Get a page/post by slug.
+	 *
+	 * @since 3.6.1
+	 *
+	 * @param string       $slug        Post slug.
+	 * @param string       $post_type   Post type. Default 'page'.
+	 * @param string|array $post_status Post status. Default 'publish'.
+	 *
+	 * @return WP_Post|null WP_Post object if found, null otherwise.
+	 */
+	public static function get_page_by_slug( $slug, $post_type = 'page', $post_status = 'publish' ) {
 		$posts = get_posts(
 			[
-				'name' => $slug,
-				'post_type' => $post_type,
-				'post_status' => 'publish',
-				'numberposts' => 1,
-				'no_found_rows' => true,
+				'name'                => sanitize_title( $slug ),
+				'post_type'           => $post_type,
+				'post_status'         => $post_status,
+				'numberposts'         => 1,
+				'no_found_rows'       => true,
 				'ignore_sticky_posts' => true,
 			]
 		);
@@ -493,6 +495,21 @@ if ( ! empty( $contact_forms ) && ! is_wp_error( $contact_forms ) ) {
 		}
 
 		return null;
+	}
+
+	/**
+	 * Backward-compatible alias for slug-based post lookup.
+	 *
+	 * @since 3.6.1
+	 *
+	 * @param string       $slug        Post slug.
+	 * @param string       $post_type   Post type. Default 'page'.
+	 * @param string|array $post_status Post status. Default 'publish'.
+	 *
+	 * @return WP_Post|null WP_Post object if found, null otherwise.
+	 */
+	public static function get_page_by_title( $slug, $post_type = 'page', $post_status = 'publish' ) {
+		return self::get_page_by_slug( $slug, $post_type, $post_status );
 	}
 
 	/**

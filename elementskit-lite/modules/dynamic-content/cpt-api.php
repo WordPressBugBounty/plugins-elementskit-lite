@@ -19,18 +19,22 @@ class ElementsKit_Cpt_Api extends Core\Handler_Api {
 			);
 		}
 
-		if ( ! current_user_can( 'edit_posts' ) ) {
-			wp_die(
-				esc_html__( 'You are not allowed to access this page.', 'elementskit-lite' ),
-				403
+		// Elementor only opens this post type for roles that can edit it (it uses page
+		// capabilities, so not Authors or Contributors). Stop here rather than create a post
+		// the user could never open, and that the next click would create again.
+		if ( ! current_user_can( get_post_type_object( 'elementskit_content' )->cap->edit_posts ) ) {
+			return new \WP_Error(
+				'ekit_content_not_allowed',
+				esc_html__( 'Your user role can not edit this content. Please ask an Editor or Administrator.', 'elementskit-lite' ),
+				array( 'status' => 403 )
 			);
 		}
 
-		$content_key        = sanitize_key( $this->request['key'] );
+		$content_key       = sanitize_key( $this->request['key'] );
 		$content_type       = sanitize_key( $this->request['type'] );
 		$builder_post_title = 'dynamic-content-' . $content_type . '-' . $content_key;
 
-		$builder_post_slug = Utils::get_page_by_title( $builder_post_title, 'elementskit_content' );
+		$builder_post_slug = Utils::get_page_by_slug( $builder_post_title, 'elementskit_content', 'any' );
 
 		if ( is_null( $builder_post_slug ) ) {
 
@@ -112,5 +116,6 @@ class ElementsKit_Cpt_Api extends Core\Handler_Api {
 
 		return $builder_post_id;
 	}
+
 }
 new ElementsKit_Cpt_Api();

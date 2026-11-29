@@ -7,8 +7,32 @@ class Cpt {
 
 	public function __construct() {
 		$this->post_type();
+		add_filter( 'wp_insert_post_data', array( $this, 'keep_content_slug' ), 10, 1 );
 		register_deactivation_hook( __FILE__, 'flush_rewrite_rules' );
-		register_activation_hook( __FILE__, array( $this, 'flush_rewrites' ) );   
+		register_activation_hook( __FILE__, array( $this, 'flush_rewrites' ) );
+	}
+
+	/**
+	 * Keep the slug of a content post that is pending review.
+	 *
+	 * WordPress empties the slug when a contributor saves a pending post, but content is
+	 * found by slug: without it the post can never be reopened and every "Edit Content"
+	 * would create another one. The slug only ever derives from the post's own title.
+	 *
+	 * @param array $data Slashed post data about to be saved.
+	 * @return array
+	 */
+	public function keep_content_slug( $data ) {
+		if (
+			isset( $data['post_type'], $data['post_title'] )
+			&& 'elementskit_content' === $data['post_type']
+			&& empty( $data['post_name'] )
+			&& 0 === strpos( $data['post_title'], 'dynamic-content-' )
+		) {
+			$data['post_name'] = sanitize_title( wp_unslash( $data['post_title'] ) );
+		}
+
+		return $data;
 	}
 
 	public function post_type() {

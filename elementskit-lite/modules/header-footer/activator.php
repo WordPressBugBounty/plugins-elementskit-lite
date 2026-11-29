@@ -117,7 +117,12 @@ class Activator {
 	}
 
 	public static function template_ids() {
-		$cached = wp_cache_get( 'elementskit_template_ids' );
+		// The result depends on the current request (admin or front end, language),
+		// so it must never survive it. A non-persistent group keeps Redis/Memcached
+		// from storing it, while still sharing it between Lite and Pro.
+		wp_cache_add_non_persistent_groups( 'elementskit_runtime' );
+
+		$cached = wp_cache_get( 'elementskit_template_ids', 'elementskit_runtime' );
 		if ( false !== $cached ) {
 			return $cached;
 		}
@@ -138,7 +143,7 @@ class Activator {
 			\ElementsKit_Lite\Utils::render_elementor_content_css( $instance->footer_template );
 		}
 
-		wp_cache_set( 'elementskit_template_ids', $ids );
+		wp_cache_set( 'elementskit_template_ids', $ids, 'elementskit_runtime' );
 		return $ids;
 	}
 

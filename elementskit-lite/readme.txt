@@ -4,7 +4,7 @@ Tags: Elementor addons, mega menu builder,  header footer builder, elementor add
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 4.2.0
+Stable tag: 4.3.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -359,6 +359,21 @@ ElementsKit is brought to you by Wpmet, a name trusted by 1,000,000+ satisfied u
 Visit  [wpmet](https://wpmet.com/?utm_source=org&utm_medium=readme) for essential WordPress [Tutorials, Tips & Tricks](https://wpmet.com/blog)!
 
 == Changelog ==
+= ElementsKit Elementor Addons Version: 4.3.0 (2026-11-29) =
+* Improved: PHP 8.2–8.6 compatibility.
+* Improved: Automatically update older pages to preserve saved Advanced widget and Widget Area content.
+* Improved: Editors without permission now see a clear message instead of an empty content editor.
+* Fixed: Advanced widget content now appears in the editor right after editing, without reloading the editor.
+* Fixed: Advanced Toggle content is kept when switching between the nav-tab and switch styles.
+* Fixed: The "Edit Content" button now shows immediately after importing a layout from the library.
+* Fixed: Layout import no longer skips the content of some Tab, Accordion, Toggle and Slider items.
+* Fixed: Tabs placed inside another Advanced widget now keep their content on layout import.
+* Fixed: Content of a deleted item no longer appears on another item after import.
+* Fixed: A duplicated widget no longer changes the original widget when its empty item is edited.
+* Fixed: Imports by a Contributor no longer create content that can not be found again.
+* Fixed: Stale header/footer template ID caching across requests.
+* Security: The public Advanced widget content request now only returns Advanced widget content.
+
 = ElementsKit Elementor Addons Version: 4.2.0 (2026-11-17) =
 * Added: Popup Z-Index control and responsive Top Offset and Horizontal Offset controls for the Video widget popup Close Button.
 * Fixed: Video widget playback now plays only the selected widget's video without starting other videos on the page.
