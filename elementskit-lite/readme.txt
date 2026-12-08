@@ -2,9 +2,9 @@
 Contributors: Roxnor, Ataurr, aion11
 Tags: Elementor addons, mega menu builder,  header footer builder, elementor addon, elementor widgets
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.3.0
+Stable tag: 4.4.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -16,7 +16,7 @@ Join millions who empower their websites with ElementsKit Elementor Addons. Get 
 
 The ultimate addons for [Elementor](https://wordpress.org/plugins/elementor/), ElementsKit is the comprehensive Elementor page builder plugin, 100+ Elementor Widgets, **20+** modules, & ever-growing Elementor template library.
 
-This popular Elementor addons expands your capabilities with an easy drag-and-drop interface, featuring a **header-footer builder, mega menu builder**, and **custom widget builder**.
+This popular Elementor addon expands your capabilities with an easy drag-and-drop interface, featuring a **header footer builder, mega menu builder** and a **custom widget builder**.
 
 Besides exclusive design elements & templates, this page builder plugin offers copy-paste across domains, conditional content visibility, and advanced Elementor widgets for content, forms, posts, charts, parallax and WooCommerce for building Elementor sites.
 
@@ -63,14 +63,14 @@ https://www.youtube.com/watch?v=VhBl3dHT5SY
 
 ⭐ Expert support team available **24/7**
 
-⭐ Build with  the same Elementor interface
+⭐ Build with the same Elementor interface
 
 ⭐ Packed with **attractive animation** effects
 
 
-### Extensive ElementsKit Templates for Elementor
+### Free WordPress Templates for Elementor Page Builder
 
-ElementsKit is a popular Elementor addon among millions of users that eliminates the need to design from scratch. It ships with over **1250+** pre-made section blocks and **50+** [ready-made Elementor templates](https://wpmet.com/plugin/elementskit/templates/) for designing a full website, including Elementor header-footer templates & Elementor mega menu templates. Whatever niche or industry, you’re working with, ElementsKit page builder addon layout library includes unique Elementor templates designed with royalty-free images.
+ElementsKit is a popular Elementor addon among millions of users that eliminates the need to design from scratch. It ships with over **1250+** pre-made section blocks and **50+** [ready-made Elementor templates](https://wpmet.com/plugin/elementskit/templates/) for designing a full website, including Elementor header footer templates & Elementor mega menu templates. Whatever niche or industry, you’re working with, ElementsKit page builder addon layout library includes unique Elementor templates designed with royalty-free images.
 
 ### Build Fast & Stylish Elementor Sites:
 
@@ -78,10 +78,10 @@ ElementsKit is a popular Elementor addon among millions of users that eliminates
 
 **Completely Customizable:** Widgets & modules come with powerful styling controls to customize every pixel of Elementor sites.
 
-**Dynamic Website Builder Functionality:** Set dynamic conditions to show content by role, device, time, headers.
-
-
 ### 50+ FREE ELEMENTOR WIDGETS
+l styling controls to customize every pixel of Elementor sites.
+
+**Dynamic Website Builder Functionality:** Set dynamic conditions to show content by role, device, time, headers.
 
 If you’re looking for a free Elementor addon, ElementsKit offers a complete package in town, with **50+** widgets, **5+** modules, & professionally designed Elementor templates.
 
@@ -177,7 +177,7 @@ https://www.youtube.com/watch?v=lprqRBvKMQM
 Design multi-level WordPress mega menus with Elementor widgets, content, and visuals using [ **ElementsKit’s no-code Elementor mega menu builder**](https://wpmet.com/doc/mega-menu-module/?utm_source=org&utm_medium=readme). Create **horizontal or vertical menus** effortlessly, ideal for any niche, including free e-commerce mega menu.
 
 **🟢** [**Elementor Widget Builder**](https://wpmet.com/plugin/elementskit/widget-builder/?utm_source=org&utm_medium=readme)
-ElementsKit gives web designers ultimate creative freedom to build custom widgets without coding. Just drag and drop controls to **create fully responsive Elementor widgets**.
+This Elementor addon gives web designers creative freedom to build custom widgets without coding. Just drag and drop controls to **create fully responsive Elementor widgets**.
 
 **🟢** [**Onepage Scroll**](https://wpmet.com/plugin/elementskit/onepage-scroll/?utm_source=org&utm_medium=readme)
 ElementsKit lets you create sleek, scrollable onepage scroll websites with interactive navigation. This [ **Elementor onepage scroll feature**](https://wpmet.com/doc/one-page-scroll/?utm_source=org&utm_medium=readme) also supports pre-designed onepage scroll layouts.
@@ -194,7 +194,7 @@ Let's look at advanced Elementor widgets in ElementsKit Pro version:
 
 ✅ [ **Gallery** ](https://wpmet.com/plugin/elementskit/gallery/?utm_source=org&utm_medium=readme) – Showcase your recent photos, company environment, events, etc.
 
-✅ [ **Advanced Accordion)** ](https://wpmet.com/plugin/elementskit/advanced-accordion/?utm_source=org&utm_medium=readme) – Add any widget or template within accordion in a nested format.
+✅ [ **Advanced Accordion** ](https://wpmet.com/plugin/elementskit/advanced-accordion/?utm_source=org&utm_medium=readme) – Add any widget or template within accordion in a nested format.
 
 ✅[ **Vertical Menu** ](https://wpmet.com/plugin/elementskit/vertical-menu/?utm_source=org&utm_medium=readme) – Easily design & add vertical navigation menus on your site.
 
@@ -262,11 +262,11 @@ Let's look at advanced Elementor widgets in ElementsKit Pro version:
 
 ✅ [**Footer Copyright**](https://wpmet.com/plugin/elementskit/elementor-copyright/?utm_source=org&utm_medium=readme) – Add or change copyright text anywhere in Elementor.
 
-✅ [**Event Calendar**](https://wpmet.com/plugin/elementskit/event-calendar/?utm_source=org&utm_medium=readme) – Display events beautifully inside Elementor pages'
+✅ [**Event Calendar**](https://wpmet.com/plugin/elementskit/event-calendar/?utm_source=org&utm_medium=readme) – Display events beautifully inside Elementor pages.
 
 ## WooCommerce Elementor Addon
 Display and design e-commerce products in a list and intuitive sliders, along with their categories and mini cart option, anywhere you want.
-**<strong></strong><br />🔶  [WooCommerce Product List](%28https://wpmet.com/plugin/elementskit/woo-product-list/?utm_source=org&utm_medium=readme%29) 🔶[WooCommerce Product Carousel](%28https://wpmet.com/plugin/elementskit/woo-product-carousel/?utm_source=org&utm_medium=readme%29) 🔶[WooCommerce Category List](%28https://wpmet.com/plugin/elementskit/woo-category-list/?utm_source=org&utm_medium=readme%29) 🔶[WooCommerce Mini Cart](%28https://wpmet.com/plugin/elementskit/woo-mini-cart/?utm_source=org&utm_medium=readme%29)**
+**<strong></strong><br />🔶  [WooCommerce Product List](%28https://wpmet.com/plugin/elementskit/woo-product-list/?utm_source=org&utm_medium=readme) 🔶[WooCommerce Product Carousel](%28https://wpmet.com/plugin/elementskit/woo-product-carousel/?utm_source=org&utm_medium=readme) 🔶[WooCommerce Category List](%28https://wpmet.com/plugin/elementskit/woo-category-list/?utm_source=org&utm_medium=readme) 🔶[WooCommerce Mini Cart](%28https://wpmet.com/plugin/elementskit/woo-mini-cart/?utm_source=org&utm_medium=readme)**
 
 ### Effortless Integration with Different Social Platforms
 ElementsKit Pro is a complete Elementor social media addon to showcase social media content, sharing options, and helpful engagement features directly to your WordPress website.
@@ -281,8 +281,7 @@ You can enable chat-head or a click to chat option on your Elementor website to 
 Also, creative professionals can use this Elementor addon for building their professional-level portfolio website. It has Elementor widgets:
 **<strong></strong><br />🔶 [Behance Feed](https://wpmet.com/plugin/elementskit/behance-feed/?utm_source=org&utm_medium=readme) 🔶 [Dribbble Feed](https://wpmet.com/plugin/elementskit/dribbble-feed/?utm_source=org&utm_medium=readme) 🔶**
 
-ElementsKit allows to showcase authentic user feedback from trusted platforms while offering detailed layout customization to match your website’s design.
-**<strong></strong><br />🔶 [Yelp](https://wpmet.com/plugin/elementskit/yelp-review/?utm_source=org&utm_medium=readme) 🔶 [Facebook Review](https://wpmet.com/plugin/elementskit/facebook-review/?utm_source=org&utm_medium=readme) 🔶**
+This Elementor addon showcases authentic user feedback from trusted platforms while offering detailed layout customization to match your website's design.**<strong></strong><br />🔶 [Yelp](https://wpmet.com/plugin/elementskit/yelp-review/?utm_source=org&utm_medium=readme) 🔶 [Facebook Review](https://wpmet.com/plugin/elementskit/facebook-review/?utm_source=org&utm_medium=readme) 🔶**
 
 ### PRO Modules in Premium Elementor Addon version
 To empower [Elementor page builder](https://wpmet.com/plugin/elementskit/?utm_source=org&utm_medium=readme), this plugin has some exclusive premium modules:
@@ -295,7 +294,7 @@ To empower [Elementor page builder](https://wpmet.com/plugin/elementskit/?utm_so
 
 **🟢** [**Advanced Tooltip Module**](https://wpmet.com/plugin/elementskit/advanced-tooltip/?utm_source=org&utm_medium=readme) – It guides you to arrange information, add any element or media and experiment different tooltips.
 
-**🟢** [**Liquid Glass**](https://wpmet.com/plugin/elementskit/elementor-liquid-glass/?utm_source=org&utm_medium=readme) Add trendy Apple liquid glass interface to Elementor webstie.
+**🟢** [**Liquid Glass**](https://wpmet.com/plugin/elementskit/elementor-liquid-glass/?utm_source=org&utm_medium=readme) Add trendy Apple liquid glass interface to Elementor website.
 
 https://youtu.be/ue177HXlZJ8?si=HpBqGAl3xKd6jMHi
 
@@ -347,7 +346,7 @@ ElementsKit is brought to you by Wpmet, a name trusted by 1,000,000+ satisfied u
 
 👉 **[MetForm](https://wpmet.com/plugin/metform/?utm_source=org&utm_medium=readme)** – Super flexible and easy-to-use form builder.
 👉 **[ShopEngine](https://wpmet.com/plugin/shopengine/?utm_source=org&utm_medium=readme)** – Your complete WooCommerce solution, built for Elementor.
-👉 **[GutenKit](https://wpmet.com/plugin/gutenkit/?utm_source=org&utm_medium=readme)** – Build websites **10x Faster** with ZERO coding in the Gutenberg Block Editor.
+👉 **[GutenKit](https://wpgutenkit.com/?utm_source=org&utm_medium=readme)** – Build websites **10x Faster** with ZERO coding in the Gutenberg Block Editor.
 👉 **[EmailKit](https://wpmet.com/plugin/emailkit/?utm_source=org&utm_medium=readme)** – Effortless way to change your email-building experience.
 👉 **[GetGenie Ai](https://getgenie.ai/?utm_source=org&utm_medium=readme)** – An advanced Ai assistant for SEO-friendly content.
 👉 **[Wp Social](https://wpmet.com/plugin/wp-social/?utm_source=org&utm_medium=readme)** – Leverage Wp Social to add Social Login, Social Counter, and Social Login to your website.
@@ -359,6 +358,15 @@ ElementsKit is brought to you by Wpmet, a name trusted by 1,000,000+ satisfied u
 Visit  [wpmet](https://wpmet.com/?utm_source=org&utm_medium=readme) for essential WordPress [Tutorials, Tips & Tricks](https://wpmet.com/blog)!
 
 == Changelog ==
+= ElementsKit Elementor Addons Version: 4.4.0 (2026-12-07) =
+* Added: Elements Manager - Widget usage scan with "Used" / "Unused" badges and a "Used in N places" list.
+* Added: Elements Manager - "Turn off unused" button with Undo, plus filters and search on the Widgets tab.
+* Added: Elements Manager - Two-way sync with Elementor's Element Manager.
+* Improved: Widget and module switches now save automatically.
+* Improved: Dashboard design refresh for the Widgets, Modules and User Settings tabs.
+* Fixed: WPML - Translated Mega Menu content.
+* Fixed: WPML - Image Accordion links translation.
+
 = ElementsKit Elementor Addons Version: 4.3.0 (2026-11-29) =
 * Improved: PHP 8.2–8.6 compatibility.
 * Improved: Automatically update older pages to preserve saved Advanced widget and Widget Area content.
@@ -948,71 +956,6 @@ Fixed: Header Footer builder module on/off issue
 Fixed: Video Widget Popup does not Open editor mode
 Fixed: Swiper slider initial loading breaks columns
 
-ElementsKit Elementor Addons Version: 2.8.0 (2022-12-12)
-Added: New animation style odometer in Funfact widget
-Added: Video Widget self hosted video feature
-Improved: Funfact widget position controls
-Improved: Icon style and border-bottom controls in the Accordion widget
-Tweaked: Removed Snapchat from Social Share widget due to no longer supported by Goodshare
-Fixed: Onepage scroll is not working correctly when hiding a section
-Fixed: Image box widget title and border radius issue
-Fixed: Focused title font weight and text decoration color not working of Heading widget
-
-ElementsKit Elementor Addons Version: 2.7.5 (2022-11-17)
-Improved: Compatibility with WP 6.1
-Fixed: Heading widget color changes issues
-Fixed: Accordion widget box-shadow issue
-
-ElementsKit Elementor Addons Version: 2.7.4 (2022-11-07)
-Improved: Coding standard
-Improved: Edit Content button for advanced widgets
-Improved: Spelling error for Instagram User Data
-Fixed: Submenu child items is not showing at WP 6.1
-
-ElementsKit Elementor Addons Version: 2.7.3 (2022-10-17)
-Added: Widgets Documentation URL
-Added: Title margin control in Post Grid widget
-Added: Arrow icon vertical position in Client Logo widget
-Added: Title styles in the Post Tab widget. [Preview](https://prnt.sc/rLoAl7Dew4st)
-Fixed: Label and input style in Caldera Forms widget
-Fixed: The post item bottom space was not working in the Post Grid widget
-Fixed: Elementor responsive visibility was not working properly when One Page Scroll was enabled.
-
-ElementsKit Elementor Addons Version: 2.7.2 (2022-10-02)
-Added: Controls for Header Search widget and fixed CSS issue
-Added: Control for border opening and closing in Accordion Widget
-Added: Active property for Testimonial widget
-Added: New icons in ElementsKit Icon Pack
-Added: Dynamic content support for Elementor pro
-Fixed: Testimonial widget alignment issue
-Fixed: Focused title's CSS not working after adding a link in the Heading widget
-
-ElementsKit Elementor Addons Version: 2.7.0 (2022-08-24)
-Added: Mega menu ajax load for better performance
-Added: Icon for Image box and Image swap widget
-Added: Hover color for Heading Widget
-Added: Spacing control between text and bar in Progress Bar widget
-Added: Hiding percentage number control in the Progress Bar widget
-Fixed: Image size can't be changed and no border option for dots in the Testimonial widget
-Fixed: Background overlay during hamburger flyout menu not open
-Fixed: Header Offcanvas icon size can't be changed
-Fixed: Typography was not working for client description in Testimonial widget
-Fixed: Margin bottom control didn't work properly in Accordion widget
-Fixed: Phone call sending issue in the Team widget
-Fixed: Apostrophe on the Label Name field of Widget builder causing Fatal Error
-Fixed: Compatibility with php v8.0 of Widget builder
-Fixed: Content padding issue in Team widget
-Tweaked: Dual button transparent hover not working
-
-ElementsKit Elementor Addons Version: 2.6.0 (2022-05-20)
-Improved: Added more secure escaping for HTML printing.
-
-ElementsKit Elementor Addons Version: 2.5.10 (2022-05-18)
-Fixed: Minor CSS fix.
-Fixed: TablePress JS console error.
-
-
-* Initial release
 
 == Upgrade Notice ==
 WordPress 4.9+
@@ -1040,10 +983,10 @@ For further queries, contact our [support team.](https://wpmet.com/support-ticke
 == Frequently Asked Questions ==
 
 = How do the ElementsKit Elementor addons reduce the extra loading time of your WordPress website? =
-This well-coded Elementor addons caches API-related widget data to avoid calling directly to the API each time. Also, you can deactivate unused widgets & modules.
+This well-coded Elementor addon caches API-related widget data to avoid calling directly to the API each time. Also, you can deactivate unused widgets & modules.
 
 = Does ElementsKit cause conflicts with other plugins or themes? =
-No, this Elementor addons works seamlessly with any themes.
+No, this Elementor addon works seamlessly with any themes.
 
 = Does ElementsKit require the Elementor pro version? =
 No, no need to have Elementor pro version to run the ElementsKit Elementor addon.

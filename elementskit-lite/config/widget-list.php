@@ -45,6 +45,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'title'           => 'Heading',
 					'package'         => 'free',
 					'widget-category' => 'general', // general
+					'doc'             => 'heading-widget-elementskit',
 				),
 				'blog-posts' => array(
 					'slug'            => 'blog-posts',
@@ -52,18 +53,21 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'free',
 					'widget-category' => 'post', // posts
 					'hasJS'           => true,
+					'doc'             => 'blog-posts-2',
 				),
 				'icon-box' => array(
 					'slug'            => 'icon-box',
 					'title'           => 'Icon Box',
 					'package'         => 'free',
 					'widget-category' => 'general', // general
+					'doc'             => 'icon-box-4',
 				),
 				'image-box' => array(
 					'slug'            => 'image-box',
 					'title'           => 'Image Box',
 					'package'         => 'free',
 					'widget-category' => 'general', // general
+					'doc'             => 'image-box-2',
 				),
 				'countdown-timer' => array(
 					'slug'            => 'countdown-timer',
@@ -98,6 +102,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'free',
 					'widget-category' => 'creative', // creative
 					'hasJS'           => true,
+					'doc'             => 'image-comparisn',
 				),
 				'lottie' => array(
 					'slug'            => 'lottie',
@@ -111,12 +116,14 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'free',
 					'widget-category' => 'marketing', // marketing
 					'hasJS'           => true,
+					'doc'             => 'how-to-create-testimonials-in-wordpress',
 				),
 				'pricing' => array(
 					'slug'            => 'pricing',
 					'title'           => 'Pricing Table',
 					'package'         => 'free',
 					'widget-category' => 'general', // general
+					'doc'             => 'pricing-table',
 				),
 				'team' => array(
 					'slug'            => 'team',
@@ -124,12 +131,14 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'free',
 					'widget-category' => 'advanced', // advanced
 					'hasJS'           => true,
+					'doc'             => 'team-2',
 				),
 				'social' => array(
 					'slug'            => 'social',
 					'title'           => 'Social Icons',
 					'package'         => 'free',
 					'widget-category' => 'general', // general
+					'doc'             => 'social-media-widget',
 				),
 				'progressbar' => array(
 					'slug'            => 'progressbar',
@@ -137,6 +146,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'free',
 					'widget-category' => 'creative', // creative
 					'hasJS'           => true,
+					'doc'             => 'progress-bar',
 				),
 				'category-list' => array(
 					'slug'            => 'category-list',
@@ -168,6 +178,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'free',
 					'widget-category' => 'post', // posts
 					'hasJS'           => true,
+					'doc'             => 'how-to-add-post-tab-in-elementor',
 				),
 				'nav-menu' => array(
 					'slug'            => 'nav-menu',
@@ -181,6 +192,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'title'           => 'MailChimp',
 					'package'         => 'free',
 					'widget-category' => 'form', // form
+					'doc'             => 'mailchimp-3',
 				),
 				'header-info' => array(
 					'slug'            => 'header-info',
@@ -194,6 +206,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'free',
 					'widget-category' => 'general', // general
 					'hasJS'           => true,
+					'doc'             => 'pie-chart',
 				),
 				'header-search' => array(
 					'slug'            => 'header-search',
@@ -201,6 +214,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'free',
 					'widget-category' => 'header-footer', // header footer
 					'hasJS'           => true,
+					'doc'             => 'search-2',
 				),
 				'header-offcanvas' => array(
 					'slug'            => 'header-offcanvas',
@@ -221,6 +235,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'title'           => 'Contact Form7',
 					'package'         => 'free',
 					'widget-category' => 'form', // form
+					'doc'             => 'contact-form-7',
 				),
 				'video' => array(
 					'slug'            => 'video',
@@ -240,6 +255,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'title'           => 'Drop Caps',
 					'package'         => 'free',
 					'widget-category' => 'creative', // creative
+					'doc'             => 'dropcaps',
 				),
 				'social-share' => array(
 					'slug'            => 'social-share',
@@ -276,6 +292,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'title'           => 'TablePress',
 					'package'         => 'free',
 					'widget-category' => 'general', // general
+					'doc'             => 'data-table-2',
 				),
 				'fluent-forms'         => array(
 					'slug'            => 'fluent-forms',
@@ -328,6 +345,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'pro-disabled',
 					'widget-category' => 'social-media-feeds', // social media feeds
 					'icon'            => 'eicon-twitter-feed',
+					'doc'             => '', // No doc page: the card shows no link.,
 				),
 				'instagram-feed'       => array(
 					'slug'            => 'instagram-feed',
@@ -335,6 +353,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'pro-disabled',
 					'widget-category' => 'social-media-feeds', // social media feeds
 					'icon'            => 'ekit ekit-instagram',
+					'doc'             => 'instagram-feed-api',
 				),
 				'gallery'              => array(
 					'slug'            => 'gallery',
@@ -343,6 +362,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'general', // general
 					'icon'            => 'ekit ekit-image-gallery',
 					'hasJS'           => true,
+					'doc'             => 'how-to-create-gallery-in-wordpress',
 				),
 				'chart'                => array(
 					'slug'            => 'chart',
@@ -350,6 +370,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'pro-disabled',
 					'widget-category' => 'general', // general
 					'icon'            => 'eicon-shape',
+					'doc'             => 'advanced-chart',
 				),
 				'woo-category-list'    => array(
 					'slug'            => 'woo-category-list',
@@ -357,6 +378,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'pro-disabled',
 					'widget-category' => 'woocommerce', // woocommerce
 					'icon'            => 'eicon-product-categories',
+					'doc'             => 'woocommerce-category-list',
 				),
 				'woo-mini-cart'        => array(
 					'slug'            => 'woo-mini-cart',
@@ -365,6 +387,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'woocommerce', // woocommerce
 					'icon'            => 'eicon-product-add-to-cart',
 					'hasJS'           => true,
+					'doc'             => 'woocommerce-mini-cart',
 				),
 				'woo-product-carousel' => array(
 					'slug'            => 'woo-product-carousel',
@@ -373,6 +396,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'woocommerce', // woocommerce
 					'icon'            => 'eicon-carousel',
 					'hasJS'           => true,
+					'doc'             => 'woocommerce-product-carousel',
 				),
 				'woo-product-list'     => array(
 					'slug'            => 'woo-product-list',
@@ -380,6 +404,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'pro-disabled',
 					'widget-category' => 'woocommerce', // woocommerce
 					'icon'            => 'eicon-editor-list-ul',
+					'doc'             => 'woocommerce-product-list',
 				),
 				'table'                => array(
 					'slug'            => 'table',
@@ -388,6 +413,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'general', // general
 					'icon'            => 'eicon-table',
 					'hasJS'           => true,
+					'doc'             => 'wordpress-plugin-table-with-filter-table-widget',
 				),
 				'timeline'             => array(
 					'slug'            => 'timeline',
@@ -412,6 +438,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'header-footer', // header footer
 					'icon'            => 'eicon-nav-menu',
 					'hasJS'           => true,
+					'doc'             => 'vertical-mega-menu',
 				),
 				'advanced-toggle'      => array(
 					'slug'            => 'advanced-toggle',
@@ -428,6 +455,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'advanced', // advanced
 					'icon'            => 'eicon-youtube',
 					'hasJS'           => true,
+					'doc'             => 'video-gallery-widget',
 				),
 				'zoom'                 => array(
 					'slug'            => 'zoom',
@@ -436,6 +464,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'general', // general
 					'icon'            => 'eicon-button',
 					'hasJS'           => true,
+					'doc'             => 'zoom-integration',
 				),
 				'behance-feed'         => array(
 					'slug'            => 'behance-feed',
@@ -465,6 +494,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'social-media-feeds', // social media feeds
 					'icon'            => 'eicon-fb-feed',
 					'hasJS'           => true,
+					'doc'             => 'facebook-feed-api',
 				),
 				'facebook-review' => array(
 					'slug'            => 'facebook-review',
@@ -488,6 +518,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'pro-disabled',
 					'widget-category' => 'social-media-feeds', // social media feeds
 					'icon'            => 'ekit ekit-pinterest',
+					'doc'             => 'pinterest-feed-widget',
 				),
 				'popup-modal' => array(
 					'slug'            => 'popup-modal',
@@ -496,6 +527,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'marketing', // marketing
 					'icon'            => 'eicon-button',
 					'hasJS'           => true,
+					'doc'             => 'pop-up-modal',
 				),
 				'google-map' => array(
 					'slug'            => 'google-map',
@@ -527,6 +559,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'general', // general
 					'icon'            => 'ekit ekit-whatsapp',
 					'hasJS'           => true,
+					'doc'             => 'get-whatsapp-button-on-website-elementskit',
 				),
 				'advanced-slider' => array(
 					'slug'            => 'advanced-slider',
@@ -535,6 +568,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'advanced', // advanced
 					'icon'            => 'ekit ekit-advanced-slider',
 					'hasJS'           => true,
+					'doc'             => 'advanced-slider-in-elementor-with-elementskit',
 				),
 				'image-hover-effect' => array(
 					'slug'            => 'image-hover-effect',
@@ -542,6 +576,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'package'         => 'pro-disabled',
 					'widget-category' => 'creative', // creative
 					'icon'			  => 'ekit ekit-image-hover-effect',
+					'doc'             => 'elementor-image-hover-effect',
 				),
 				'fancy-animated-text' => array(
 					'slug'            => 'fancy-animated-text',
@@ -574,6 +609,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'advanced', // advanced
 					'icon'            => 'ekit ekit-team-carousel-slider',
 					'hasJS'           => true,
+					'doc'             => 'team-carousel-slider',
 				),
 				'audio-player' => array(
 					'slug'            => 'audio-player',
@@ -614,6 +650,7 @@ class Widget_List extends \ElementsKit_Lite\Core\Config_List
 					'widget-category' => 'marketing', // marketing
 					'icon'            => 'ekit ekit-coupon-code',
 					'hasJS'           => true,
+					'doc'             => 'coupon-code-widget',
 				),
 				'comparison-table' => array(
 					'slug'            => 'comparison-table',

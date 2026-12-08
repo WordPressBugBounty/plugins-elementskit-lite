@@ -1,222 +1,256 @@
 <?php
 namespace ElementsKit_Lite\Compatibility\Element_Manager;
 
-defined('ABSPATH') || exit;
+defined( 'ABSPATH' ) || exit;
 
+/**
+ * Keeps ElementsKit's widget switches and Elementor's Element Manager in step.
+ *
+ * Elementor stores the widgets it should not register in `elementor_disabled_elements`
+ * (a flat list of widget names). ElementsKit stores a status per widget in
+ * `elementskit_options['widget_list']`. Turning a widget off on either screen turns it off
+ * on the other one too.
+ *
+ * Each direction only mirrors the widgets whose state actually changed in that save, so a
+ * save on one screen never undoes something the user did on the other screen.
+ */
 class Init {
 
+	const ELEMENTOR_OPTION = 'elementor_disabled_elements';
+
+	const ELEMENTSKIT_OPTION = 'elementskit_options';
+
+	/**
+	 * Bumped whenever the one-time reconcile has to run again.
+	 */
+	const SYNC_VERSION = '2';
+
+	const SYNC_VERSION_OPTION = 'elementskit_element_manager_sync';
+
+	/**
+	 * Set while this class writes an option, so the write does not echo back.
+	 *
+	 * @var bool
+	 */
+	private static $syncing = false;
+
 	public function __construct() {
-		add_action('update_option_elementor_disabled_elements', [$this, 'sync_with_elementor'], 10, 2);
-		add_action('elementskit/widgets/status/update', [$this, 'sync_with_elementskit']);
-		add_action('upgrader_process_complete', [$this, 'reset_widget_statuses'], 10, 2);
+		// Elementor > Element Manager saved. add_option_* covers the very first save.
+		add_action( 'update_option_' . self::ELEMENTOR_OPTION, array( $this, 'on_elementor_update' ), 10, 2 );
+		add_action( 'add_option_' . self::ELEMENTOR_OPTION, array( $this, 'on_elementor_add' ), 10, 2 );
+
+		// ElementsKit dashboard (or anything else) saved the widget list.
+		add_action( 'update_option_' . self::ELEMENTSKIT_OPTION, array( $this, 'on_elementskit_update' ), 10, 2 );
+		add_action( 'add_option_' . self::ELEMENTSKIT_OPTION, array( $this, 'on_elementskit_add' ), 10, 2 );
+
+		// Bring sites that were already out of step back together once.
+		add_action( 'admin_init', array( $this, 'maybe_reconcile' ) );
 	}
 
-	public function sync_with_elementor($old_value, $new_value) {
-		$disabled_elements = (array) get_option( 'elementor_disabled_elements', [] );
-
-		if($new_value) {
-			$widgets_to_disable = array_filter(
-				$disabled_elements,
-				function( $element ) {
-					return preg_match( '/^(elementskit-|ekit-)/', $element );
-				}
-			);
-
-			if($widgets_to_disable) {
-				$this->disable_widgets($widgets_to_disable);
-			}
-		} else {
-			// Re-enable all ElementsKit widgets if none are disabled
-			$this->disable_widgets();
-		}
+	public function on_elementor_update( $old_value, $new_value ) {
+		$this->sync_from_elementor( (array) $old_value, (array) $new_value );
 	}
 
-	public function disable_widgets($widgets_to_disable = []) {
-		$elementskit_options = get_option('elementskit_options');
-		if (!$elementskit_options) {
+	public function on_elementor_add( $option, $value ) {
+		$this->sync_from_elementor( array(), (array) $value );
+	}
+
+	public function on_elementskit_update( $old_value, $new_value ) {
+		$this->sync_from_elementskit( self::get_statuses( $old_value ), self::get_statuses( $new_value ) );
+	}
+
+	public function on_elementskit_add( $option, $value ) {
+		$this->sync_from_elementskit( array(), self::get_statuses( $value ) );
+	}
+
+	/**
+	 * Mirror Element Manager changes into the ElementsKit widget list.
+	 */
+	private function sync_from_elementor( array $old_disabled, array $new_disabled ) {
+		if ( self::$syncing ) {
 			return;
 		}
 
-		// Normalize widget keys by removing "elementskit-" or "ekit-" prefix
-		$widgets_to_disable = array_map(function ($widget) {
-			return preg_replace('/^(elementskit-|ekit-)/', '', $widget);
-		}, $widgets_to_disable);
+		$slugs = Widget_Map::get_flipped();
 
-		// Correct widget names if needed
-		$widgets_to_disable = array_map(function ($widget) {
-			return $this->correct_widget_name($widget);
-		}, $widgets_to_disable);
-
-		$widgets_list = isset($elementskit_options['widget_list']) ? $elementskit_options['widget_list'] : [];
-
-		if (is_array($widgets_list)) {
-			$changed = false;
-
-			foreach ($widgets_list as $widget_key => &$widget_data) {
-				$new_status = in_array($widget_key, $widgets_to_disable, true) ? 'inactive' : 'active';
-
-				// Only update if the status is different
-				if (!isset($widget_data['status']) || $widget_data['status'] !== $new_status) {
-					$widget_data['status'] = $new_status;
-					$changed = true;
-				}
-			}
-
-			unset($widget_data); // break reference
-
-			// Save updated options only if changes were made
-			if ($changed) {
-				$elementskit_options['widget_list'] = $widgets_list;
-				update_option('elementskit_options', $elementskit_options);
-			}
-		}
-	}
-
-	public function sync_with_elementskit($widgets_list) {
-		if (empty($widgets_list) || !is_array($widgets_list)) {
+		if ( empty( $slugs ) ) {
 			return;
 		}
 
-		// Current disabled elements (Elementor expects prefixed keys, e.g. elementskit-foo / ekit-foo)
-		$disabled_widgets = (array) get_option('elementor_disabled_elements', []);
-		$original = $disabled_widgets;
+		$old_disabled = array_map( 'strval', $old_disabled );
+		$new_disabled = array_map( 'strval', $new_disabled );
+		$changes      = array();
 
-		foreach ($widgets_list as $key => $widget) {
-			// Prefer $widget['slug'] if present; fallback to array key
-			$raw_slug = isset($widget['slug']) && $widget['slug'] ? $widget['slug'] : $key;
+		foreach ( array_diff( $new_disabled, $old_disabled ) as $name ) {
+			if ( isset( $slugs[ $name ] ) ) {
+				$changes[ $slugs[ $name ] ] = 'inactive';
+			}
+		}
 
-			// Resolve to the canonical/expected slug before prefixing
-			$slug = $this->correct_widget_name($raw_slug, true);
+		foreach ( array_diff( $old_disabled, $new_disabled ) as $name ) {
+			if ( isset( $slugs[ $name ] ) ) {
+				$changes[ $slugs[ $name ] ] = 'active';
+			}
+		}
 
-			$key_one = 'elementskit-' . $slug;
-			$key_two = 'ekit-' . $slug;
+		if ( $changes ) {
+			self::write_elementskit_statuses( $changes );
+		}
+	}
 
-			$status = isset($widget['status']) ? $widget['status'] : null;
-			if ($status === null) {
+	/**
+	 * Mirror ElementsKit widget switches into Elementor's disabled list.
+	 */
+	private function sync_from_elementskit( array $old_statuses, array $new_statuses ) {
+		if ( self::$syncing ) {
+			return;
+		}
+
+		$changes = array();
+
+		foreach ( Widget_Map::get() as $slug => $name ) {
+			// A widget missing from the new list was not part of this save; leave it alone.
+			if ( ! isset( $new_statuses[ $slug ] ) ) {
 				continue;
 			}
 
-			if ($status === 'inactive') {
-				// Ensure both prefixed keys exist
-				if ($this->is_registered_widget($key_one) && !isset($disabled_widgets[$key_one])) {
-					$disabled_widgets[] = $key_one;
-				}
-				if ($this->is_registered_widget($key_two) && !isset($disabled_widgets[$key_two])) {
-					$disabled_widgets[] = $key_two;
-				}
-			} else { // active -> ensure both are removed
-				if (in_array($key_one, $disabled_widgets)) {
-					$disabled_widgets = array_values(array_diff($disabled_widgets, [$key_one]));
-				}
-				if (in_array($key_two, $disabled_widgets)) {
-					$disabled_widgets = array_values(array_diff($disabled_widgets, [$key_two]));
-				}
+			$old = isset( $old_statuses[ $slug ] ) ? $old_statuses[ $slug ] : 'active';
+
+			if ( $old !== $new_statuses[ $slug ] ) {
+				$changes[ $name ] = $new_statuses[ $slug ];
 			}
 		}
 
-		// Only write if something actually changed
-		if ($disabled_widgets !== $original) {
-			update_option('elementor_disabled_elements', $disabled_widgets);
+		if ( $changes ) {
+			self::write_elementor_statuses( $changes );
 		}
 	}
 
-	public function reset_widget_statuses($upgrader_object, $options) {
-		$should_run = true;
-		$our_plugin = 'elementskit-lite/elementskit-lite.php';
-		if (!empty($options['plugins']) && $options['action'] == 'update' && $options['type'] == 'plugin' ) {
-			foreach($options['plugins'] as $plugin) {
-				if ($plugin != $our_plugin) {
-					$should_run = false;
-					break;
+	/**
+	 * One-time pass for sites where the two lists already disagree.
+	 *
+	 * A widget turned off on either side ends up off on both. Nothing is turned back on.
+	 */
+	public function maybe_reconcile() {
+		if ( get_option( self::SYNC_VERSION_OPTION ) === self::SYNC_VERSION ) {
+			return;
+		}
+
+		$map = Widget_Map::get();
+
+		if ( empty( $map ) ) {
+			return;
+		}
+
+		$elementor_disabled = array_map( 'strval', (array) get_option( self::ELEMENTOR_OPTION, array() ) );
+		$ekit_statuses      = self::get_statuses( get_option( self::ELEMENTSKIT_OPTION, array() ) );
+		$ekit_changes       = array();
+		$elementor_changes  = array();
+
+		foreach ( $map as $slug => $name ) {
+			$off_in_ekit      = isset( $ekit_statuses[ $slug ] ) && 'inactive' === $ekit_statuses[ $slug ];
+			$off_in_elementor = in_array( $name, $elementor_disabled, true );
+
+			if ( $off_in_ekit && ! $off_in_elementor ) {
+				$elementor_changes[ $name ] = 'inactive';
+			} elseif ( $off_in_elementor && ! $off_in_ekit ) {
+				$ekit_changes[ $slug ] = 'inactive';
+			}
+		}
+
+		if ( $ekit_changes ) {
+			self::write_elementskit_statuses( $ekit_changes );
+		}
+
+		if ( $elementor_changes ) {
+			self::write_elementor_statuses( $elementor_changes );
+		}
+
+		update_option( self::SYNC_VERSION_OPTION, self::SYNC_VERSION, false );
+	}
+
+	/**
+	 * Read slug => status from a saved elementskit_options value.
+	 *
+	 * @param mixed $options
+	 * @return array
+	 */
+	public static function get_statuses( $options ) {
+		$statuses = array();
+
+		if ( ! is_array( $options ) || empty( $options['widget_list'] ) || ! is_array( $options['widget_list'] ) ) {
+			return $statuses;
+		}
+
+		foreach ( $options['widget_list'] as $slug => $widget ) {
+			if ( is_array( $widget ) && isset( $widget['status'] ) ) {
+				$statuses[ $slug ] = 'inactive' === $widget['status'] ? 'inactive' : 'active';
+			}
+		}
+
+		return $statuses;
+	}
+
+	/**
+	 * @param array $changes slug => 'active'|'inactive'
+	 */
+	private static function write_elementskit_statuses( array $changes ) {
+		$options = get_option( self::ELEMENTSKIT_OPTION, array() );
+		$options = is_array( $options ) ? $options : array();
+		$list    = ( isset( $options['widget_list'] ) && is_array( $options['widget_list'] ) ) ? $options['widget_list'] : array();
+		$full    = \ElementsKit_Lite\Config\Widget_List::instance()->get_list( 'full' );
+		$changed = false;
+
+		foreach ( $changes as $slug => $status ) {
+			if ( ! isset( $list[ $slug ] ) || ! is_array( $list[ $slug ] ) ) {
+				// The dashboard was never saved: start this entry from the widget's config.
+				if ( ! isset( $full[ $slug ] ) ) {
+					continue;
 				}
+
+				$list[ $slug ] = $full[ $slug ];
+			}
+
+			if ( ! isset( $list[ $slug ]['status'] ) || $list[ $slug ]['status'] !== $status ) {
+				$list[ $slug ]['status'] = $status;
+				$changed                 = true;
 			}
 		}
 
-		// Check if should run
-		if(!$should_run) {
+		if ( ! $changed ) {
 			return;
 		}
 
-		// Check if already updated
-		$is_already_update = get_transient('ekit_element_manager_compatibity');
-		if($is_already_update) {
-			return;
-		}
+		$options['widget_list'] = $list;
 
-		// Run the update
-		$elementskit_options = get_option('elementskit_options');
-		if (!$elementskit_options) {
-			return;
-		}
-
-		// Get all widgets
-		$widgets_list = $elementskit_options['widget_list'] ?? [];
-		$widgets_to_disable = array_filter($widgets_list, function ($widget) {
-			return isset($widget['status']) && $widget['status'] === 'inactive';
-		});
-
-		if($widgets_to_disable) {
-			$this->sync_with_elementskit($widgets_to_disable);
-		}
-
-		// Set transient to avoid running again
-		set_transient('ekit_element_manager_compatibity', true);
+		self::$syncing = true;
+		update_option( self::ELEMENTSKIT_OPTION, $options );
+		self::$syncing = false;
 	}
 
-	public function correct_widget_name($slug = '', $reverse = false) {
-		if($reverse) {
-			if($slug === 'advanced-accordion') {
-				return 'advance-accordion';
-			}
+	/**
+	 * @param array $changes Elementor widget name => 'active'|'inactive'
+	 */
+	private static function write_elementor_statuses( array $changes ) {
+		$original = array_values( array_map( 'strval', (array) get_option( self::ELEMENTOR_OPTION, array() ) ) );
+		$disabled = $original;
 
-			if($slug === 'advanced-tab') {
-				return 'tab';
-			}
-
-			if($slug === 'social') {
-				return 'social-media';
-			}
-
-			if($slug === 'tab') {
-				return 'simple-tab';
-			}
-		} else {
-			if($slug === 'advance-accordion') {
-				return 'advanced-accordion';
-			}
-
-			if($slug === 'tab') {
-				return 'advanced-tab';
-			}
-
-			if($slug === 'social-media') {
-				return 'social';
-			}
-
-			if($slug === 'simple-tab') {
-				return 'tab';
+		foreach ( $changes as $name => $status ) {
+			if ( 'inactive' === $status ) {
+				$disabled[] = $name;
+			} else {
+				$disabled = array_diff( $disabled, array( $name ) );
 			}
 		}
 
-		return $slug;
-	}
+		$disabled = array_values( array_unique( $disabled ) );
 
-	public function is_registered_widget($id = '') {
-		$widgets_manager = \Elementor\Plugin::instance()->widgets_manager;
-		$widgets = $widgets_manager->get_widget_types();
-
-		$widget_list = [];
-		foreach ( $widgets as $widget ) {
-			$widget_list[$widget->get_name()] = [
-				'slug'   => $widget->get_name(),  // unique ID (e.g., 'heading', 'button', 'image-box')
-				'title'=> $widget->get_title(), // display title
-			];
+		if ( $disabled === $original ) {
+			return;
 		}
 
-		if($id) {
-			return isset($widget_list[$id]) ? $widget_list[$id] : null;
-		}
-
-		return $widget_list;
+		self::$syncing = true;
+		update_option( self::ELEMENTOR_OPTION, $disabled );
+		self::$syncing = false;
 	}
 }

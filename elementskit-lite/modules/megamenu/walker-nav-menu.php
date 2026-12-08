@@ -357,9 +357,8 @@ class ElementsKit_Menu_Walker extends \Walker_Nav_Menu {
 			if ( $this->is_megamenu( $args->menu ) == 1 ) {
 				$item_meta = $this->get_item_meta( $item->ID );
 				if ( $item_meta['menu_enable'] == 1 && class_exists( 'Elementor\Plugin' ) ) {
-					$builder_post_title = 'dynamic-content-megamenu-menuitem' . $item->ID;
-					$builder_post       = Utils::get_page_by_title( $builder_post_title, 'elementskit_content' );
-					$output            .= '<div class="elementskit-megamenu-panel" id="ekit-megamenu-panel-' . esc_attr( $item->ID ) . '">';
+					$builder_post = $this->get_megamenu_content_post( $item->ID );
+					$output      .='<div class="elementskit-megamenu-panel" id="ekit-megamenu-panel-' . esc_attr( $item->ID ) . '">';
 					if ( $builder_post != null ) {
 						$mega_menu_output = \ElementsKit_Lite\Utils::render_elementor_content( $builder_post->ID );
 
@@ -382,5 +381,51 @@ class ElementsKit_Menu_Walker extends \Walker_Nav_Menu {
 			}
 			$output .= "</li>\n";
 		}
+	}
+
+	/**
+	 * Finds the mega menu content post of a menu item.
+	 *
+	 * The content is saved under the ID of the item it was built for. A menu translated
+	 * with WPML has its own item IDs, so when the item has no content of its own, the
+	 * content of its default-language original is used, mapped to the current language.
+	 *
+	 * @see https://wpml.org/wpml-hook/wpml_object_id/
+	 *
+	 * @param int $item_id Menu item ID.
+	 * @return \WP_Post|null
+	 */
+	private function get_megamenu_content_post( $item_id ) {
+		$title_prefix = 'dynamic-content-megamenu-menuitem';
+		$builder_post = Utils::get_page_by_title( $title_prefix . $item_id, 'elementskit_content' );
+
+		if ( ! defined( 'ICL_SITEPRESS_VERSION' ) ) {
+			return $builder_post;
+		}
+
+		if ( null === $builder_post ) {
+			$default_language = apply_filters( 'wpml_default_language', null );
+			$original_item_id = (int) apply_filters( 'wpml_object_id', $item_id, 'nav_menu_item', false, $default_language );
+
+			if ( ! $original_item_id || $original_item_id === (int) $item_id ) {
+				return null;
+			}
+
+			$builder_post = Utils::get_page_by_title( $title_prefix . $original_item_id, 'elementskit_content' );
+
+			if ( null === $builder_post ) {
+				return null;
+			}
+		}
+
+		// The content post and its translations can share a slug, so the lookup may return
+		// any language's copy: always use the current language's one, if it is published.
+		$translated_id = (int) apply_filters( 'wpml_object_id', $builder_post->ID, 'elementskit_content', true );
+
+		if ( $translated_id && $translated_id !== (int) $builder_post->ID && 'publish' === get_post_status( $translated_id ) ) {
+			return get_post( $translated_id );
+		}
+
+		return $builder_post;
 	}
 }

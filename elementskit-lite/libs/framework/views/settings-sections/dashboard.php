@@ -1,5 +1,5 @@
-<div class="ekit-admin-card ekit-admin-card-shadow">
-	<img src="<?php echo esc_url(self::get_url() . 'assets/images/banner_dashboard.png'); ?>" class="ekit-admin-dashboard-banner" />
+<div class="ekit-admin-card ekit-admin-card-shadow ekit-admin-banner-card">
+	<img src="<?php echo esc_url(self::get_url() . 'assets/images/banner_dashboard.jpg'); ?>" class="ekit-admin-dashboard-banner" alt="<?php esc_attr_e( 'ElementsKit: Ultimate Addon for Elementor Page Builder', 'elementskit-lite' ); ?>" width="1544" height="500" />
 </div>
 
 <!-- Documentation -->

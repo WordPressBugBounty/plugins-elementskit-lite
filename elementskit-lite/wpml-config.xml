@@ -1,20 +1,11 @@
 <wpml-config>
 	<custom-types>
 		<custom-type translate="1">elementskit_template</custom-type>
+		<custom-type translate="1">elementskit_content</custom-type>
 	</custom-types>
 	<elementor-widgets>
-		<widget name="elementskit-image-accordion">
-			<conditions>
-				<condition key="widgetType">elementskit-image-accordion</condition>
-			</conditions>
-			<fields-in-item items_of="ekit_img_accordion_items">
-				<field type="Image Accordion: Title" editor_type="LINE">ekit_img_accordion_title</field>
-				<field type="Image Accordion: Button Label" editor_type="LINE">ekit_img_accordion_button_label</field>
-				<field type="Image Accordion: Wrap URL" key_of="ekit_img_accordion_wrap_link_url" editor_type="LINE">url</field>
-				<field type="Image Accordion: Button URL" key_of="ekit_img_accordion_button_url" editor_type="LINE">url</field>
-				<field type="Image Accordion: Project Link" key_of="ekit_img_accordion_project_link" editor_type="LINE">url</field>
-			</fields-in-item>
-		</widget>
+		<!-- elementskit-image-accordion is registered in compatibility/wpml/init.php: its items
+		     have three URL controls, and same-named "url" sub-fields override each other here. -->
 		<widget name="elementskit-accordion">
 			<conditions>
 				<condition key="widgetType">elementskit-accordion</condition>

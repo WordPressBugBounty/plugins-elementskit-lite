@@ -256,30 +256,6 @@ $pro_active = ( in_array( 'elementskit/elementskit.php', apply_filters( 'active_
 						<?php
 						$this->utils->input(
 							array(
-								'type'        => 'color',
-								'name'        => 'user_data[fbm_module][txt_color]',
-								'label'       => esc_html__( 'Icon Color', 'elementskit-lite' ),
-								'placeholder' => '#000000',
-								'value'       => ( ! isset( $user_data['fbm_module']['txt_color'] ) ) ? '#000000' : esc_html( $user_data['fbm_module']['txt_color'] ),
-							)
-						);
-						?>
-
-						<?php
-						$this->utils->input(
-							array(
-								'type'        => 'color',
-								'name'        => 'user_data[fbm_module][bg_color]',
-								'label'       => esc_html__( 'Background Color', 'elementskit-lite' ),
-								'placeholder' => '#3b5998',
-								'value'       => ( ! isset( $user_data['fbm_module']['bg_color'] ) ) ? '#3b5998' : esc_html( $user_data['fbm_module']['bg_color'] ),
-							)
-						);
-						?>
-
-						<?php
-						$this->utils->input(
-							array(
 								'type'        => 'text',
 								'name'        => 'user_data[fbm_module][l_in]',
 								'label'       => esc_html__( 'Logged-in user greeting', 'elementskit-lite' ),
@@ -304,6 +280,30 @@ $pro_active = ( in_array( 'elementskit/elementskit.php', apply_filters( 'active_
 						<?php
 						$this->utils->input(
 							array(
+								'type'        => 'color',
+								'name'        => 'user_data[fbm_module][txt_color]',
+								'label'       => esc_html__( 'Icon Color', 'elementskit-lite' ),
+								'placeholder' => '#000000',
+								'value'       => ( ! isset( $user_data['fbm_module']['txt_color'] ) ) ? '#000000' : esc_html( $user_data['fbm_module']['txt_color'] ),
+							)
+						);
+						?>
+
+						<?php
+						$this->utils->input(
+							array(
+								'type'        => 'color',
+								'name'        => 'user_data[fbm_module][bg_color]',
+								'label'       => esc_html__( 'Background Color', 'elementskit-lite' ),
+								'placeholder' => '#3b5998',
+								'value'       => ( ! isset( $user_data['fbm_module']['bg_color'] ) ) ? '#3b5998' : esc_html( $user_data['fbm_module']['bg_color'] ),
+							)
+						);
+						?>
+
+						<?php
+						$this->utils->input(
+							array(
 								'type'    => 'switch',
 								'name'    => 'user_data[fbm_module][is_open]',
 								'label'   => esc_html__( 'Show Dialog Box', 'elementskit-lite' ),
@@ -317,7 +317,7 @@ $pro_active = ( in_array( 'elementskit/elementskit.php', apply_filters( 'active_
 
 						<div><?php esc_html_e('Please add below domain as white listed in page advance messaging option', 'elementskit-lite'); ?> <a
 									href="https://prnt.sc/u4zh96" target="_blank"><?php esc_html_e('how?', 'elementskit-lite'); ?></a></div>
-						<div style="font-weight: bold;font-style: italic;color: blue;padding: 3px;"><?php echo esc_url(site_url()); ?></div>
+						<div style="font-weight: bold;font-style: italic;color: #183ad6;padding: 3px;"><?php echo esc_url(site_url()); ?></div>
 					</div>
 				</div>
 
@@ -364,11 +364,6 @@ $pro_active = ( in_array( 'elementskit/elementskit.php', apply_filters( 'active_
 
 						<div class="ekit-admin-accordion-btn-group">
 
-							<a href="https://token.wpmet.com/social_token.php?provider=dribbble"
-							   class="ekit-admin-access-token ekit-admin-accordion-btn" target="_blank">
-								<?php echo esc_html__( 'Get access token', 'elementskit-lite' ); ?>
-							</a>
-
 							<?php if ( did_action( 'elementskit/loaded' ) ) : ?>
 								<a class="ekit-admin-access-token cache_clean_social_provider ekit-admin-accordion-btn"
 								   data-provider="dribble_feed"
@@ -376,6 +371,11 @@ $pro_active = ( in_array( 'elementskit/elementskit.php', apply_filters( 'active_
 									<?php echo esc_html__( 'Clear Cache', 'elementskit-lite' ); ?>
 								</a>
 							<?php endif; ?>
+
+							<a href="https://token.wpmet.com/social_token.php?provider=dribbble"
+							   class="ekit-admin-access-token ekit-admin-accordion-btn" target="_blank">
+								<?php echo esc_html__( 'Get access token', 'elementskit-lite' ); ?>
+							</a>
 
 						</div>
 					</div>
@@ -729,7 +729,8 @@ $pro_active = ( in_array( 'elementskit/elementskit.php', apply_filters( 'active_
 							)
 						);
 						?>
-						<p>
+						<p class="ekit-admin-user-data-note">
+							<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#121116" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path></svg>
 							<?php echo esc_html__('This is an experimental feature that you may try out. If you encounter any issues with Elementskit icons, simply disable this feature.', 'elementskit-lite'); ?>
 						</p>
 					</div>

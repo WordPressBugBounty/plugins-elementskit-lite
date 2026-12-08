@@ -38,6 +38,10 @@ class Init {
 			add_filter( 'elementor/documents/get/post_id', [ $this, 'wpml_template_translation' ] );
 		}
 
+		// Image Accordion items have three URL controls, which wpml-config.xml cannot keep
+		// apart (same-named "url" sub-fields override each other), so it is registered here.
+		add_filter( 'wpml_elementor_widgets_to_translate', [ $this, 'register_image_accordion' ] );
+
 		// Brace-to-span bridge for every ElementsKit field that uses the "{...}" focused-text
 		// syntax (\ElementsKit_Lite\Utils::kspan): Heading title, Heading shadow text and
 		// Testimonial designation. WPML registers these under generic page-builder keys
@@ -159,6 +163,29 @@ class Init {
 	 */
 	public function span_to_braces( $text ) {
 		return preg_replace( '/<span>(.*?)<\/span>/s', '{$1}', $text );
+	}
+
+	/**
+	 * Registers the Image Accordion widget for WPML translation.
+	 *
+	 * @see https://wpml.org/documentation/plugins-compatibility/elementor/how-to-add-wpml-support-to-custom-elementor-widgets/
+	 *
+	 * @param array $widgets Widgets WPML translates, keyed by widget name.
+	 * @return array
+	 */
+	public function register_image_accordion( $widgets ) {
+		if ( ! class_exists( '\WPML_Elementor_Module_With_Items' ) ) {
+			return $widgets;
+		}
+
+		// Loaded by the plugin autoloader (compatibility/wpml/modules/image-accordion.php).
+		$widgets['elementskit-image-accordion'] = [
+			'conditions'        => [ 'widgetType' => 'elementskit-image-accordion' ],
+			'fields'            => [],
+			'integration-class' => Modules\Image_Accordion::class,
+		];
+
+		return $widgets;
 	}
 
 	/**

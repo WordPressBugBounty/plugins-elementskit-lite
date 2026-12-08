@@ -2,9 +2,9 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ElementsKit Lite 4.3.0\n"
+"Project-Id-Version: ElementsKit Lite 4.4.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/elementskit-lite\n"
-"POT-Creation-Date: 2026-11-29 08:57:58+00:00\n"
+"POT-Creation-Date: 2026-12-08 04:03:37+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -39,6 +39,106 @@ msgstr ""
 
 #: widgets/blog-posts/blog-posts.php:195
 msgid "6"
+msgstr ""
+
+#: compatibility/wpml/modules/image-accordion.php:45
+msgid "Image Accordion: Title"
+msgstr ""
+
+#: compatibility/wpml/modules/image-accordion.php:47
+msgid "Image Accordion: Button Label"
+msgstr ""
+
+#: compatibility/wpml/modules/image-accordion.php:49
+msgid "Image Accordion: Link URL"
+msgstr ""
+
+#: config/module-list.php:46
+msgid "Add the ElementsKit icon library to every icon control."
+msgstr ""
+
+#: config/module-list.php:54
+msgid "Build site-wide headers and footers with Elementor and set where they show."
+msgstr ""
+
+#: config/module-list.php:62
+msgid "Add rich, multi-column dropdowns to any WordPress menu."
+msgstr ""
+
+#: config/module-list.php:70
+msgid "Snap sections into full-screen slides with dot navigation."
+msgstr ""
+
+#: config/module-list.php:78
+msgid "Create your own Elementor widgets without writing a plugin."
+msgstr ""
+
+#: config/module-list.php:86
+msgid "Layered scroll and mouse-move motion for backgrounds."
+msgstr ""
+
+#: config/module-list.php:94
+msgid "Pin any section, column or widget while visitors scroll."
+msgstr ""
+
+#: config/module-list.php:102
+msgid "Add a Facebook Messenger chat button to your site."
+msgstr ""
+
+#: config/module-list.php:110
+msgid "Show or hide content by device, date, role or login state."
+msgstr ""
+
+#: config/module-list.php:118
+msgid "Copy sections from one site and paste them into another."
+msgstr ""
+
+#: config/module-list.php:126
+msgid "Hover hints for any widget, with position and style options."
+msgstr ""
+
+#: config/module-list.php:134
+msgid "Add a reset button to Elementor Pro forms."
+msgstr ""
+
+#: config/module-list.php:142
+msgid "Send Elementor Pro form entries to a Google Sheet."
+msgstr ""
+
+#: config/module-list.php:150
+msgid "Clip images and videos to shapes or custom SVGs."
+msgstr ""
+
+#: config/module-list.php:158
+msgid "Animated particle backgrounds for hero sections."
+msgstr ""
+
+#: config/module-list.php:166
+msgid "Make a whole section, column or container clickable."
+msgstr ""
+
+#: config/module-list.php:174
+msgid "Frosted, see-through backgrounds for any element."
+msgstr ""
+
+#: config/module-list.php:182
+msgid "Swap the cursor for custom shapes, text or images."
+msgstr ""
+
+#: config/module-list.php:191
+msgid "Frosted-glass backgrounds with blur and tint controls."
+msgstr ""
+
+#: config/module-list.php:200
+msgid "Add a ribbon or badge to any element."
+msgstr ""
+
+#: config/module-list.php:209
+msgid "Reveal elements with an animation as they scroll into view."
+msgstr ""
+
+#: config/module-list.php:218
+msgid "Scroll any content in an endless, looping line."
 msgstr ""
 
 #: core/editor-promotion.php:31
@@ -215,7 +315,7 @@ msgstr ""
 msgid "which is currently NOT RUNNING on this server."
 msgstr ""
 
-#: elementskit-lite.php:422 libs/framework/attr.php:77
+#: elementskit-lite.php:422 libs/framework/attr.php:78
 #: libs/framework/views/onboard-steps/step-05.php:25 mcp/abilities.php:64
 msgid "ElementsKit"
 msgstr ""
@@ -417,6 +517,8 @@ msgid "Free"
 msgstr ""
 
 #: libs/forms/pages/template.php:327
+#: libs/framework/views/settings-sections/modules.php:90
+#: libs/framework/views/settings-sections/widgets.php:77
 msgid "Pro"
 msgstr ""
 
@@ -441,16 +543,16 @@ msgid "Limitless Options"
 msgstr ""
 
 #: libs/forms/pages/template.php:394
-#: libs/framework/views/layout-settings.php:39 libs/pro-label/views/modal.php:9
+#: libs/framework/views/layout-settings.php:36 libs/pro-label/views/modal.php:9
 #: plugin.php:196
 msgid "Go Premium"
 msgstr ""
 
-#: libs/framework/attr.php:61 modules/onepage-scroll/extend-controls.php:67
+#: libs/framework/attr.php:62 modules/onepage-scroll/extend-controls.php:67
 msgid "ElementsKit Settings"
 msgstr ""
 
-#: libs/framework/attr.php:84
+#: libs/framework/attr.php:85
 #. translators: 1: Plugin name, 2: Review URL
 msgid ""
 "Enjoying %1$s? Please consider leaving us a <a href=\"%2$s\" "
@@ -538,7 +640,37 @@ msgstr ""
 msgid "Install Now"
 msgstr ""
 
+#: libs/framework/classes/widget-usage.php:62
+#: libs/framework/classes/widget-usage.php:161
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: libs/framework/classes/widget-usage.php:66
+#: libs/framework/classes/widget-usage.php:165
+msgid "Your session expired. Reload the page and try again."
+msgstr ""
+
+#: libs/framework/classes/widget-usage.php:119
+msgid "(no title)"
+msgstr ""
+
+#: libs/framework/classes/widget-usage.php:154
+#. translators: %s: nav menu item label.
+msgid "Mega Menu – %s"
+msgstr ""
+
+#: libs/framework/classes/widget-usage.php:155
+msgid "Mega Menu"
+msgstr ""
+
+#: libs/framework/controls/settings/color.php:26
+#. translators: %s: color field label
+msgid "%s hex code"
+msgstr ""
+
 #: libs/framework/controls/settings/switch.php:62
+#: libs/framework/views/settings-sections/modules.php:112
+#: libs/framework/views/settings-sections/widgets.php:220
 msgid "Live Demo"
 msgstr ""
 
@@ -552,6 +684,7 @@ msgstr ""
 
 #: libs/framework/views/init.php:16
 #: libs/framework/views/onboard-steps/step-05.php:65
+#: libs/framework/views/settings-sections/widgets.php:84
 #: modules/widget-builder/cpt.php:17 modules/widget-builder/cpt.php:20
 msgid "Widgets"
 msgstr ""
@@ -563,6 +696,7 @@ msgstr ""
 #: libs/framework/views/init.php:27
 #: libs/framework/views/onboard-steps/step-01.php:55
 #: libs/framework/views/onboard-steps/step-05.php:69
+#: libs/framework/views/settings-sections/modules.php:28
 msgid "Modules"
 msgstr ""
 
@@ -570,76 +704,77 @@ msgstr ""
 msgid "Enable disable modules"
 msgstr ""
 
-#: libs/framework/views/init.php:39
+#: libs/framework/views/init.php:37
 msgid "User Settings"
 msgstr ""
 
-#: libs/framework/views/init.php:40
+#: libs/framework/views/init.php:38
 msgid "Settings for fb, mailchimp etc"
 msgstr ""
 
-#: libs/framework/views/init.php:80
+#: libs/framework/views/init.php:53
 msgid "Configuration"
 msgstr ""
 
-#: libs/framework/views/init.php:81
+#: libs/framework/views/init.php:54
 msgid "Configuration info"
 msgstr ""
 
-#: libs/framework/views/init.php:86 widgets/mail-chimp/mail-chimp.php:286
+#: libs/framework/views/init.php:59 widgets/mail-chimp/mail-chimp.php:286
 msgid "Sign Up"
 msgstr ""
 
-#: libs/framework/views/init.php:87
+#: libs/framework/views/init.php:60
 msgid "Sign Up info"
 msgstr ""
 
-#: libs/framework/views/init.php:91
+#: libs/framework/views/init.php:64
 msgid "Website Powerup"
 msgstr ""
 
-#: libs/framework/views/init.php:92
+#: libs/framework/views/init.php:65
 msgid "Website Powerup info"
 msgstr ""
 
-#: libs/framework/views/init.php:96
+#: libs/framework/views/init.php:69
 #: modules/megamenu/views/options-menu-item.php:239
 msgid "Tutorial"
 msgstr ""
 
-#: libs/framework/views/init.php:97
+#: libs/framework/views/init.php:70
 msgid "Tutorial info"
 msgstr ""
 
-#: libs/framework/views/init.php:101
+#: libs/framework/views/init.php:74
 msgid "Surprise"
 msgstr ""
 
-#: libs/framework/views/init.php:102
+#: libs/framework/views/init.php:75
 msgid "Surprise info"
 msgstr ""
 
-#: libs/framework/views/init.php:106
+#: libs/framework/views/init.php:79
 msgid "Finalizing"
 msgstr ""
 
-#: libs/framework/views/init.php:107
+#: libs/framework/views/init.php:80
 msgid "Finalizing info"
 msgstr ""
 
-#: libs/framework/views/layout-settings.php:40
+#: libs/framework/views/layout-settings.php:37
 msgid "Get premium features"
 msgstr ""
 
-#: libs/framework/views/layout-settings.php:73
+#: libs/framework/views/layout-settings.php:70
 msgid "Disable All"
 msgstr ""
 
-#: libs/framework/views/layout-settings.php:76
+#: libs/framework/views/layout-settings.php:73
+#: libs/framework/views/settings-sections/partials/panel-all-switch.php:11
 msgid "Enable All"
 msgstr ""
 
-#: libs/framework/views/layout-settings.php:83
+#: libs/framework/views/layout-settings.php:80
 #: modules/megamenu/views/options-menu-item.php:241
 msgid "Save Changes"
 msgstr ""
@@ -916,6 +1051,10 @@ msgstr ""
 msgid "Go to WP Dashboard"
 msgstr ""
 
+#: libs/framework/views/settings-sections/dashboard.php:2
+msgid "ElementsKit: Ultimate Addon for Elementor Page Builder"
+msgstr ""
+
 #: libs/framework/views/settings-sections/dashboard.php:8
 #: libs/framework/views/settings-sections/dashboard.php:128
 msgid "Documentation Thumb"
@@ -1058,22 +1197,83 @@ msgstr ""
 msgid "Rate Now Thumb"
 msgstr ""
 
-#: libs/framework/views/settings-sections/modules.php:15
+#: libs/framework/views/settings-sections/modules.php:29
 msgid ""
-"You can disable the modules you are not using on your site. That will "
-"disable all associated assets of those modules to improve your site loading "
-"speed."
+"Site-wide features like the header & footer builder, sticky sections and "
+"effects. Turn on only what you use."
 msgstr ""
 
-#: libs/framework/views/settings-sections/modules.php:19
+#: libs/framework/views/settings-sections/modules.php:37
+#. translators: 1: modules turned on, 2: all modules
+msgid "%1$s / %2$s On"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:52
+#: libs/framework/views/settings-sections/modules.php:145
 #: modules/header-footer/cpt.php:20 modules/header-footer/cpt.php:21
 #: modules/header-footer/cpt.php:54
 msgid "Header Footer"
 msgstr ""
 
-#: libs/framework/views/settings-sections/modules.php:22
+#: libs/framework/views/settings-sections/modules.php:55
+#: libs/framework/views/settings-sections/modules.php:148
 #: modules/widget-builder/cpt.php:19 modules/widget-builder/cpt.php:51
 msgid "Widget Builder"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:60
+msgid "Show modules"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:61
+#: libs/framework/views/settings-sections/widgets.php:135
+#: modules/header-footer/init.php:62 widgets/tablepress/tablepress.php:98
+msgid "All"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:62
+#: widgets/category-list/category-list.php:198
+#: widgets/page-list/page-list.php:450 widgets/post-list/post-list.php:643
+msgid "On"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:63
+#: widgets/category-list/category-list.php:197
+#: widgets/page-list/page-list.php:449 widgets/post-list/post-list.php:642
+msgid "Off"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:118
+#: libs/framework/views/settings-sections/widgets.php:226 plugin.php:178
+#: plugin.php:191
+msgid "Documentation"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:123
+msgid "Unlock with Pro →"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:130
+msgid "No modules are on"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:131
+msgid "No modules are turned off"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:133
+msgid "Try another filter."
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:134
+msgid "Show all modules"
+msgstr ""
+
+#: libs/framework/views/settings-sections/modules.php:141
+msgid ""
+"You can disable the modules you are not using on your site. That will "
+"disable all associated assets of those modules to improve your site loading "
+"speed."
 msgstr ""
 
 #: libs/framework/views/settings-sections/usersettings.php:20
@@ -1102,7 +1302,7 @@ msgstr ""
 
 #: libs/framework/views/settings-sections/usersettings.php:102
 #: libs/framework/views/settings-sections/usersettings.php:170
-#: libs/framework/views/settings-sections/usersettings.php:376
+#: libs/framework/views/settings-sections/usersettings.php:371
 #: libs/framework/views/settings-sections/usersettings.php:495
 msgid "Clear Cache"
 msgstr ""
@@ -1139,6 +1339,14 @@ msgid "Facebook Messenger"
 msgstr ""
 
 #: libs/framework/views/settings-sections/usersettings.php:261
+msgid "Logged-in user greeting"
+msgstr ""
+
+#: libs/framework/views/settings-sections/usersettings.php:273
+msgid "Logged out user greeting"
+msgstr ""
+
+#: libs/framework/views/settings-sections/usersettings.php:285
 #: widgets/blog-posts/blog-posts.php:1365
 #: widgets/blog-posts/blog-posts.php:1447
 #: widgets/header-info/header-info.php:199 widgets/icon-box/icon-box.php:979
@@ -1149,7 +1357,7 @@ msgstr ""
 msgid "Icon Color"
 msgstr ""
 
-#: libs/framework/views/settings-sections/usersettings.php:273
+#: libs/framework/views/settings-sections/usersettings.php:297
 #: widgets/accordion/accordion.php:316 widgets/blog-posts/blog-posts.php:2037
 #: widgets/business-hours/business-hours.php:133
 #: widgets/category-list/category-list.php:112
@@ -1195,14 +1403,6 @@ msgstr ""
 msgid "Background Color"
 msgstr ""
 
-#: libs/framework/views/settings-sections/usersettings.php:285
-msgid "Logged-in user greeting"
-msgstr ""
-
-#: libs/framework/views/settings-sections/usersettings.php:297
-msgid "Logged out user greeting"
-msgstr ""
-
 #: libs/framework/views/settings-sections/usersettings.php:309
 msgid "Show Dialog Box"
 msgstr ""
@@ -1223,7 +1423,7 @@ msgstr ""
 msgid "Access token"
 msgstr ""
 
-#: libs/framework/views/settings-sections/usersettings.php:369
+#: libs/framework/views/settings-sections/usersettings.php:377
 msgid "Get access token"
 msgstr ""
 
@@ -1348,25 +1548,146 @@ msgstr ""
 msgid "Enable SVG Icon"
 msgstr ""
 
-#: libs/framework/views/settings-sections/usersettings.php:733
+#: libs/framework/views/settings-sections/usersettings.php:734
 msgid ""
 "This is an experimental feature that you may try out. If you encounter any "
 "issues with Elementskit icons, simply disable this feature."
 msgstr ""
 
-#: libs/framework/views/settings-sections/widgets.php:46
+#: libs/framework/views/settings-sections/widgets.php:73
+msgid "Update"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:74
+msgid "New"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:75
+msgid "Popular"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:76
+msgid "Freemium"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:85
+msgid ""
+"Turn off the widgets you don’t use. Their scripts and styles stop loading, "
+"so your pages get faster."
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:93
+#. translators: 1: number of widgets turned on, 2: number of widgets that can
+#. be turned on
+msgid "%1$s / %2$s Active"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:106
 msgid ""
 "You can disable the elements you are not using on your site. That will "
 "disable all associated assets of those widgets to improve your site loading "
 "speed."
 msgstr ""
 
-#: libs/framework/views/settings-sections/widgets.php:53
+#: libs/framework/views/settings-sections/widgets.php:117
+msgid "Scan your site to see which widgets are in use."
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:123
+#: libs/framework/views/settings-sections/widgets.php:128
+msgid "Scan usage"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:124
+msgid "Scan again"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:125
+msgid "Scanning…"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:130
+msgid "Turn off unused"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:134
+msgid "Show widgets"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:136
+msgid "In use"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:137
+msgid "Unused"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:138
+msgid "Turned off"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:152
+#. translators: %s: link to Elementor's Element Manager screen
+msgid ""
+"Synced with %s. A widget you turn off here is turned off there too, and the "
+"other way round."
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:153
+msgid "Elementor Element Manager"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:164
+msgid "Search widgets"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:165
+msgid "Search widgets..."
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:167
+msgid "Turn all on"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:177
 msgid "Social Media Feeds"
 msgstr ""
 
-#: libs/framework/views/settings-sections/widgets.php:57
+#: libs/framework/views/settings-sections/widgets.php:181
 msgid "%1$s"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:194
+#. translators: 1: widgets turned on in this group, 2: widgets in this group
+msgid "%1$s of %2$s on"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:280
+msgid "No widgets match your search"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:281
+msgid "No widgets to show"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:282
+msgid "No widgets are in use"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:283
+msgid "Every widget is in use"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:284
+msgid "No widgets are turned off"
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:286
+msgid "Try another search or filter."
+msgstr ""
+
+#: libs/framework/views/settings-sections/widgets.php:287
+msgid "Show all widgets"
 msgstr ""
 
 #: libs/our-plugins/our-plugins.php:423
@@ -2092,10 +2413,6 @@ msgstr ""
 msgid "No Templates found in Trash."
 msgstr ""
 
-#: modules/header-footer/init.php:62 widgets/tablepress/tablepress.php:98
-msgid "All"
-msgstr ""
-
 #: modules/header-footer/init.php:63
 #: modules/header-footer/views/modal-editor.php:19
 #: widgets/pricing/pricing.php:54 widgets/pricing/pricing.php:2442
@@ -2649,7 +2966,7 @@ msgstr ""
 msgid "These settings could not be saved. Please reload the page and try again."
 msgstr ""
 
-#: modules/megamenu/walker-nav-menu.php:377
+#: modules/megamenu/walker-nav-menu.php:376
 msgid "No content found"
 msgstr ""
 
@@ -2774,10 +3091,6 @@ msgstr ""
 
 #: plugin.php:172
 msgid "Have any special feature in mind? Let us know through the feature request."
-msgstr ""
-
-#: plugin.php:178 plugin.php:191
-msgid "Documentation"
 msgstr ""
 
 #: plugin.php:180
@@ -2919,7 +3232,7 @@ msgid ""
 "in a block editor with full customization."
 msgstr ""
 
-#: plugin.php:423
+#: plugin.php:425
 msgid "Disabled"
 msgstr ""
 
@@ -4994,16 +5307,6 @@ msgstr ""
 #: widgets/page-list/page-list.php:447 widgets/post-list/post-list.php:640
 #: widgets/pricing/pricing.php:1918
 msgid "Divider"
-msgstr ""
-
-#: widgets/category-list/category-list.php:197
-#: widgets/page-list/page-list.php:449 widgets/post-list/post-list.php:642
-msgid "Off"
-msgstr ""
-
-#: widgets/category-list/category-list.php:198
-#: widgets/page-list/page-list.php:450 widgets/post-list/post-list.php:643
-msgid "On"
 msgstr ""
 
 #: widgets/category-list/category-list.php:213 widgets/heading/heading.php:360

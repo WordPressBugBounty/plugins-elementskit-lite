@@ -7,7 +7,7 @@
 		position: fixed;
 		top: 50px;
 		right: 20px;
-		background-color: #f2295b;
+		background-color: #2B58DE;
 		color: white;
 		padding: 10px;
 		border-radius: 5px;

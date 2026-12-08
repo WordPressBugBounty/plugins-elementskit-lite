@@ -401,7 +401,9 @@ class Plugin {
 		wp_enqueue_style( 'elementskit-font-css-admin' );
 		wp_enqueue_style( 'elementskit-init-css-admin' );
 
-		wp_enqueue_script( 'ekit-admin-core', \ElementsKit_Lite::lib_url() . 'framework/assets/js/ekit-admin-core.js', array( 'jquery' ), \ElementsKit_Lite::version(), true );
+		// Bundle of src/ekit-admin-core.js: admin-script, widget-usage and dashboard-panels (the last two use wp.i18n).
+		wp_enqueue_script( 'ekit-admin-core', \ElementsKit_Lite::lib_url() . 'framework/assets/js/ekit-admin-core.js', array( 'jquery', 'wp-i18n' ), \ElementsKit_Lite::version(), true );
+		wp_set_script_translations( 'ekit-admin-core', 'elementskit-lite' );
 
 		$data['rest_url'] = get_rest_url();
 		$data['nonce']    = wp_create_nonce( 'wp_rest' );
@@ -421,6 +423,30 @@ class Plugin {
 			'ekit_admin_i18n',
 			array(
 				'disabled' => esc_html__( 'Disabled', 'elementskit-lite' ),
+			)
+		);
+
+		if ( 'toplevel_page_elementskit' === $screen->id ) {
+			// Inter for the whole ElementsKit dashboard (variable font, every weight, italic too).
+			// No version: an added ?ver= would be passed on to Google's CSS URL.
+			wp_enqueue_style( 'ekit-dashboard-inter', 'https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap', array(), null );
+
+			$this->enqueue_widget_usage();
+		}
+	}
+
+	/**
+	 * Widget usage scan + "Turn off unused" on the dashboard's Widgets tab.
+	 */
+	private function enqueue_widget_usage() {
+		wp_enqueue_style( 'ekit-widget-usage', \ElementsKit_Lite::lib_url() . 'framework/assets/css/widget-usage.css', array( 'elementskit-init-css-admin' ), \ElementsKit_Lite::version() );
+
+		// The usage script is bundled in ekit-admin-core and exits early on screens without this config.
+		wp_localize_script(
+			'ekit-admin-core',
+			'ekitWidgetUsage',
+			array(
+				'usage' => Libs\Framework\Classes\Widget_Usage::for_dashboard( Libs\Framework\Classes\Widget_Usage::get_saved() ),
 			)
 		);
 	}

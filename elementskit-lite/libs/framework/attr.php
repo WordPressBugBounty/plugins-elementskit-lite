@@ -26,6 +26,7 @@ class Attr {
 	public function __construct() {
 		$this->utils = Classes\Utils::instance();
 		new Classes\Ajax();
+		new Classes\Widget_Usage();
 
 		// register admin menus
 		add_action( 'admin_menu', array( $this, 'register_settings_menus' ) );

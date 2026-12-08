@@ -1,8 +1,5 @@
 <div class="attr-row ekit_tab_wraper_group">
 	<div class="attr-col-lg-3 attr-col-md-4">
-		<div class="ekit_logo">
-			<img src="<?php echo esc_url(self::get_url() . 'assets/images/logo-ekit.png'); ?>" height="40" />
-		</div>
 		<div class="ekit-admin-nav" id="v-elementskit-tab" role="tablist" aria-orientation="vertical">
 			<ul class="attr-nav attr-nav-tabs">
 				<li><a href="#" class="ekit-admin-nav-link ekit-admin-nav-hidden top"></a></li>
