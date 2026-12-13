@@ -39,8 +39,12 @@ class ElementsKit_Widget_We_Forms extends Widget_Base {
     public function get_help_url() {
         return 'https://wpmet.com/doc/we-forms/';
     }
+    /**
+     * weForms output carries per-request state (nonces, messages). It must
+     * not be stored in Elementor's element cache, or cached nonces go stale.
+     */
     protected function is_dynamic_content(): bool {
-        return false;
+        return true;
     }
     protected function register_controls() {
         $this->start_controls_section(

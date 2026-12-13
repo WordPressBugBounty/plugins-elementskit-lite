@@ -42,8 +42,12 @@ class ElementsKit_Widget_Fluent_Forms extends Widget_Base {
         return ['ekit-fluent-forms'];
     }
 
+    /**
+     * Fluent Forms output carries per-request state (nonces, messages). It must
+     * not be stored in Elementor's element cache, or cached nonces go stale.
+     */
     protected function is_dynamic_content(): bool {
-        return false;
+        return true;
     }
 
 	public function has_widget_inner_wrapper(): bool {

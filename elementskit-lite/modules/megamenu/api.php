@@ -16,37 +16,30 @@ class Megamenu_Api extends Core\Handler_Api {
 		return current_user_can( 'manage_options' ) && ( is_multisite() ? is_super_admin() : current_user_can( 'unfiltered_html' ) );
 	}
 
-	private function sanitize_icon_class( $icon_class ) {
-		$classes = preg_split( '/\s+/', sanitize_text_field( wp_unslash( $icon_class ) ) );
-		$classes = array_filter( array_map( 'sanitize_html_class', $classes ) );
-
-		return implode( ' ', $classes );
-	}
-
-	private function sanitize_color( $color ) {
-		$color = sanitize_text_field( wp_unslash( $color ) );
-
-		return sanitize_hex_color( $color ) ? $color : '';
-	}
-
 	private function sanitize_menuitem_settings( $settings ) {
 		$settings = is_array( $settings ) ? wp_unslash( $settings ) : array();
 
-		return array(
+		$sanitized = array(
 			'menu_id'                         => isset( $settings['menu_id'] ) ? absint( $settings['menu_id'] ) : 0,
 			'menu_has_child'                  => isset( $settings['menu_has_child'] ) ? sanitize_text_field( $settings['menu_has_child'] ) : '',
 			'menu_enable'                     => empty( $settings['menu_enable'] ) ? 0 : 1,
-			'menu_icon'                       => isset( $settings['menu_icon'] ) ? $this->sanitize_icon_class( $settings['menu_icon'] ) : '',
-			'menu_icon_color'                 => isset( $settings['menu_icon_color'] ) ? $this->sanitize_color( $settings['menu_icon_color'] ) : '',
-			'menu_badge_text'                 => isset( $settings['menu_badge_text'] ) ? sanitize_text_field( $settings['menu_badge_text'] ) : '',
-			'menu_badge_color'                => isset( $settings['menu_badge_color'] ) ? $this->sanitize_color( $settings['menu_badge_color'] ) : '',
-			'menu_badge_background'           => isset( $settings['menu_badge_background'] ) ? $this->sanitize_color( $settings['menu_badge_background'] ) : '',
-			'mobile_submenu_content_type'     => isset( $settings['mobile_submenu_content_type'] ) ? sanitize_key( $settings['mobile_submenu_content_type'] ) : 'builder_content',
 			'vertical_megamenu_position_type' => isset( $settings['vertical_megamenu_position_type'] ) ? sanitize_key( $settings['vertical_megamenu_position_type'] ) : 'relative_position',
 			'vertical_menu_width'             => isset( $settings['vertical_menu_width'] ) ? sanitize_text_field( $settings['vertical_menu_width'] ) : '',
 			'megamenu_width_type'             => isset( $settings['megamenu_width_type'] ) ? sanitize_key( $settings['megamenu_width_type'] ) : 'default_width',
 			'megamenu_ajax_load'              => isset( $settings['megamenu_ajax_load'] ) && 'yes' === $settings['megamenu_ajax_load'] ? 'yes' : 'no',
 		);
+
+		/**
+		 * Filters the sanitized menu item settings before they are saved.
+		 *
+		 * Extensions that add their own fields to the menu item modal sanitize
+		 * and add those fields here. Returned keys overwrite the stored ones;
+		 * stored keys left out are kept as they are.
+		 *
+		 * @param array $sanitized Sanitized settings.
+		 * @param array $settings  Raw, unslashed settings from the request.
+		 */
+		return apply_filters( 'elementskit/megamenu/sanitize_menuitem_settings', $sanitized, $settings );
 	}
 
 	public function get_save_menuitem_settings() {
@@ -60,8 +53,17 @@ class Megamenu_Api extends Core\Handler_Api {
 				array( 'status' => rest_authorization_required_code() )
 			);
 		}
-		$settings           = $this->sanitize_menuitem_settings( $this->request['settings'] );
-		$menu_item_id       = $settings['menu_id'];
+		$settings     = $this->sanitize_menuitem_settings( $this->request['settings'] );
+		$menu_item_id = $settings['menu_id'];
+
+		// keep stored values no active extension submitted this time (for
+		// example icons saved while ElementsKit Pro was active), so saving
+		// with the extension switched off does not wipe them
+		$stored = json_decode( (string) get_post_meta( $menu_item_id, Init::$menuitem_settings_key, true ), true );
+		if ( is_array( $stored ) ) {
+			$settings = array_merge( $stored, $settings );
+		}
+
 		$menu_item_settings = wp_json_encode( $settings, JSON_UNESCAPED_UNICODE );
 		update_post_meta( $menu_item_id, Init::$menuitem_settings_key, $menu_item_settings );
 
@@ -85,10 +87,50 @@ class Megamenu_Api extends Core\Handler_Api {
 		return (array) json_decode( $data );
 	}
 
-	public function get_megamenu_content() {
-		$menu_item_id = intval($this->request['id']);
+	/**
+	 * Whether a post is the published mega menu content of a nav menu item with Mega Menu on.
+	 *
+	 * The content endpoint is public (ajax-loaded panels are fetched by visitors), so it must
+	 * serve nothing else: without this, any published post, page or template (e.g. Elementor
+	 * library templates, header / footer templates) could be read by its ID.
+	 *
+	 * Mirrors what the walker renders: an `elementskit_content` post whose slug is
+	 * `dynamic-content-megamenu-menuitem{item ID}` (see Walker get_megamenu_content_post()),
+	 * whose menu item has `menu_enable` on. With WPML the content belongs to the default-language
+	 * item, which is the one checked here.
+	 *
+	 * The slug is checked rather than the title: the title can be edited, the slug of these
+	 * hidden content posts is not exposed for editing.
+	 *
+	 * @param int $content_id Post ID of the content.
+	 * @return bool
+	 */
+	private function is_megamenu_content( $content_id ) {
+		if ( 'elementskit_content' !== get_post_type( $content_id )
+			|| 'publish' !== get_post_status( $content_id )
+			|| post_password_required( $content_id ) ) {
+			return false;
+		}
 
-		if ('publish' !== get_post_status ($menu_item_id) || post_password_required($menu_item_id)) {
+		if ( ! preg_match( '/^dynamic-content-megamenu-menuitem(\d+)$/', (string) get_post_field( 'post_name', $content_id, 'raw' ), $matches ) ) {
+			return false;
+		}
+
+		$menu_item_id = (int) $matches[1];
+
+		if ( 'nav_menu_item' !== get_post_type( $menu_item_id ) ) {
+			return false;
+		}
+
+		$item_settings = json_decode( (string) get_post_meta( $menu_item_id, Init::$menuitem_settings_key, true ), true );
+
+		return is_array( $item_settings ) && ! empty( $item_settings['menu_enable'] );
+	}
+
+	public function get_megamenu_content() {
+		$content_id = absint( $this->request['id'] );
+
+		if ( ! $this->is_megamenu_content( $content_id ) ) {
 			return '';
 		}
 
@@ -102,7 +144,7 @@ class Megamenu_Api extends Core\Handler_Api {
 		ob_start();
 
 		try {
-			$output = \ElementsKit_Lite\Utils::render_elementor_content( $menu_item_id, true );
+			$output = \ElementsKit_Lite\Utils::render_elementor_content( $content_id, true );
 		} finally {
 			while ( ob_get_level() > $buffer_level ) {
 				ob_end_clean();

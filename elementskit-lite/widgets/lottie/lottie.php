@@ -508,10 +508,25 @@ class ElementsKit_Widget_Lottie extends Widget_Base {
 
 
         if ( !empty($settings['ekit_lottie_link']['url']) && $settings['ekit_lottie_link']['url'] ):
-            $this->add_render_attribute( 'wrapper', 'class', 'met_d--block' );
-            $this->add_link_attributes( 'link', $settings['ekit_lottie_link'] );
-        
-            echo '<a '. $this->get_render_attribute_string( 'link' ) .' '. $this->get_render_attribute_string( 'wrapper' ) .'>&nbsp;</a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_render_attribute_string Already escaped by elementor 
+            $link = $settings['ekit_lottie_link'];
+
+            // Drop class, id and data-* custom attributes: they could make the link look like
+            // .ekit_lottie or carry a data-path. Keys are read the way Elementor parses them.
+            if ( ! empty( $link['custom_attributes'] ) && is_string( $link['custom_attributes'] ) ) {
+                $link['custom_attributes'] = implode( ',', array_filter( explode( ',', $link['custom_attributes'] ), function ( $pair ) {
+                    $parts = explode( '|', $pair );
+                    preg_match( '/[-_a-z0-9]+/', mb_strtolower( $parts[0] ), $key );
+
+                    return ! empty( $key[0] ) && ! in_array( $key[0], [ 'class', 'id' ], true ) && 0 !== strpos( $key[0], 'data-' );
+                } ) );
+            }
+
+            $this->add_link_attributes( 'link', $link );
+            $this->add_render_attribute( 'link', 'class', [ 'ekit_lottie_link', 'met_d--block' ] );
+
+            // The link gets its own element: its custom attributes (e.g. data-path) must never
+            // land on .ekit_lottie, the element lottie.init.js reads the animation source from.
+            echo '<a '. $this->get_render_attribute_string( 'link' ) .'><div '. $this->get_render_attribute_string( 'wrapper' ) .'>&nbsp;</div></a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_render_attribute_string Already escaped by elementor
         else:
             echo '<div '. $this->get_render_attribute_string( 'wrapper' ) .'>&nbsp;</div>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- get_render_attribute_string Already escaped by elementor
         endif;

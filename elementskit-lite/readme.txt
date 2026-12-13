@@ -4,7 +4,7 @@ Tags: Elementor addons, mega menu builder,  header footer builder, elementor add
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.4.0
+Stable tag: 4.5.0
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -59,10 +59,6 @@ https://www.youtube.com/watch?v=VhBl3dHT5SY
 
 ⭐ Fully **Responsive website** for mobile, desktop, & tab
 
-⭐ No extra loading time for web pages
-
-⭐ Expert support team available **24/7**
-
 ⭐ Build with the same Elementor interface
 
 ⭐ Packed with **attractive animation** effects
@@ -71,12 +67,6 @@ https://www.youtube.com/watch?v=VhBl3dHT5SY
 ### Free WordPress Templates for Elementor Page Builder
 
 ElementsKit is a popular Elementor addon among millions of users that eliminates the need to design from scratch. It ships with over **1250+** pre-made section blocks and **50+** [ready-made Elementor templates](https://wpmet.com/plugin/elementskit/templates/) for designing a full website, including Elementor header footer templates & Elementor mega menu templates. Whatever niche or industry, you’re working with, ElementsKit page builder addon layout library includes unique Elementor templates designed with royalty-free images.
-
-### Build Fast & Stylish Elementor Sites:
-
-**Modular-Based & Lightweight:** To ensure no additional bloat on website performance, enable only needed widgets or modules with this modular-based page builder plugin.
-
-**Completely Customizable:** Widgets & modules come with powerful styling controls to customize every pixel of Elementor sites.
 
 ### 50+ FREE ELEMENTOR WIDGETS
 l styling controls to customize every pixel of Elementor sites.
@@ -87,15 +77,11 @@ If you’re looking for a free Elementor addon, ElementsKit offers a complete pa
 
 ✅[ **Heading** ](https://wpmet.com/plugin/elementskit/heading/?utm_source=org&utm_medium=readme)  – Design custom style headings. (Free WordPress Header Footer Builder)
 
-✅[ **Button** ](https://wpmet.com/plugin/elementskit/button/?utm_source=org&utm_medium=readme) – Add amazing buttons with text, color, icons.
-
 ✅[ **Team** ](https://wpmet.com/plugin/elementskit/team/?utm_source=org&utm_medium=readme) – Customize team section with members' names, positions, bios, etc.
 
 ✅[ **Accordion** ](https://wpmet.com/plugin/elementskit/accordion/?utm_source=org&utm_medium=readme) – Display texts in a foldable & concise way.
 
 ✅[ **Tab** ](https://wpmet.com/plugin/elementskit/tab/?utm_source=org&utm_medium=readme) – Show texts divided into horizontal or vertical tabs with titles.
-
-✅[ **Social Icons** ](https://wpmet.com/plugin/elementskit/social-media/?utm_source=org&utm_medium=readme) – Display & link to any social media icons.
 
 ✅[ **Client Logo** ](https://wpmet.com/plugin/elementskit/client-logo/?utm_source=org&utm_medium=readme) – Showcase your client & sponsor logos with different styles.
 
@@ -133,8 +119,6 @@ If you’re looking for a free Elementor addon, ElementsKit offers a complete pa
 
 ✅[ **Page List** ](https://wpmet.com/plugin/elementskit/page-list/?utm_source=org&utm_medium=readme) – Arrange & customize your list of pages in horizontal or vertical layout.
 
-✅[ **Drop Caps** ](https://wpmet.com/plugin/elementskit/drop-caps/?utm_source=org&utm_medium=readme) – Design content's starting letter in a stylish, large, & capitalized format.
-
 ✅[ **Dual Button** ](https://wpmet.com/plugin/elementskit/dual-button-2/?utm_source=org&utm_medium=readme) – Display two buttons side by side in Elementor.
 
 ✅[ **Business Hours** ](https://wpmet.com/plugin/elementskit/business-hours/?utm_source=org&utm_medium=readme) – Inform opening hours to users clearly.
@@ -145,7 +129,13 @@ If you’re looking for a free Elementor addon, ElementsKit offers a complete pa
 
 ✅[ **TablePress** ](https://wpmet.com/plugin/elementskit/tablepress/?utm_source=org&utm_medium=readme) – Create and style nice responsive data tables.
 
-✅[ **Back to Top** ](https://wpmet.com/plugin/elementskit/back-to-top/?utm_source=org&utm_medium=readme)- Style the back-to-top button easily.
+✅[ **Back to Top** ](https://wpmet.com/plugin/elementskit/back-to-top/?utm_source=org&utm_medium=readme) 
+
+✅[ **Button** ](https://wpmet.com/plugin/elementskit/button/?utm_source=org&utm_medium=readme)  
+
+✅[ **Drop Caps** ](https://wpmet.com/plugin/elementskit/drop-caps/?utm_source=org&utm_medium=readme)  
+
+✅[ **Social Icons** ](https://wpmet.com/plugin/elementskit/social-media/?utm_source=org&utm_medium=readme)
 
 ### ElementsKit Elementor Addon Featuring Free Header Widgets
 Experience a no-cost WordPress site header navigation functions like dropdown menu, hamburger menu, offcanvas menu. Also, customize header info items like logos, text, address, social icons and display a functional search bar.
@@ -153,7 +143,7 @@ Experience a no-cost WordPress site header navigation functions like dropdown me
 **<strong>Free Elementor Widgets for Header Styling</strong><br/>🔶 [ElementsKit Nav Menu](https://wpmet.com/plugin/elementskit/nav-menu/?utm_source=org&utm_medium=readme) 🔶 [Header Offcanvas](https://wpmet.com/plugin/elementskit/header-offcanvas/?utm_source=org&utm_medium=readme) 🔶 [Header Search](https://wpmet.com/plugin/elementskit/header-search/?utm_source=org&utm_medium=readme) 🔶[Header Info](https://wpmet.com/plugin/elementskit/header-info/?utm_source=org&utm_medium=readme) 🔶**
 
 ### Blog Post Addon for Elementor
-Display and organize your blog posts in flexible blog layout options like grid, list, tab, etc. ElementsKit covers various blog post widgets that make it easy for visitors to navigate to your popular, related, recent blog posts, or a based on aspecific category through an intuitive blog post structure.
+Display and organize your blog posts in flexible blog layout options like grid, list, tab, etc. ElementsKit covers various blog post widgets to navigate to your popular, related, recent blog posts, or a based on aspecific category through an intuitive blog post structure.
 
 🔶 [**Blog Posts**](https://wpmet.com/plugin/elementskit/blog/?utm_source=org&utm_medium=readme) 🔶 [**Post Tab**](https://wpmet.com/plugin/elementskit/post-tab/?utm_source=org&utm_medium=readme) 🔶 [**Post List**](https://wpmet.com/plugin/elementskit/post-list/?utm_source=org&utm_medium=readme') 🔶 [**Post Grid**](https://wpmet.com/plugin/elementskit/post-grid/?utm_source=org&utm_medium=readme) 🔶 [**Category List**](https://wpmet.com/plugin/elementskit/category-list/?utm_source=org&utm_medium=readme)🔶
 
@@ -275,7 +265,7 @@ Social media integration widgets for Elementor websites:
 
 **<strong></strong><br />🔶 [Facebook Feed](https://wpmet.com/plugin/elementskit/facebook-feed/?utm_source=org&utm_medium=readme) 🔶[Instagram Feed](https://wpmet.com/plugin/elementskit/instagram/?utm_source=org&utm_medium=readme) 🔶  [Twitter Feed](https://wpmet.com/plugin/elementskit/twitter/?utm_source=org&utm_medium=readme) 🔶[Pinterest Feed](https://wpmet.com/plugin/elementskit/pinterest-feed/?utm_source=org&utm_medium=readme)  🔶**
 
-You can enable chat-head or a click to chat option on your Elementor website to easily integrate Messenger & WhatsApp.
+Enable chat-head or a click to chat option on your Elementor website to easily integrate Messenger & WhatsApp.
 **<strong></strong><br />🔶 [Facebook Messenger Module](https://wpmet.com/doc/facebook-messenger/?utm_source=org&utm_medium=readme) 🔶 [WhatsApp](https://wpmet.com/plugin/elementskit/whatsapp/?utm_source=org&utm_medium=readme)  🔶**
 
 Also, creative professionals can use this Elementor addon for building their professional-level portfolio website. It has Elementor widgets:
@@ -338,8 +328,20 @@ ElementsKit is brought to you by Wpmet, a name trusted by 1,000,000+ satisfied u
  – 📂 [Browse Changelogs](https://wpmet.com/plugin/elementskit/roadmaps/#updates)
  – 🧲 [Youtube Channel](https://www.youtube.com/c/Wpmet/videos)
 
-###  😍 LOVE ElementsKit Elementor Addon?
-⭐️  Rate us on [WordPress](https://wordpress.org/support/plugin/elementskit-lite/reviews/#new-post)
+###  😍 Rate [ElementsKit Elementor Addon?](https://wordpress.org/support/plugin/elementskit-lite/reviews/#new-post)
+
+== External services ==  
+ElementsKit connects to the following external services only when you take the described action following its [privacy policy](https://wpmet.com/privacy-policy/).
+
+**[\[Wpmet API\]](api.wpmet.com)** 
+
+-   Email subscribe: On onboarding email entry or clicking "Confirm & Apply", your email and plugin slug are sent [here](https://api.wpmet.com/public/plugin-subscribe/).
+-   Deactivation feedback: On clicking "Submit & Deactivate", your feedback, site URL, active widgets/modules, license type, and environment details are sent. "[Skip & Deactivate](https://api.wpmet.com/public/plugin-unsubscribe/)" sends nothing.
+-   Template library: On opening the library or inserting a template, the package type (and license key if Pro) is sent [here](https://api.wpmet.com/public/layout-manager-api/).
+-   Dashboard news: Only if you opt in to diagnostic sharing, static JSON is downloaded from [here](https://api.wpmet.com/public/jhanda/) and [here](https://api.wpmet.com/public/stories/). No site data is sent.
+
+**[Mailchimp](https://www.intuit.com/privacy/statement/):** Only when using the Mailchimp widget, your API key fetches audience lists and visitor form submissions are sent to the [Mailchimp API](https://%3Cdc%3E.api.mailchimp.com/).  
+**[Google](https://policies.google.com/privacy):** Fonts load from [Google Fonts](https://fonts.googleapis.com/) in wp-admin, sharing the visitor's IP. The onboarding video embeds from [YouTube](https://www.youtube.com/t/terms) only on play.
 
 
 ### ✨ OUR OTHER PLUGINS
@@ -349,15 +351,25 @@ ElementsKit is brought to you by Wpmet, a name trusted by 1,000,000+ satisfied u
 👉 **[GutenKit](https://wpgutenkit.com/?utm_source=org&utm_medium=readme)** – Build websites **10x Faster** with ZERO coding in the Gutenberg Block Editor.
 👉 **[EmailKit](https://wpmet.com/plugin/emailkit/?utm_source=org&utm_medium=readme)** – Effortless way to change your email-building experience.
 👉 **[GetGenie Ai](https://getgenie.ai/?utm_source=org&utm_medium=readme)** – An advanced Ai assistant for SEO-friendly content.
-👉 **[Wp Social](https://wpmet.com/plugin/wp-social/?utm_source=org&utm_medium=readme)** – Leverage Wp Social to add Social Login, Social Counter, and Social Login to your website.
-👉 **[Wp Ultimate Review](https://products.wpmet.com/review/)** – Manage customer reviews with the Wp Ultimate Review plugin.
 👉 **[PopupKit](https://wordpress.org/plugins/popup-builder-block/?utm_source=org&utm_medium=readme)** – Build exceptional popup for diverse needs within the WordPress block editor.
 👉 **[TableKit](https://wordpress.org/plugins/table-builder-block/?utm_source=org&utm_medium=readme)** – Make fully-customizable multipurpose table & generate data table within Gutenberg block editor.
-👉 [**Genie Image**](https://wordpress.org/plugins/genie-image-ai/?utm_source=org&utm_medium=readme) – Generate images directly on your WordPress website with the magic of AI.
 
 Visit  [wpmet](https://wpmet.com/?utm_source=org&utm_medium=readme) for essential WordPress [Tutorials, Tips & Tricks](https://wpmet.com/blog)!
 
 == Changelog ==
+
+= ElementsKit Elementor Addons Version: 4.5.0 (2026-12-13) =
+* Added: Mega Menu - Hooks that let extensions add their own menu item options.
+* Improved: Countdown Timer, Image Comparison and MailChimp widgets - Input sanitization.
+* Improved: Readme privacy information and a new External services section.
+* Tweak: Mega Menu - Icon, badge and mobile submenu options moved to ElementsKit Pro; settings saved by Pro are kept.
+* Tweak: Template Library - The button now offers an optional GutenKit install.
+* Fixed: Fluent Forms and weForms - Expired nonces shown from cache.
+* Security: Contact Form 7 and WPForms - Stored XSS via Elementor cache.
+* Security: Mega Menu - Content request now only returns Mega Menu content. Reported by Priyanshu Kumar Thakur.
+* Security: Header Search - Search text from the URL can no longer run shortcodes on the page. Reported via Patchstack.
+* Security: Lottie - Animation source is now restricted on every save path, including Link custom attributes and REST requests. Reported by Santh via Patchstack.
+
 = ElementsKit Elementor Addons Version: 4.4.0 (2026-12-07) =
 * Added: Elements Manager - Widget usage scan with "Used" / "Unused" badges and a "Used in N places" list.
 * Added: Elements Manager - "Turn off unused" button with Undo, plus filters and search on the Widgets tab.

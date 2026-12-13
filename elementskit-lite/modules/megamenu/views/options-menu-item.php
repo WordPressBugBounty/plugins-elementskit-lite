@@ -5,10 +5,15 @@
 				<ul class="tb-nav tb-nav-tabs ekit_menu_control_nav" role="tablist">
 					<li role="presentation" id="attr_content_nav" class="attr-active"><a class="attr-nav-link" href="#attr_content_tab" aria-controls="attr_content_tab"
 							role="tab" data-attr-toggle="tab"><?php esc_html_e( 'Content', 'elementskit-lite' ); ?></a></li>
-					<li role="presentation" id="attr_icon_nav"><a class="attr-nav-link ekit-<?php echo esc_attr(ElementsKit_Lite::package_type()); ?>-labal" href="#attr_icon_tab" aria-controls="attr_icon_tab" role="tab"
-							data-attr-toggle="tab"><?php esc_html_e( 'Icon', 'elementskit-lite' ); ?></a></li>
-					<li role="presentation" id="attr_badge_nav"><a class="attr-nav-link ekit-<?php echo esc_attr(ElementsKit_Lite::package_type()); ?>-labal" href="#attr_badge_tab" aria-controls="attr_badge_tab"
-							role="tab" data-attr-toggle="tab"><?php esc_html_e( 'Badge', 'elementskit-lite' ); ?></a></li>
+					<?php
+					/**
+					 * Fires after the Content tab in the menu item modal's tab list.
+					 *
+					 * Extensions print their own `<li role="presentation">` tab here,
+					 * paired with a pane printed on `elementskit/megamenu/item_modal_tab_panes`.
+					 */
+					do_action( 'elementskit/megamenu/item_modal_nav_tabs' );
+					?>
 					<li role="presentation" id="attr_setting_nav"><a class="attr-nav-link" href="#attr_vertical_menu_setting_tab" aria-controls="attr_vertical_menu_setting_tab"
 							role="tab" data-attr-toggle="tab"><?php esc_html_e( 'Setting', 'elementskit-lite' ); ?></a></li>
 				</ul>
@@ -44,53 +49,29 @@
 								</svg>
 							</button>
 
-							<div id="mobile_submenu_content_type" class="ekit-<?php echo esc_attr(ElementsKit_Lite::package_type()); ?>-labal ekit-<?php echo esc_attr(ElementsKit_Lite::package_type()); ?>-labal-container">
-								<?php $ekit_mm_mobile_note = __( 'Builder content will render the megamenu layout on mobile devices.', 'elementskit-lite' ); ?>
-								<div class="ekit-mm-group-head">
-									<strong class="ekit-mm-group-title"><?php esc_html_e( 'Mobile Submenu Display', 'elementskit-lite' ); ?></strong>
-									<span class="ekit-mm-tip" tabindex="0" role="img" aria-label="<?php echo esc_attr( $ekit_mm_mobile_note ); ?>">
-										<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-											<circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.3"></circle>
-											<path d="M8 10.75v-3.5M8 5.05h.008" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
-										</svg>
-										<span class="ekit-mm-tip-text" aria-hidden="true"><?php echo esc_html( $ekit_mm_mobile_note ); ?></span>
-									</span>
-								</div>
-								<div class="ekit-mm-choice-grid">
-									<input class="ekit-mm-choice-input" type="radio" id="ekit_mm_content_type_builder" name="content_type" checked value="builder_content">
-									<label class="ekit-mm-choice" for="ekit_mm_content_type_builder">
-										<span class="ekit-mm-choice-icon">
-											<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-												<path d="M12.0718 18.3334H10.8337V17.0952C10.8337 16.7023 10.9898 16.3255 11.2676 16.0476L15.3233 11.9921C15.7572 11.5582 16.4607 11.5582 16.8945 11.9921L17.175 12.2726C17.6088 12.7065 17.6088 13.41 17.175 13.844L13.1192 17.8995C12.8415 18.1773 12.4647 18.3334 12.0718 18.3334Z" stroke="#13151D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-												<path d="M15.8337 8.33335V7.50002C15.8337 4.75016 15.8337 3.37523 14.9795 2.52096C14.1251 1.66669 12.7502 1.66669 10.0004 1.66669H8.33371C5.58384 1.66669 4.20891 1.66669 3.35463 2.52096C2.50037 3.37523 2.50037 4.75016 2.50037 7.50002V13.3334C2.50037 15.2824 2.50037 16.2569 2.94742 16.9684C3.18054 17.3394 3.49426 17.6532 3.86527 17.8863C4.57676 18.3334 5.55129 18.3334 7.50037 18.3334" stroke="#13151D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-												<path d="M9.16711 5H12.5004" stroke="#13151D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-												<path d="M5.83374 8.33331H12.5004" stroke="#13151D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-												<path d="M5.83374 11.6667H10.8337" stroke="#13151D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-						 					</svg>
-										</span>
-										<span class="ekit-mm-choice-mark"></span>
-										<span class="ekit-mm-choice-title"><?php esc_html_e( 'Builder Content', 'elementskit-lite' ); ?></span>
-										<span class="ekit-mm-choice-desc"><?php esc_html_e( 'Use the Elementor builder layout', 'elementskit-lite' ); ?></span>
-									</label>
-									<input class="ekit-mm-choice-input" type="radio" id="ekit_mm_content_type_list" name="content_type" value="submenu_list">
-									<label class="ekit-mm-choice" for="ekit_mm_content_type_list">
-										<span class="ekit-mm-choice-icon">
-											<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-												<path d="M8.33008 4.16666H17.4968" stroke="#13151D" stroke-width="1.5" stroke-linecap="round"/>
-												<path d="M2.49677 4.16666H4.5801" stroke="#13151D" stroke-width="1.5" stroke-linecap="round"/>
-												<path d="M8.33008 10H17.4968" stroke="#13151D" stroke-width="1.5" stroke-linecap="round"/>
-												<path d="M2.49677 10H4.5801" stroke="#13151D" stroke-width="1.5" stroke-linecap="round"/>
-												<path d="M8.33008 15.8333H17.4968" stroke="#13151D" stroke-width="1.5" stroke-linecap="round"/>
-												<path d="M2.49677 15.8333H4.5801" stroke="#13151D" stroke-width="1.5" stroke-linecap="round"/>
-											</svg>
-										</span>
-										<span class="ekit-mm-choice-mark"></span>
-										<span class="ekit-mm-choice-title"><?php esc_html_e( 'WP Submenu List', 'elementskit-lite' ); ?></span>
-										<span class="ekit-mm-choice-desc"><?php esc_html_e( 'Use default WordPress menu items', 'elementskit-lite' ); ?></span>
-									</label>
-								</div>
-							</div>
+							<?php
+							/**
+							 * Fires inside the Content tab, below the "Edit Mega-Menu Content" button.
+							 *
+							 * The wrapper gets `is_enabled` while the item's megamenu toggle is on.
+							 */
+							do_action( 'elementskit/megamenu/item_modal_content_tab' );
+							?>
 						</div>
+						<?php if ( ! has_action( 'elementskit/megamenu/item_modal_content_tab' ) ) : ?>
+						<p class="ekit-mm-note">
+							<span>
+								<?php
+								printf(
+									/* translators: 1: opening <a> tag, 2: closing </a> tag */
+									esc_html__( 'Menu icons, badges and mobile submenu options are available in %1$sElementsKit Pro%2$s.', 'elementskit-lite' ),
+									'<a href="' . esc_url( 'https://wpmet.com/elementskit-pricing' ) . '" target="_blank" rel="noopener noreferrer">',
+									'</a>'
+								);
+								?>
+							</span>
+						</p>
+						<?php endif; ?>
 						<?php else : ?>
 						<p class="ekit-mm-note ekit-mm-note-warning no-elementor-notice">
 							<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -101,74 +82,14 @@
 						</p>
 						<?php endif; ?>
 					</div>
-					<div role="tabpanel" class="attr-tab-pane" id="attr_icon_tab">
-						<p class="ekit-mm-note ekit-mm-locked-note">
-							<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-								<circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.3"></circle>
-								<path d="M8 4.75v4M8 11.2h.008" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
-							</svg>
-							<span><?php esc_html_e( 'Turn on Megamenu in the Content tab to use these options.', 'elementskit-lite' ); ?></span>
-						</p>
-						<div class="ekit-mm-panel ekit-<?php echo esc_attr(ElementsKit_Lite::package_type()); ?>-labal-container">
-							<div class="ekit-mm-row">
-								<span class="ekit-mm-row-label"><?php esc_html_e( 'Icon color', 'elementskit-lite' ); ?></span>
-								<div class="ekit-mm-row-control">
-									<input type="text" value="#bada55" class="elementskit-menu-wpcolor-picker"
-										id="elementskit-menu-icon-color-field" />
-								</div>
-							</div>
-							<div class="ekit-mm-row">
-								<span class="ekit-mm-row-label"><?php esc_html_e( 'Select icon', 'elementskit-lite' ); ?></span>
-								<div class="ekit-mm-row-control">
-									<select id="elementskit-menu-icon-field" class="elementskit-menu-icon-picker">
-										<option value=""><?php esc_html_e( 'No icon', 'elementskit-lite' ); ?></option>
-										<?php
-										foreach ( self::get_icons() as $icon_class ) {
-											echo "<option value='" . esc_attr( $icon_class ) . "'>'" . esc_html( $icon_class ) . "'</option>";
-										}
-										?>
-									</select>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div role="tabpanel" class="attr-tab-pane" id="attr_badge_tab">
-						<p class="ekit-mm-note ekit-mm-locked-note">
-							<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-								<circle cx="8" cy="8" r="6.25" stroke="currentColor" stroke-width="1.3"></circle>
-								<path d="M8 4.75v4M8 11.2h.008" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path>
-							</svg>
-							<span><?php esc_html_e( 'Turn on Megamenu in the Content tab to use these options.', 'elementskit-lite' ); ?></span>
-						</p>
-						<div class="ekit-mm-panel ekit-<?php echo esc_attr(ElementsKit_Lite::package_type()); ?>-labal ekit-<?php echo esc_attr(ElementsKit_Lite::package_type()); ?>-labal-container">
-							<div class="ekit-mm-row">
-								<span class="ekit-mm-row-label"><?php esc_html_e( 'Badge Text', 'elementskit-lite' ); ?></span>
-								<div class="ekit-mm-row-control">
-									<input type="text" class="ekit-mm-input"
-										placeholder="<?php esc_attr_e( 'e.g. New', 'elementskit-lite' ); ?>"
-										id="elementskit-menu-badge-text-field" />
-								</div>
-							</div>
-
-							<div class="ekit-df-row-wrap">
-								<div class="ekit-mm-row ekit-df-row-stack">
-									<span class="ekit-mm-row-label"><?php esc_html_e( 'Text color', 'elementskit-lite' ); ?></span>
-									<div class="ekit-mm-row-control">
-										<input type="text" class="elementskit-menu-wpcolor-picker" value="#ffffff"
-											id="elementskit-menu-badge-color-field" />
-									</div>
-								</div>
-
-								<div class="ekit-mm-row ekit-df-row-stack">
-									<span class="ekit-mm-row-label"><?php esc_html_e( 'Background', 'elementskit-lite' ); ?></span>
-									<div class="ekit-mm-row-control">
-										<input type="text" class="elementskit-menu-wpcolor-picker" value="#bada55"
-											id="elementskit-menu-badge-background-field" />
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
+					<?php
+					/**
+					 * Fires before the Setting pane, for the panes of tabs added on
+					 * `elementskit/megamenu/item_modal_nav_tabs`. A pane is a
+					 * `<div role="tabpanel" class="attr-tab-pane">` whose id matches its tab link.
+					 */
+					do_action( 'elementskit/megamenu/item_modal_tab_panes' );
+					?>
 					<div role="tabpanel" class="attr-tab-pane" id="attr_vertical_menu_setting_tab">
 						<p class="ekit-mm-note ekit-mm-locked-note">
 							<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">

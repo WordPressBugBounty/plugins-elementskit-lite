@@ -36,7 +36,18 @@ class ElementsKit_Json_Handler {
 		add_filter('wp_handle_upload_prefilter', array($this, 'wp_handle_upload_prefilter'));
 		add_filter('wp_check_filetype_and_ext', array($this, 'wp_check_filetype_and_ext'), 10, 4);
 		add_filter('elementor/document/save/data', array($this, 'restrict_lottie_sources'), 10, 2);
+
+		// _elementor_data can also be written as post meta (e.g. Elementor's REST
+		// meta field), which skips the document save filter above.
+		add_filter('update_post_metadata', array($this, 'restrict_lottie_meta'), 10, 4);
+		add_filter('add_post_metadata', array($this, 'restrict_lottie_meta'), 10, 4);
 	}
+
+
+	/**
+	 * True while restrict_lottie_meta() writes the cleaned value itself.
+	 */
+	private $writing_meta = false;
 
 
 	/**
@@ -140,6 +151,51 @@ class ElementsKit_Json_Handler {
 
 
 	/**
+	 * Same restriction for _elementor_data written straight to post meta.
+	 *
+	 * Runs on the update/add_post_metadata short-circuit filters, where the value
+	 * is already unslashed. When the cleaned data differs, it is written here and
+	 * the original write is skipped.
+	 */
+	public function restrict_lottie_meta($check, $object_id, $meta_key, $meta_value) {
+		// No user (cron, CLI, background upgrades) is not a save by a restricted user.
+		if(null !== $check || '_elementor_data' !== $meta_key || $this->writing_meta || !is_user_logged_in() || self::current_user_can_manage_json()) {
+			return $check;
+		}
+
+		$elements = is_string($meta_value) ? json_decode($meta_value, true) : $meta_value;
+
+		if(empty($elements) || !is_array($elements)) {
+			return $check;
+		}
+
+		// The post itself, then its parent for autosaves and revisions.
+		$saved  = [];
+		$parent = wp_is_post_revision($object_id);
+
+		foreach(array_filter([$object_id, $parent]) as $post_id) {
+			$old = json_decode((string) get_post_meta($post_id, '_elementor_data', true), true);
+
+			if(is_array($old)) {
+				$saved += $this->collect_lottie_settings($old);
+			}
+		}
+
+		$sanitized = $this->sanitize_elements($elements, $saved);
+
+		if($sanitized === $elements) {
+			return $check;
+		}
+
+		$this->writing_meta = true;
+		$result = update_metadata('post', $object_id, $meta_key, wp_slash(wp_json_encode($sanitized)));
+		$this->writing_meta = false;
+
+		return (bool) $result;
+	}
+
+
+	/**
 	 * Map of element ID => settings for every Lottie widget in the tree.
 	 */
 	private function collect_lottie_settings(array $elements) {
@@ -192,7 +248,7 @@ class ElementsKit_Json_Handler {
 		$dynamic     = isset($settings['__dynamic__']) && is_array($settings['__dynamic__']) ? $settings['__dynamic__'] : [];
 		$old_dynamic = isset($old_settings['__dynamic__']) && is_array($old_settings['__dynamic__']) ? $old_settings['__dynamic__'] : [];
 
-		foreach(['ekit_lottie_url', 'ekit_lottie_json'] as $key) {
+		foreach(['ekit_lottie_url', 'ekit_lottie_json', 'ekit_lottie_link'] as $key) {
 			$dynamic = $this->keep_saved_value($dynamic, $old_dynamic, $key);
 		}
 
@@ -200,6 +256,13 @@ class ElementsKit_Json_Handler {
 			unset($settings['__dynamic__']);
 		} else {
 			$settings['__dynamic__'] = $dynamic;
+		}
+
+		// Link custom attributes can carry data-* attributes (e.g. data-path): keep only what was already saved.
+		if(isset($settings['ekit_lottie_link']) && is_array($settings['ekit_lottie_link'])) {
+			$old_link = isset($old_settings['ekit_lottie_link']) && is_array($old_settings['ekit_lottie_link']) ? $old_settings['ekit_lottie_link'] : [];
+
+			$settings['ekit_lottie_link'] = $this->keep_saved_value($settings['ekit_lottie_link'], $old_link, 'custom_attributes');
 		}
 
 		// Media file: an existing JSON attachment, with its real URL.

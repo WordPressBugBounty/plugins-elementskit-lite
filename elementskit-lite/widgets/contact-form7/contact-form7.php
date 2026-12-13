@@ -34,8 +34,14 @@ class ElementsKit_Widget_Contact_Form7 extends Widget_Base {
         return 'https://wpmet.com/doc/contact-form-7/';
     }
 
+    /**
+     * CF7 output is per-request (submitted values reflected on validation
+     * failure, nonces, response messages). It must never be stored in
+     * Elementor's element cache, or attacker-submitted input would be cached
+     * and re-run through do_shortcode() for every visitor.
+     */
     protected function is_dynamic_content(): bool {
-        return false;
+        return true;
     }
 
 	public function has_widget_inner_wrapper(): bool {

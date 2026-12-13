@@ -2,9 +2,9 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ElementsKit Lite 4.4.0\n"
+"Project-Id-Version: ElementsKit Lite 4.5.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/elementskit-lite\n"
-"POT-Creation-Date: 2026-12-08 04:03:37+00:00\n"
+"POT-Creation-Date: 2026-12-13 11:20:27+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -200,7 +200,7 @@ msgstr ""
 #: modules/controls/widget-area-modal.php:17
 #: modules/controls/widget-area-modal.php:18
 #: modules/header-footer/views/modal-editor.php:7
-#: modules/megamenu/views/options-menu-item.php:15
+#: modules/megamenu/views/options-menu-item.php:20
 #: widgets/business-hours/business-hours.php:153
 #: widgets/header-offcanvas/header-offcanvas.php:236
 #: widgets/init/enqueue-scripts.php:135 widgets/team/team.php:2563
@@ -336,7 +336,7 @@ msgstr ""
 msgid "Select Ninja Form"
 msgstr ""
 
-#: helpers/utils.php:265 widgets/fluent-forms/fluent-forms.php:70
+#: helpers/utils.php:265 widgets/fluent-forms/fluent-forms.php:74
 msgid "Create a Form First"
 msgstr ""
 
@@ -737,7 +737,7 @@ msgid "Website Powerup info"
 msgstr ""
 
 #: libs/framework/views/init.php:69
-#: modules/megamenu/views/options-menu-item.php:239
+#: modules/megamenu/views/options-menu-item.php:160
 msgid "Tutorial"
 msgstr ""
 
@@ -775,7 +775,7 @@ msgid "Enable All"
 msgstr ""
 
 #: libs/framework/views/layout-settings.php:80
-#: modules/megamenu/views/options-menu-item.php:241
+#: modules/megamenu/views/options-menu-item.php:162
 msgid "Save Changes"
 msgstr ""
 
@@ -814,11 +814,11 @@ msgid "You choose your website as per your need."
 msgstr ""
 
 #: libs/framework/views/onboard-steps/step-01.php:36
-#: modules/megamenu/views/options-menu-item.php:190
+#: modules/megamenu/views/options-menu-item.php:111
 #: widgets/client-logo/client-logo.php:928
-#: widgets/fluent-forms/fluent-forms.php:2329 widgets/heading/heading.php:363
+#: widgets/fluent-forms/fluent-forms.php:2333 widgets/heading/heading.php:363
 #: widgets/icon-box/icon-box.php:493 widgets/ninja-forms/ninja-forms.php:608
-#: widgets/testimonial/testimonial.php:458 widgets/wp-forms/wp-forms.php:430
+#: widgets/testimonial/testimonial.php:458 widgets/wp-forms/wp-forms.php:435
 msgid "Custom"
 msgstr ""
 
@@ -1362,17 +1362,17 @@ msgstr ""
 #: widgets/business-hours/business-hours.php:133
 #: widgets/category-list/category-list.php:112
 #: widgets/countdown-timer/countdown-timer.php:1726
-#: widgets/fluent-forms/fluent-forms.php:597
-#: widgets/fluent-forms/fluent-forms.php:805
-#: widgets/fluent-forms/fluent-forms.php:985
-#: widgets/fluent-forms/fluent-forms.php:1101
-#: widgets/fluent-forms/fluent-forms.php:1321
-#: widgets/fluent-forms/fluent-forms.php:1405
-#: widgets/fluent-forms/fluent-forms.php:1531
-#: widgets/fluent-forms/fluent-forms.php:1603
-#: widgets/fluent-forms/fluent-forms.php:2369
-#: widgets/fluent-forms/fluent-forms.php:2475
-#: widgets/fluent-forms/fluent-forms.php:2526
+#: widgets/fluent-forms/fluent-forms.php:601
+#: widgets/fluent-forms/fluent-forms.php:809
+#: widgets/fluent-forms/fluent-forms.php:989
+#: widgets/fluent-forms/fluent-forms.php:1105
+#: widgets/fluent-forms/fluent-forms.php:1325
+#: widgets/fluent-forms/fluent-forms.php:1409
+#: widgets/fluent-forms/fluent-forms.php:1535
+#: widgets/fluent-forms/fluent-forms.php:1607
+#: widgets/fluent-forms/fluent-forms.php:2373
+#: widgets/fluent-forms/fluent-forms.php:2479
+#: widgets/fluent-forms/fluent-forms.php:2530
 #: widgets/header-info/header-info.php:170
 #: widgets/header-offcanvas/header-offcanvas.php:375
 #: widgets/header-offcanvas/header-offcanvas.php:407
@@ -1396,10 +1396,10 @@ msgstr ""
 #: widgets/social/social.php:304 widgets/social-share/social-share.php:276
 #: widgets/social-share/social-share.php:337 widgets/team/team.php:311
 #: widgets/team/team.php:374 widgets/team/team.php:1252
-#: widgets/team/team.php:1291 widgets/we-forms/we-forms.php:203
-#: widgets/we-forms/we-forms.php:239 widgets/we-forms/we-forms.php:525
-#: widgets/we-forms/we-forms.php:556 widgets/wp-forms/wp-forms.php:148
-#: widgets/wp-forms/wp-forms.php:510 widgets/wp-forms/wp-forms.php:599
+#: widgets/team/team.php:1291 widgets/we-forms/we-forms.php:207
+#: widgets/we-forms/we-forms.php:243 widgets/we-forms/we-forms.php:529
+#: widgets/we-forms/we-forms.php:560 widgets/wp-forms/wp-forms.php:153
+#: widgets/wp-forms/wp-forms.php:515 widgets/wp-forms/wp-forms.php:604
 msgid "Background Color"
 msgstr ""
 
@@ -2348,8 +2348,8 @@ msgstr ""
 
 #: modules/header-footer/cpt-api.php:89 modules/header-footer/cpt-hooks.php:55
 #: widgets/client-logo/client-logo.php:1300
-#: widgets/fluent-forms/fluent-forms.php:1704
-#: widgets/fluent-forms/fluent-forms.php:1903 widgets/nav-menu/nav-menu.php:576
+#: widgets/fluent-forms/fluent-forms.php:1708
+#: widgets/fluent-forms/fluent-forms.php:1907 widgets/nav-menu/nav-menu.php:576
 #: widgets/nav-menu/nav-menu.php:916 widgets/post-tab/post-tab.php:290
 #: widgets/tab/tab.php:838 widgets/testimonial/testimonial.php:914
 #: widgets/testimonial/testimonial.php:1317
@@ -2526,24 +2526,16 @@ msgstr ""
 msgid "You are not allowed to access this page."
 msgstr ""
 
-#: modules/megamenu/api.php:59
+#: modules/megamenu/api.php:52
 msgid "You are not allowed to save these menu item settings."
 msgstr ""
 
-#: modules/megamenu/api.php:70
+#: modules/megamenu/api.php:72
 msgid "Saved"
 msgstr ""
 
-#: modules/megamenu/api.php:78
+#: modules/megamenu/api.php:80
 msgid "You are not allowed to read these menu item settings."
-msgstr ""
-
-#: modules/megamenu/init.php:66 widgets/testimonial/testimonial.php:2234
-msgid "Prev"
-msgstr ""
-
-#: modules/megamenu/init.php:67 widgets/testimonial/testimonial.php:2256
-msgid "Next"
 msgstr ""
 
 #: modules/megamenu/views/options-megamenu.php:4
@@ -2572,228 +2564,48 @@ msgstr ""
 msgid "Content"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:9
-#: widgets/accordion/accordion.php:164 widgets/accordion/accordion.php:730
-#: widgets/back-to-top/back-to-top.php:89 widgets/blog-posts/blog-posts.php:696
-#: widgets/button/button.php:113 widgets/button/button.php:448
-#: widgets/category-list/category-list.php:99
-#: widgets/category-list/category-list.php:355
-#: widgets/dual-button/dual-button.php:216
-#: widgets/dual-button/dual-button.php:345 widgets/funfact/funfact.php:74
-#: widgets/funfact/funfact.php:86 widgets/funfact/funfact.php:120
-#: widgets/funfact/funfact.php:478 widgets/header-info/header-info.php:65
-#: widgets/header-info/header-info.php:190
-#: widgets/header-offcanvas/header-offcanvas.php:102
-#: widgets/header-offcanvas/header-offcanvas.php:112
-#: widgets/header-offcanvas/header-offcanvas.php:183
-#: widgets/icon-box/icon-box.php:92 widgets/icon-box/icon-box.php:273
-#: widgets/icon-box/icon-box.php:958 widgets/image-box/image-box.php:365
-#: widgets/mail-chimp/mail-chimp.php:224 widgets/mail-chimp/mail-chimp.php:1331
-#: widgets/nav-menu/nav-menu.php:240 widgets/page-list/page-list.php:108
-#: widgets/page-list/page-list.php:571 widgets/piechart/piechart.php:88
-#: widgets/piechart/piechart.php:112 widgets/piechart/piechart.php:124
-#: widgets/post-list/post-list.php:284 widgets/post-list/post-list.php:763
-#: widgets/pricing/pricing.php:112 widgets/pricing/pricing.php:143
-#: widgets/pricing/pricing.php:274 widgets/pricing/pricing.php:421
-#: widgets/pricing/pricing.php:2066 widgets/progressbar/progressbar.php:454
-#: widgets/social/social.php:63 widgets/social/social.php:173
-#: widgets/social-share/social-share.php:68
-#: widgets/social-share/social-share.php:178 widgets/tab/tab.php:392
-#: widgets/team/team.php:172 widgets/team/team.php:244
-#: widgets/team/team.php:1063 widgets/video/video.php:235
-#: widgets/video/video.php:1620
-msgid "Icon"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:11
-#: widgets/icon-box/icon-box.php:446 widgets/icon-box/icon-box.php:1666
-msgid "Badge"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:13
+#: modules/megamenu/views/options-menu-item.php:18
 #: widgets/back-to-top/back-to-top.php:155
 msgid "Setting"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:27
+#: modules/megamenu/views/options-menu-item.php:32
 msgid "Megamenu Enabled"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:28
+#: modules/megamenu/views/options-menu-item.php:33
 msgid "Show megamenu dropdown for this item"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:41
+#: modules/megamenu/views/options-menu-item.php:46
 msgid "Edit Mega-Menu Content"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:48
-msgid "Builder content will render the megamenu layout on mobile devices."
+#: modules/megamenu/views/options-menu-item.php:67
+#. translators: 1: opening <a> tag, 2: closing </a> tag
+msgid ""
+"Menu icons, badges and mobile submenu options are available in "
+"%1$sElementsKit Pro%2$s."
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:50
-msgid "Mobile Submenu Display"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:72
-msgid "Builder Content"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:73
-msgid "Use the Elementor builder layout"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:88
-msgid "WP Submenu List"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:89
-msgid "Use default WordPress menu items"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:100
+#: modules/megamenu/views/options-menu-item.php:81
 msgid "This plugin requires Elementor page builder to edt megamenu items content"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:110
-#: modules/megamenu/views/options-menu-item.php:141
-#: modules/megamenu/views/options-menu-item.php:178
+#: modules/megamenu/views/options-menu-item.php:99
 msgid "Turn on Megamenu in the Content tab to use these options."
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:114
-msgid "Icon color"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:121
-msgid "Select icon"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:124
-msgid "No icon"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:145
-msgid "Badge Text"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:148
-msgid "e.g. New"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:155
-#: widgets/heading/heading.php:1266
-msgid "Text color"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:163
-#: widgets/accordion/accordion.php:306 widgets/accordion/accordion.php:405
-#: widgets/accordion/accordion.php:415 widgets/accordion/accordion.php:550
-#: widgets/accordion/accordion.php:797 widgets/accordion/accordion.php:810
-#: widgets/accordion/accordion.php:885 widgets/accordion/accordion.php:898
-#: widgets/back-to-top/back-to-top.php:409
-#: widgets/back-to-top/back-to-top.php:442
-#: widgets/blog-posts/blog-posts.php:801 widgets/blog-posts/blog-posts.php:826
-#: widgets/blog-posts/blog-posts.php:1378
-#: widgets/blog-posts/blog-posts.php:1462
-#: widgets/business-hours/business-hours.php:234
-#: widgets/business-hours/business-hours.php:294
-#: widgets/business-hours/business-hours.php:357
-#: widgets/client-logo/client-logo.php:460
-#: widgets/client-logo/client-logo.php:536
-#: widgets/client-logo/client-logo.php:557
-#: widgets/client-logo/client-logo.php:570
-#: widgets/client-logo/client-logo.php:1087
-#: widgets/client-logo/client-logo.php:1121
-#: widgets/client-logo/client-logo.php:1291
-#: widgets/client-logo/client-logo.php:1310
-#: widgets/contact-form7/contact-form7.php:320
-#: widgets/contact-form7/contact-form7.php:373
-#: widgets/contact-form7/contact-form7.php:426
-#: widgets/contact-form7/contact-form7.php:775
-#: widgets/contact-form7/contact-form7.php:832
-#: widgets/countdown-timer/countdown-timer.php:455
-#: widgets/countdown-timer/countdown-timer.php:518
-#: widgets/countdown-timer/countdown-timer.php:681
-#: widgets/countdown-timer/countdown-timer.php:775
-#: widgets/countdown-timer/countdown-timer.php:957
-#: widgets/countdown-timer/countdown-timer.php:1050
-#: widgets/countdown-timer/countdown-timer.php:1230
-#: widgets/countdown-timer/countdown-timer.php:1323
-#: widgets/countdown-timer/countdown-timer.php:1506
-#: widgets/countdown-timer/countdown-timer.php:1598
-#: widgets/countdown-timer/countdown-timer.php:1769
-#: widgets/drop-caps/drop-caps.php:139 widgets/dual-button/dual-button.php:503
-#: widgets/dual-button/dual-button.php:622
-#: widgets/dual-button/dual-button.php:723
-#: widgets/dual-button/dual-button.php:840
-#: widgets/dual-button/dual-button.php:920 widgets/faq/faq.php:178
-#: widgets/fluent-forms/fluent-forms.php:394
-#: widgets/fluent-forms/fluent-forms.php:1799
-#: widgets/fluent-forms/fluent-forms.php:2033
-#: widgets/fluent-forms/fluent-forms.php:2122
-#: widgets/fluent-forms/fluent-forms.php:2185
-#: widgets/fluent-forms/fluent-forms.php:2248 widgets/funfact/funfact.php:1128
-#: widgets/funfact/funfact.php:1137 widgets/funfact/funfact.php:1273
-#: widgets/header-offcanvas/header-offcanvas.php:794
-#: widgets/header-search/header-search.php:360 widgets/heading/heading.php:626
-#: widgets/icon-box/icon-box.php:582 widgets/icon-box/icon-box.php:667
-#: widgets/icon-box/icon-box.php:1406 widgets/icon-box/icon-box.php:1469
-#: widgets/icon-box/icon-box.php:1729
-#: widgets/image-accordion/image-accordion.php:681
-#: widgets/image-box/image-box.php:588 widgets/image-box/image-box.php:707
-#: widgets/image-box/image-box.php:901 widgets/image-box/image-box.php:953
-#: widgets/image-box/image-box.php:1141 widgets/image-box/image-box.php:1459
-#: widgets/image-box/image-box.php:1523 widgets/mail-chimp/mail-chimp.php:499
-#: widgets/mail-chimp/mail-chimp.php:549 widgets/mail-chimp/mail-chimp.php:599
-#: widgets/mail-chimp/mail-chimp.php:737 widgets/mail-chimp/mail-chimp.php:775
-#: widgets/mail-chimp/mail-chimp.php:813 widgets/mail-chimp/mail-chimp.php:1267
-#: widgets/mail-chimp/mail-chimp.php:1308
-#: widgets/mail-chimp/mail-chimp.php:1427 widgets/nav-menu/nav-menu.php:735
-#: widgets/nav-menu/nav-menu.php:1248 widgets/nav-menu/nav-menu.php:1290
-#: widgets/nav-menu/nav-menu.php:1449 widgets/nav-menu/nav-menu.php:1490
-#: widgets/page-list/page-list.php:86 widgets/page-list/page-list.php:212
-#: widgets/page-list/page-list.php:388 widgets/page-list/page-list.php:624
-#: widgets/piechart/piechart.php:382 widgets/piechart/piechart.php:600
-#: widgets/piechart/piechart.php:619 widgets/post-list/post-list.php:456
-#: widgets/post-list/post-list.php:508 widgets/post-list/post-list.php:800
-#: widgets/post-tab/post-tab.php:149 widgets/post-tab/post-tab.php:248
-#: widgets/post-tab/post-tab.php:309 widgets/progressbar/progressbar.php:181
-#: widgets/tab/tab.php:580 widgets/tab/tab.php:795 widgets/tab/tab.php:868
-#: widgets/tab/tab.php:1043 widgets/tab/tab.php:1164 widgets/tab/tab.php:1324
-#: widgets/tab/tab.php:1608 widgets/tab/tab.php:1632 widgets/tab/tab.php:1848
-#: widgets/tab/tab.php:1872 widgets/tablepress/tablepress.php:318
-#: widgets/tablepress/tablepress.php:505 widgets/tablepress/tablepress.php:552
-#: widgets/tablepress/tablepress.php:639 widgets/team/team.php:594
-#: widgets/team/team.php:619 widgets/team/team.php:805
-#: widgets/team/team.php:1021 widgets/team/team.php:1845
-#: widgets/team/team.php:1879 widgets/testimonial/testimonial.php:544
-#: widgets/testimonial/testimonial.php:835
-#: widgets/testimonial/testimonial.php:868
-#: widgets/testimonial/testimonial.php:922
-#: widgets/testimonial/testimonial.php:1259
-#: widgets/testimonial/testimonial.php:1300
-#: widgets/testimonial/testimonial.php:1337
-#: widgets/testimonial/testimonial.php:1476
-#: widgets/testimonial/testimonial.php:1798
-#: widgets/testimonial/testimonial.php:2091
-#: widgets/testimonial/testimonial.php:2110
-#: widgets/testimonial/testimonial.php:2373
-#: widgets/testimonial/testimonial.php:2423 widgets/video/video.php:1579
-#: widgets/video/video.php:1843 widgets/video/video.php:1912
-msgid "Background"
-msgstr ""
-
-#: modules/megamenu/views/options-menu-item.php:182
+#: modules/megamenu/views/options-menu-item.php:103
 msgid "Menu Width"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:186
-#: modules/megamenu/views/options-menu-item.php:205
+#: modules/megamenu/views/options-menu-item.php:107
+#: modules/megamenu/views/options-menu-item.php:126
 #: widgets/category-list/category-list.php:66
 #: widgets/client-logo/client-logo.php:927
 #: widgets/client-logo/client-logo.php:1155
-#: widgets/fluent-forms/fluent-forms.php:443 widgets/funfact/funfact.php:140
+#: widgets/fluent-forms/fluent-forms.php:447 widgets/funfact/funfact.php:140
 #: widgets/image-accordion/image-accordion.php:310
 #: widgets/page-list/page-list.php:263 widgets/progressbar/progressbar.php:67
 #: widgets/team/team.php:69 widgets/testimonial/testimonial.php:74
@@ -2801,34 +2613,34 @@ msgstr ""
 msgid "Default"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:188
-#: widgets/fluent-forms/fluent-forms.php:2328
+#: modules/megamenu/views/options-menu-item.php:109
+#: widgets/fluent-forms/fluent-forms.php:2332
 #: widgets/mail-chimp/mail-chimp.php:348
-#: widgets/ninja-forms/ninja-forms.php:607 widgets/wp-forms/wp-forms.php:429
+#: widgets/ninja-forms/ninja-forms.php:607 widgets/wp-forms/wp-forms.php:434
 msgid "Full Width"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:195
+#: modules/megamenu/views/options-menu-item.php:116
 msgid "Custom width"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:197
+#: modules/megamenu/views/options-menu-item.php:118
 msgid "750px"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:201
+#: modules/megamenu/views/options-menu-item.php:122
 msgid "Menu Position"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:207
+#: modules/megamenu/views/options-menu-item.php:128
 msgid "Relative"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:212
+#: modules/megamenu/views/options-menu-item.php:133
 msgid "Ajax load"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:216
+#: modules/megamenu/views/options-menu-item.php:137
 #: widgets/accordion/accordion.php:83 widgets/accordion/accordion.php:130
 #: widgets/accordion/accordion.php:714 widgets/back-to-top/back-to-top.php:175
 #: widgets/blog-posts/blog-posts.php:112 widgets/blog-posts/blog-posts.php:224
@@ -2846,8 +2658,8 @@ msgstr ""
 #: widgets/client-logo/client-logo.php:404
 #: widgets/dual-button/dual-button.php:208
 #: widgets/dual-button/dual-button.php:337
-#: widgets/fluent-forms/fluent-forms.php:103
-#: widgets/fluent-forms/fluent-forms.php:938 widgets/funfact/funfact.php:109
+#: widgets/fluent-forms/fluent-forms.php:107
+#: widgets/fluent-forms/fluent-forms.php:942 widgets/funfact/funfact.php:109
 #: widgets/funfact/funfact.php:1190
 #: widgets/header-offcanvas/header-offcanvas.php:297
 #: widgets/heading/heading.php:348 widgets/heading/heading.php:712
@@ -2891,11 +2703,11 @@ msgstr ""
 #: widgets/video/video.php:688 widgets/video/video.php:731
 #: widgets/video/video.php:745 widgets/video/video.php:759
 #: widgets/video/video.php:773 widgets/video/video.php:788
-#: widgets/we-forms/we-forms.php:359
+#: widgets/we-forms/we-forms.php:363
 msgid "Yes"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:218
+#: modules/megamenu/views/options-menu-item.php:139
 #: widgets/accordion/accordion.php:84 widgets/accordion/accordion.php:131
 #: widgets/accordion/accordion.php:715 widgets/back-to-top/back-to-top.php:176
 #: widgets/blog-posts/blog-posts.php:113 widgets/blog-posts/blog-posts.php:225
@@ -2913,8 +2725,8 @@ msgstr ""
 #: widgets/client-logo/client-logo.php:405
 #: widgets/dual-button/dual-button.php:209
 #: widgets/dual-button/dual-button.php:338
-#: widgets/fluent-forms/fluent-forms.php:104
-#: widgets/fluent-forms/fluent-forms.php:939 widgets/funfact/funfact.php:110
+#: widgets/fluent-forms/fluent-forms.php:108
+#: widgets/fluent-forms/fluent-forms.php:943 widgets/funfact/funfact.php:110
 #: widgets/funfact/funfact.php:1191
 #: widgets/header-offcanvas/header-offcanvas.php:298
 #: widgets/heading/heading.php:349 widgets/heading/heading.php:713
@@ -2958,15 +2770,15 @@ msgstr ""
 #: widgets/video/video.php:689 widgets/video/video.php:732
 #: widgets/video/video.php:746 widgets/video/video.php:760
 #: widgets/video/video.php:774 widgets/video/video.php:789
-#: widgets/we-forms/we-forms.php:360
+#: widgets/we-forms/we-forms.php:364
 msgid "No"
 msgstr ""
 
-#: modules/megamenu/views/options-menu-item.php:234
+#: modules/megamenu/views/options-menu-item.php:155
 msgid "These settings could not be saved. Please reload the page and try again."
 msgstr ""
 
-#: modules/megamenu/walker-nav-menu.php:376
+#: modules/megamenu/walker-nav-menu.php:383
 msgid "No content found"
 msgstr ""
 
@@ -3232,7 +3044,7 @@ msgid ""
 "in a block editor with full customization."
 msgstr ""
 
-#: plugin.php:425
+#: plugin.php:418
 msgid "Disabled"
 msgstr ""
 
@@ -3244,8 +3056,8 @@ msgstr ""
 #: widgets/accordion/accordion.php:67 widgets/accordion/accordion.php:261
 #: widgets/blog-posts/blog-posts.php:444 widgets/blog-posts/blog-posts.php:2111
 #: widgets/countdown-timer/countdown-timer.php:1668 widgets/faq/faq.php:64
-#: widgets/faq/faq.php:151 widgets/fluent-forms/fluent-forms.php:112
-#: widgets/fluent-forms/fluent-forms.php:233 widgets/funfact/funfact.php:938
+#: widgets/faq/faq.php:151 widgets/fluent-forms/fluent-forms.php:116
+#: widgets/fluent-forms/fluent-forms.php:237 widgets/funfact/funfact.php:938
 #: widgets/heading/heading.php:57 widgets/heading/heading.php:460
 #: widgets/icon-box/icon-box.php:465 widgets/icon-box/icon-box.php:770
 #: widgets/image-accordion/image-accordion.php:90
@@ -3262,9 +3074,9 @@ msgid "Keep this slide open? "
 msgstr ""
 
 #: widgets/accordion/accordion.php:90 widgets/accordion/accordion.php:523
-#: widgets/fluent-forms/fluent-forms.php:128
-#: widgets/fluent-forms/fluent-forms.php:307
-#: widgets/fluent-forms/fluent-forms.php:1200 widgets/icon-box/icon-box.php:845
+#: widgets/fluent-forms/fluent-forms.php:132
+#: widgets/fluent-forms/fluent-forms.php:311
+#: widgets/fluent-forms/fluent-forms.php:1204 widgets/icon-box/icon-box.php:845
 #: widgets/image-box/image-box.php:255 widgets/image-box/image-box.php:1258
 #: widgets/piechart/piechart.php:189 widgets/team/team.php:1490
 #: widgets/team/team.php:1993 widgets/testimonial/testimonial.php:1065
@@ -3277,7 +3089,7 @@ msgstr ""
 
 #: widgets/accordion/accordion.php:140
 #: widgets/category-list/category-list.php:210
-#: widgets/contact-form7/contact-form7.php:71
+#: widgets/contact-form7/contact-form7.php:77
 #: widgets/drop-caps/drop-caps.php:79
 #: widgets/image-accordion/image-accordion.php:307
 #: widgets/page-list/page-list.php:462 widgets/post-list/post-list.php:654
@@ -3310,6 +3122,38 @@ msgstr ""
 msgid "Accordian FAQ Schema"
 msgstr ""
 
+#: widgets/accordion/accordion.php:164 widgets/accordion/accordion.php:730
+#: widgets/back-to-top/back-to-top.php:89 widgets/blog-posts/blog-posts.php:696
+#: widgets/button/button.php:113 widgets/button/button.php:448
+#: widgets/category-list/category-list.php:99
+#: widgets/category-list/category-list.php:355
+#: widgets/dual-button/dual-button.php:216
+#: widgets/dual-button/dual-button.php:345 widgets/funfact/funfact.php:74
+#: widgets/funfact/funfact.php:86 widgets/funfact/funfact.php:120
+#: widgets/funfact/funfact.php:478 widgets/header-info/header-info.php:65
+#: widgets/header-info/header-info.php:190
+#: widgets/header-offcanvas/header-offcanvas.php:102
+#: widgets/header-offcanvas/header-offcanvas.php:112
+#: widgets/header-offcanvas/header-offcanvas.php:183
+#: widgets/icon-box/icon-box.php:92 widgets/icon-box/icon-box.php:273
+#: widgets/icon-box/icon-box.php:958 widgets/image-box/image-box.php:365
+#: widgets/mail-chimp/mail-chimp.php:224 widgets/mail-chimp/mail-chimp.php:1331
+#: widgets/nav-menu/nav-menu.php:240 widgets/page-list/page-list.php:108
+#: widgets/page-list/page-list.php:571 widgets/piechart/piechart.php:88
+#: widgets/piechart/piechart.php:112 widgets/piechart/piechart.php:124
+#: widgets/post-list/post-list.php:284 widgets/post-list/post-list.php:763
+#: widgets/pricing/pricing.php:112 widgets/pricing/pricing.php:143
+#: widgets/pricing/pricing.php:274 widgets/pricing/pricing.php:421
+#: widgets/pricing/pricing.php:2066 widgets/progressbar/progressbar.php:454
+#: widgets/social/social.php:63 widgets/social/social.php:173
+#: widgets/social-share/social-share.php:68
+#: widgets/social-share/social-share.php:178 widgets/tab/tab.php:392
+#: widgets/team/team.php:172 widgets/team/team.php:244
+#: widgets/team/team.php:1063 widgets/video/video.php:235
+#: widgets/video/video.php:1620
+msgid "Icon"
+msgstr ""
+
 #: widgets/accordion/accordion.php:170 widgets/blog-posts/blog-posts.php:711
 #: widgets/button/button.php:128 widgets/dual-button/dual-button.php:231
 #: widgets/dual-button/dual-button.php:360 widgets/funfact/funfact.php:339
@@ -3328,15 +3172,15 @@ msgstr ""
 #: widgets/blog-posts/blog-posts.php:2216
 #: widgets/blog-posts/blog-posts.php:2429 widgets/button/button.php:156
 #: widgets/category-list/category-list.php:184
-#: widgets/contact-form7/contact-form7.php:590
+#: widgets/contact-form7/contact-form7.php:596
 #: widgets/dual-button/dual-button.php:98
 #: widgets/dual-button/dual-button.php:559
 #: widgets/dual-button/dual-button.php:779
-#: widgets/fluent-forms/fluent-forms.php:215
-#: widgets/fluent-forms/fluent-forms.php:455
-#: widgets/fluent-forms/fluent-forms.php:574
-#: widgets/fluent-forms/fluent-forms.php:1267
-#: widgets/fluent-forms/fluent-forms.php:2309 widgets/funfact/funfact.php:345
+#: widgets/fluent-forms/fluent-forms.php:219
+#: widgets/fluent-forms/fluent-forms.php:459
+#: widgets/fluent-forms/fluent-forms.php:578
+#: widgets/fluent-forms/fluent-forms.php:1271
+#: widgets/fluent-forms/fluent-forms.php:2313 widgets/funfact/funfact.php:345
 #: widgets/funfact/funfact.php:857
 #: widgets/header-offcanvas/header-offcanvas.php:502
 #: widgets/header-offcanvas/header-offcanvas.php:812
@@ -3362,8 +3206,8 @@ msgstr ""
 #: widgets/team/team.php:1593 widgets/testimonial/testimonial.php:991
 #: widgets/testimonial/testimonial.php:1826
 #: widgets/testimonial/testimonial.php:1860 widgets/video/video.php:865
-#: widgets/video/video.php:1766 widgets/we-forms/we-forms.php:410
-#: widgets/wp-forms/wp-forms.php:125 widgets/wp-forms/wp-forms.php:451
+#: widgets/video/video.php:1766 widgets/we-forms/we-forms.php:414
+#: widgets/wp-forms/wp-forms.php:130 widgets/wp-forms/wp-forms.php:456
 msgid "Right"
 msgstr ""
 
@@ -3376,15 +3220,15 @@ msgstr ""
 #: widgets/blog-posts/blog-posts.php:2208
 #: widgets/blog-posts/blog-posts.php:2421 widgets/button/button.php:148
 #: widgets/category-list/category-list.php:176
-#: widgets/contact-form7/contact-form7.php:582
+#: widgets/contact-form7/contact-form7.php:588
 #: widgets/dual-button/dual-button.php:90
 #: widgets/dual-button/dual-button.php:551
 #: widgets/dual-button/dual-button.php:771
-#: widgets/fluent-forms/fluent-forms.php:207
-#: widgets/fluent-forms/fluent-forms.php:447
-#: widgets/fluent-forms/fluent-forms.php:566
-#: widgets/fluent-forms/fluent-forms.php:1259
-#: widgets/fluent-forms/fluent-forms.php:2301 widgets/funfact/funfact.php:344
+#: widgets/fluent-forms/fluent-forms.php:211
+#: widgets/fluent-forms/fluent-forms.php:451
+#: widgets/fluent-forms/fluent-forms.php:570
+#: widgets/fluent-forms/fluent-forms.php:1263
+#: widgets/fluent-forms/fluent-forms.php:2305 widgets/funfact/funfact.php:344
 #: widgets/funfact/funfact.php:849
 #: widgets/header-offcanvas/header-offcanvas.php:494
 #: widgets/header-offcanvas/header-offcanvas.php:808
@@ -3412,8 +3256,8 @@ msgstr ""
 #: widgets/testimonial/testimonial.php:983
 #: widgets/testimonial/testimonial.php:1814
 #: widgets/testimonial/testimonial.php:1852 widgets/video/video.php:857
-#: widgets/video/video.php:1762 widgets/we-forms/we-forms.php:402
-#: widgets/wp-forms/wp-forms.php:117 widgets/wp-forms/wp-forms.php:443
+#: widgets/video/video.php:1762 widgets/we-forms/we-forms.php:406
+#: widgets/wp-forms/wp-forms.php:122 widgets/wp-forms/wp-forms.php:448
 msgid "Left"
 msgstr ""
 
@@ -3427,12 +3271,12 @@ msgstr ""
 
 #: widgets/accordion/accordion.php:186 widgets/blog-posts/blog-posts.php:2467
 #: widgets/client-logo/client-logo.php:440
-#: widgets/contact-form7/contact-form7.php:652
-#: widgets/fluent-forms/fluent-forms.php:146
-#: widgets/fluent-forms/fluent-forms.php:158
-#: widgets/fluent-forms/fluent-forms.php:180
-#: widgets/fluent-forms/fluent-forms.php:1945
-#: widgets/fluent-forms/fluent-forms.php:2009
+#: widgets/contact-form7/contact-form7.php:658
+#: widgets/fluent-forms/fluent-forms.php:150
+#: widgets/fluent-forms/fluent-forms.php:162
+#: widgets/fluent-forms/fluent-forms.php:184
+#: widgets/fluent-forms/fluent-forms.php:1949
+#: widgets/fluent-forms/fluent-forms.php:2013
 #: widgets/header-search/header-search.php:257
 #: widgets/icon-box/icon-box.php:456 widgets/mail-chimp/mail-chimp.php:302
 #: widgets/mail-chimp/mail-chimp.php:675 widgets/mail-chimp/mail-chimp.php:1190
@@ -3453,12 +3297,12 @@ msgstr ""
 
 #: widgets/accordion/accordion.php:187 widgets/blog-posts/blog-posts.php:2468
 #: widgets/client-logo/client-logo.php:441
-#: widgets/contact-form7/contact-form7.php:653
-#: widgets/fluent-forms/fluent-forms.php:147
-#: widgets/fluent-forms/fluent-forms.php:159
-#: widgets/fluent-forms/fluent-forms.php:181
-#: widgets/fluent-forms/fluent-forms.php:1946
-#: widgets/fluent-forms/fluent-forms.php:2010
+#: widgets/contact-form7/contact-form7.php:659
+#: widgets/fluent-forms/fluent-forms.php:151
+#: widgets/fluent-forms/fluent-forms.php:163
+#: widgets/fluent-forms/fluent-forms.php:185
+#: widgets/fluent-forms/fluent-forms.php:1950
+#: widgets/fluent-forms/fluent-forms.php:2014
 #: widgets/header-search/header-search.php:258
 #: widgets/icon-box/icon-box.php:457 widgets/mail-chimp/mail-chimp.php:303
 #: widgets/mail-chimp/mail-chimp.php:676 widgets/mail-chimp/mail-chimp.php:1191
@@ -3515,11 +3359,11 @@ msgstr ""
 #: widgets/category-list/category-list.php:363
 #: widgets/client-logo/client-logo.php:1074
 #: widgets/client-logo/client-logo.php:1109
-#: widgets/contact-form7/contact-form7.php:101
-#: widgets/contact-form7/contact-form7.php:143
-#: widgets/contact-form7/contact-form7.php:492
-#: widgets/contact-form7/contact-form7.php:762
-#: widgets/contact-form7/contact-form7.php:819
+#: widgets/contact-form7/contact-form7.php:107
+#: widgets/contact-form7/contact-form7.php:149
+#: widgets/contact-form7/contact-form7.php:498
+#: widgets/contact-form7/contact-form7.php:768
+#: widgets/contact-form7/contact-form7.php:825
 #: widgets/countdown-timer/countdown-timer.php:381
 #: widgets/countdown-timer/countdown-timer.php:427
 #: widgets/countdown-timer/countdown-timer.php:581
@@ -3538,21 +3382,21 @@ msgstr ""
 #: widgets/dual-button/dual-button.php:666
 #: widgets/dual-button/dual-button.php:805
 #: widgets/dual-button/dual-button.php:877 widgets/faq/faq.php:249
-#: widgets/fluent-forms/fluent-forms.php:245
-#: widgets/fluent-forms/fluent-forms.php:319
-#: widgets/fluent-forms/fluent-forms.php:1154
-#: widgets/fluent-forms/fluent-forms.php:1209
-#: widgets/fluent-forms/fluent-forms.php:1309
-#: widgets/fluent-forms/fluent-forms.php:1393
-#: widgets/fluent-forms/fluent-forms.php:1692
-#: widgets/fluent-forms/fluent-forms.php:1710
-#: widgets/fluent-forms/fluent-forms.php:1745
-#: widgets/fluent-forms/fluent-forms.php:1776
-#: widgets/fluent-forms/fluent-forms.php:1891
-#: widgets/fluent-forms/fluent-forms.php:1909
-#: widgets/fluent-forms/fluent-forms.php:2164
-#: widgets/fluent-forms/fluent-forms.php:2236
-#: widgets/fluent-forms/fluent-forms.php:2579 widgets/funfact/funfact.php:643
+#: widgets/fluent-forms/fluent-forms.php:249
+#: widgets/fluent-forms/fluent-forms.php:323
+#: widgets/fluent-forms/fluent-forms.php:1158
+#: widgets/fluent-forms/fluent-forms.php:1213
+#: widgets/fluent-forms/fluent-forms.php:1313
+#: widgets/fluent-forms/fluent-forms.php:1397
+#: widgets/fluent-forms/fluent-forms.php:1696
+#: widgets/fluent-forms/fluent-forms.php:1714
+#: widgets/fluent-forms/fluent-forms.php:1749
+#: widgets/fluent-forms/fluent-forms.php:1780
+#: widgets/fluent-forms/fluent-forms.php:1895
+#: widgets/fluent-forms/fluent-forms.php:1913
+#: widgets/fluent-forms/fluent-forms.php:2168
+#: widgets/fluent-forms/fluent-forms.php:2240
+#: widgets/fluent-forms/fluent-forms.php:2583 widgets/funfact/funfact.php:643
 #: widgets/funfact/funfact.php:964
 #: widgets/header-offcanvas/header-offcanvas.php:362
 #: widgets/header-offcanvas/header-offcanvas.php:395
@@ -3623,13 +3467,110 @@ msgstr ""
 msgid "Hover Color"
 msgstr ""
 
+#: widgets/accordion/accordion.php:306 widgets/accordion/accordion.php:405
+#: widgets/accordion/accordion.php:415 widgets/accordion/accordion.php:550
+#: widgets/accordion/accordion.php:797 widgets/accordion/accordion.php:810
+#: widgets/accordion/accordion.php:885 widgets/accordion/accordion.php:898
+#: widgets/back-to-top/back-to-top.php:409
+#: widgets/back-to-top/back-to-top.php:442
+#: widgets/blog-posts/blog-posts.php:801 widgets/blog-posts/blog-posts.php:826
+#: widgets/blog-posts/blog-posts.php:1378
+#: widgets/blog-posts/blog-posts.php:1462
+#: widgets/business-hours/business-hours.php:234
+#: widgets/business-hours/business-hours.php:294
+#: widgets/business-hours/business-hours.php:357
+#: widgets/client-logo/client-logo.php:460
+#: widgets/client-logo/client-logo.php:536
+#: widgets/client-logo/client-logo.php:557
+#: widgets/client-logo/client-logo.php:570
+#: widgets/client-logo/client-logo.php:1087
+#: widgets/client-logo/client-logo.php:1121
+#: widgets/client-logo/client-logo.php:1291
+#: widgets/client-logo/client-logo.php:1310
+#: widgets/contact-form7/contact-form7.php:326
+#: widgets/contact-form7/contact-form7.php:379
+#: widgets/contact-form7/contact-form7.php:432
+#: widgets/contact-form7/contact-form7.php:781
+#: widgets/contact-form7/contact-form7.php:838
+#: widgets/countdown-timer/countdown-timer.php:455
+#: widgets/countdown-timer/countdown-timer.php:518
+#: widgets/countdown-timer/countdown-timer.php:681
+#: widgets/countdown-timer/countdown-timer.php:775
+#: widgets/countdown-timer/countdown-timer.php:957
+#: widgets/countdown-timer/countdown-timer.php:1050
+#: widgets/countdown-timer/countdown-timer.php:1230
+#: widgets/countdown-timer/countdown-timer.php:1323
+#: widgets/countdown-timer/countdown-timer.php:1506
+#: widgets/countdown-timer/countdown-timer.php:1598
+#: widgets/countdown-timer/countdown-timer.php:1769
+#: widgets/drop-caps/drop-caps.php:139 widgets/dual-button/dual-button.php:503
+#: widgets/dual-button/dual-button.php:622
+#: widgets/dual-button/dual-button.php:723
+#: widgets/dual-button/dual-button.php:840
+#: widgets/dual-button/dual-button.php:920 widgets/faq/faq.php:178
+#: widgets/fluent-forms/fluent-forms.php:398
+#: widgets/fluent-forms/fluent-forms.php:1803
+#: widgets/fluent-forms/fluent-forms.php:2037
+#: widgets/fluent-forms/fluent-forms.php:2126
+#: widgets/fluent-forms/fluent-forms.php:2189
+#: widgets/fluent-forms/fluent-forms.php:2252 widgets/funfact/funfact.php:1128
+#: widgets/funfact/funfact.php:1137 widgets/funfact/funfact.php:1273
+#: widgets/header-offcanvas/header-offcanvas.php:794
+#: widgets/header-search/header-search.php:360 widgets/heading/heading.php:626
+#: widgets/icon-box/icon-box.php:582 widgets/icon-box/icon-box.php:667
+#: widgets/icon-box/icon-box.php:1406 widgets/icon-box/icon-box.php:1469
+#: widgets/icon-box/icon-box.php:1729
+#: widgets/image-accordion/image-accordion.php:681
+#: widgets/image-box/image-box.php:588 widgets/image-box/image-box.php:707
+#: widgets/image-box/image-box.php:901 widgets/image-box/image-box.php:953
+#: widgets/image-box/image-box.php:1141 widgets/image-box/image-box.php:1459
+#: widgets/image-box/image-box.php:1523 widgets/mail-chimp/mail-chimp.php:499
+#: widgets/mail-chimp/mail-chimp.php:549 widgets/mail-chimp/mail-chimp.php:599
+#: widgets/mail-chimp/mail-chimp.php:737 widgets/mail-chimp/mail-chimp.php:775
+#: widgets/mail-chimp/mail-chimp.php:813 widgets/mail-chimp/mail-chimp.php:1267
+#: widgets/mail-chimp/mail-chimp.php:1308
+#: widgets/mail-chimp/mail-chimp.php:1427 widgets/nav-menu/nav-menu.php:735
+#: widgets/nav-menu/nav-menu.php:1248 widgets/nav-menu/nav-menu.php:1290
+#: widgets/nav-menu/nav-menu.php:1449 widgets/nav-menu/nav-menu.php:1490
+#: widgets/page-list/page-list.php:86 widgets/page-list/page-list.php:212
+#: widgets/page-list/page-list.php:388 widgets/page-list/page-list.php:624
+#: widgets/piechart/piechart.php:382 widgets/piechart/piechart.php:600
+#: widgets/piechart/piechart.php:619 widgets/post-list/post-list.php:456
+#: widgets/post-list/post-list.php:508 widgets/post-list/post-list.php:800
+#: widgets/post-tab/post-tab.php:149 widgets/post-tab/post-tab.php:248
+#: widgets/post-tab/post-tab.php:309 widgets/progressbar/progressbar.php:181
+#: widgets/tab/tab.php:580 widgets/tab/tab.php:795 widgets/tab/tab.php:868
+#: widgets/tab/tab.php:1043 widgets/tab/tab.php:1164 widgets/tab/tab.php:1324
+#: widgets/tab/tab.php:1608 widgets/tab/tab.php:1632 widgets/tab/tab.php:1848
+#: widgets/tab/tab.php:1872 widgets/tablepress/tablepress.php:318
+#: widgets/tablepress/tablepress.php:505 widgets/tablepress/tablepress.php:552
+#: widgets/tablepress/tablepress.php:639 widgets/team/team.php:594
+#: widgets/team/team.php:619 widgets/team/team.php:805
+#: widgets/team/team.php:1021 widgets/team/team.php:1845
+#: widgets/team/team.php:1879 widgets/testimonial/testimonial.php:544
+#: widgets/testimonial/testimonial.php:835
+#: widgets/testimonial/testimonial.php:868
+#: widgets/testimonial/testimonial.php:922
+#: widgets/testimonial/testimonial.php:1259
+#: widgets/testimonial/testimonial.php:1300
+#: widgets/testimonial/testimonial.php:1337
+#: widgets/testimonial/testimonial.php:1476
+#: widgets/testimonial/testimonial.php:1798
+#: widgets/testimonial/testimonial.php:2091
+#: widgets/testimonial/testimonial.php:2110
+#: widgets/testimonial/testimonial.php:2373
+#: widgets/testimonial/testimonial.php:2423 widgets/video/video.php:1579
+#: widgets/video/video.php:1843 widgets/video/video.php:1912
+msgid "Background"
+msgstr ""
+
 #: widgets/accordion/accordion.php:328 widgets/accordion/accordion.php:427
-#: widgets/fluent-forms/fluent-forms.php:1022
-#: widgets/fluent-forms/fluent-forms.php:1116
-#: widgets/fluent-forms/fluent-forms.php:1627
-#: widgets/fluent-forms/fluent-forms.php:1808
-#: widgets/fluent-forms/fluent-forms.php:2257
-#: widgets/fluent-forms/fluent-forms.php:2499
+#: widgets/fluent-forms/fluent-forms.php:1026
+#: widgets/fluent-forms/fluent-forms.php:1120
+#: widgets/fluent-forms/fluent-forms.php:1631
+#: widgets/fluent-forms/fluent-forms.php:1812
+#: widgets/fluent-forms/fluent-forms.php:2261
+#: widgets/fluent-forms/fluent-forms.php:2503
 #: widgets/header-offcanvas/header-offcanvas.php:418
 #: widgets/header-offcanvas/header-offcanvas.php:645
 #: widgets/heading/heading.php:1298 widgets/image-box/image-box.php:812
@@ -3637,8 +3578,8 @@ msgstr ""
 #: widgets/tablepress/tablepress.php:269 widgets/tablepress/tablepress.php:393
 #: widgets/tablepress/tablepress.php:528 widgets/tablepress/tablepress.php:575
 #: widgets/testimonial/testimonial.php:877 widgets/video/video.php:1869
-#: widgets/video/video.php:1940 widgets/we-forms/we-forms.php:567
-#: widgets/wp-forms/wp-forms.php:623
+#: widgets/video/video.php:1940 widgets/we-forms/we-forms.php:571
+#: widgets/wp-forms/wp-forms.php:628
 msgid "Border Color"
 msgstr ""
 
@@ -3655,11 +3596,11 @@ msgstr ""
 #: widgets/client-logo/client-logo.php:690
 #: widgets/client-logo/client-logo.php:717
 #: widgets/client-logo/client-logo.php:898
-#: widgets/contact-form7/contact-form7.php:344
-#: widgets/contact-form7/contact-form7.php:397
-#: widgets/contact-form7/contact-form7.php:450
-#: widgets/contact-form7/contact-form7.php:795
-#: widgets/contact-form7/contact-form7.php:852
+#: widgets/contact-form7/contact-form7.php:350
+#: widgets/contact-form7/contact-form7.php:403
+#: widgets/contact-form7/contact-form7.php:456
+#: widgets/contact-form7/contact-form7.php:801
+#: widgets/contact-form7/contact-form7.php:858
 #: widgets/countdown-timer/countdown-timer.php:465
 #: widgets/countdown-timer/countdown-timer.php:528
 #: widgets/countdown-timer/countdown-timer.php:698
@@ -3676,15 +3617,15 @@ msgstr ""
 #: widgets/dual-button/dual-button.php:702
 #: widgets/dual-button/dual-button.php:819
 #: widgets/dual-button/dual-button.php:899 widgets/faq/faq.php:188
-#: widgets/fluent-forms/fluent-forms.php:622
-#: widgets/fluent-forms/fluent-forms.php:818
-#: widgets/fluent-forms/fluent-forms.php:1363
-#: widgets/fluent-forms/fluent-forms.php:1458
-#: widgets/fluent-forms/fluent-forms.php:1544
-#: widgets/fluent-forms/fluent-forms.php:2083
-#: widgets/fluent-forms/fluent-forms.php:2195
-#: widgets/fluent-forms/fluent-forms.php:2394
-#: widgets/fluent-forms/fluent-forms.php:2549 widgets/funfact/funfact.php:538
+#: widgets/fluent-forms/fluent-forms.php:626
+#: widgets/fluent-forms/fluent-forms.php:822
+#: widgets/fluent-forms/fluent-forms.php:1367
+#: widgets/fluent-forms/fluent-forms.php:1462
+#: widgets/fluent-forms/fluent-forms.php:1548
+#: widgets/fluent-forms/fluent-forms.php:2087
+#: widgets/fluent-forms/fluent-forms.php:2199
+#: widgets/fluent-forms/fluent-forms.php:2398
+#: widgets/fluent-forms/fluent-forms.php:2553 widgets/funfact/funfact.php:538
 #: widgets/funfact/funfact.php:575 widgets/funfact/funfact.php:669
 #: widgets/funfact/funfact.php:724 widgets/funfact/funfact.php:1167
 #: widgets/header-search/header-search.php:404 widgets/heading/heading.php:512
@@ -3731,9 +3672,9 @@ msgstr ""
 #: widgets/testimonial/testimonial.php:2166
 #: widgets/testimonial/testimonial.php:2392
 #: widgets/testimonial/testimonial.php:2442 widgets/video/video.php:896
-#: widgets/video/video.php:1353 widgets/wp-forms/wp-forms.php:173
-#: widgets/wp-forms/wp-forms.php:313 widgets/wp-forms/wp-forms.php:544
-#: widgets/wp-forms/wp-forms.php:663
+#: widgets/video/video.php:1353 widgets/wp-forms/wp-forms.php:178
+#: widgets/wp-forms/wp-forms.php:318 widgets/wp-forms/wp-forms.php:549
+#: widgets/wp-forms/wp-forms.php:668
 msgid "Border"
 msgstr ""
 
@@ -3752,10 +3693,10 @@ msgstr ""
 #: widgets/button/button.php:407 widgets/category-list/category-list.php:330
 #: widgets/client-logo/client-logo.php:585
 #: widgets/client-logo/client-logo.php:906
-#: widgets/contact-form7/contact-form7.php:330
-#: widgets/contact-form7/contact-form7.php:383
-#: widgets/contact-form7/contact-form7.php:436
-#: widgets/contact-form7/contact-form7.php:613
+#: widgets/contact-form7/contact-form7.php:336
+#: widgets/contact-form7/contact-form7.php:389
+#: widgets/contact-form7/contact-form7.php:442
+#: widgets/contact-form7/contact-form7.php:619
 #: widgets/countdown-timer/countdown-timer.php:472
 #: widgets/countdown-timer/countdown-timer.php:537
 #: widgets/countdown-timer/countdown-timer.php:711
@@ -3772,15 +3713,15 @@ msgstr ""
 #: widgets/dual-button/dual-button.php:710
 #: widgets/dual-button/dual-button.php:827
 #: widgets/dual-button/dual-button.php:907 widgets/faq/faq.php:287
-#: widgets/fluent-forms/fluent-forms.php:499
-#: widgets/fluent-forms/fluent-forms.php:633
-#: widgets/fluent-forms/fluent-forms.php:1048
-#: widgets/fluent-forms/fluent-forms.php:1074
-#: widgets/fluent-forms/fluent-forms.php:1553
-#: widgets/fluent-forms/fluent-forms.php:2094
-#: widgets/fluent-forms/fluent-forms.php:2203
-#: widgets/fluent-forms/fluent-forms.php:2268
-#: widgets/fluent-forms/fluent-forms.php:2404 widgets/funfact/funfact.php:545
+#: widgets/fluent-forms/fluent-forms.php:503
+#: widgets/fluent-forms/fluent-forms.php:637
+#: widgets/fluent-forms/fluent-forms.php:1052
+#: widgets/fluent-forms/fluent-forms.php:1078
+#: widgets/fluent-forms/fluent-forms.php:1557
+#: widgets/fluent-forms/fluent-forms.php:2098
+#: widgets/fluent-forms/fluent-forms.php:2207
+#: widgets/fluent-forms/fluent-forms.php:2272
+#: widgets/fluent-forms/fluent-forms.php:2408 widgets/funfact/funfact.php:545
 #: widgets/funfact/funfact.php:582 widgets/funfact/funfact.php:677
 #: widgets/funfact/funfact.php:734 widgets/funfact/funfact.php:1175
 #: widgets/header-search/header-search.php:572 widgets/heading/heading.php:736
@@ -3821,9 +3762,9 @@ msgstr ""
 #: widgets/testimonial/testimonial.php:1449
 #: widgets/testimonial/testimonial.php:2454 widgets/video/video.php:904
 #: widgets/video/video.php:1483 widgets/video/video.php:1884
-#: widgets/video/video.php:1955 widgets/we-forms/we-forms.php:133
-#: widgets/we-forms/we-forms.php:468 widgets/wp-forms/wp-forms.php:184
-#: widgets/wp-forms/wp-forms.php:554
+#: widgets/video/video.php:1955 widgets/we-forms/we-forms.php:137
+#: widgets/we-forms/we-forms.php:472 widgets/wp-forms/wp-forms.php:189
+#: widgets/wp-forms/wp-forms.php:559
 msgid "Border Radius"
 msgstr ""
 
@@ -3834,11 +3775,11 @@ msgstr ""
 #: widgets/blog-posts/blog-posts.php:1494
 #: widgets/client-logo/client-logo.php:681
 #: widgets/client-logo/client-logo.php:708
-#: widgets/contact-form7/contact-form7.php:353
-#: widgets/contact-form7/contact-form7.php:406
-#: widgets/contact-form7/contact-form7.php:459
-#: widgets/contact-form7/contact-form7.php:786
-#: widgets/contact-form7/contact-form7.php:843
+#: widgets/contact-form7/contact-form7.php:359
+#: widgets/contact-form7/contact-form7.php:412
+#: widgets/contact-form7/contact-form7.php:465
+#: widgets/contact-form7/contact-form7.php:792
+#: widgets/contact-form7/contact-form7.php:849
 #: widgets/countdown-timer/countdown-timer.php:485
 #: widgets/countdown-timer/countdown-timer.php:551
 #: widgets/countdown-timer/countdown-timer.php:730
@@ -3891,24 +3832,24 @@ msgstr ""
 #: widgets/client-logo/client-logo.php:469
 #: widgets/client-logo/client-logo.php:656
 #: widgets/client-logo/client-logo.php:877
-#: widgets/contact-form7/contact-form7.php:166
-#: widgets/contact-form7/contact-form7.php:290
-#: widgets/contact-form7/contact-form7.php:625
+#: widgets/contact-form7/contact-form7.php:172
+#: widgets/contact-form7/contact-form7.php:296
+#: widgets/contact-form7/contact-form7.php:631
 #: widgets/countdown-timer/countdown-timer.php:1755
 #: widgets/drop-caps/drop-caps.php:148 widgets/dual-button/dual-button.php:522
 #: widgets/dual-button/dual-button.php:742
-#: widgets/fluent-forms/fluent-forms.php:294
-#: widgets/fluent-forms/fluent-forms.php:369
-#: widgets/fluent-forms/fluent-forms.php:478
-#: widgets/fluent-forms/fluent-forms.php:746
-#: widgets/fluent-forms/fluent-forms.php:1176
-#: widgets/fluent-forms/fluent-forms.php:1231
-#: widgets/fluent-forms/fluent-forms.php:1372
-#: widgets/fluent-forms/fluent-forms.php:1467
-#: widgets/fluent-forms/fluent-forms.php:1565
-#: widgets/fluent-forms/fluent-forms.php:2215
-#: widgets/fluent-forms/fluent-forms.php:2416
-#: widgets/fluent-forms/fluent-forms.php:2600 widgets/funfact/funfact.php:794
+#: widgets/fluent-forms/fluent-forms.php:298
+#: widgets/fluent-forms/fluent-forms.php:373
+#: widgets/fluent-forms/fluent-forms.php:482
+#: widgets/fluent-forms/fluent-forms.php:750
+#: widgets/fluent-forms/fluent-forms.php:1180
+#: widgets/fluent-forms/fluent-forms.php:1235
+#: widgets/fluent-forms/fluent-forms.php:1376
+#: widgets/fluent-forms/fluent-forms.php:1471
+#: widgets/fluent-forms/fluent-forms.php:1569
+#: widgets/fluent-forms/fluent-forms.php:2219
+#: widgets/fluent-forms/fluent-forms.php:2420
+#: widgets/fluent-forms/fluent-forms.php:2604 widgets/funfact/funfact.php:794
 #: widgets/funfact/funfact.php:984 widgets/funfact/funfact.php:1146
 #: widgets/header-info/header-info.php:146
 #: widgets/header-offcanvas/header-offcanvas.php:544
@@ -3953,15 +3894,15 @@ msgstr ""
 #: widgets/testimonial/testimonial.php:1008
 #: widgets/testimonial/testimonial.php:1403
 #: widgets/testimonial/testimonial.php:2468 widgets/video/video.php:883
-#: widgets/video/video.php:964 widgets/we-forms/we-forms.php:120
-#: widgets/we-forms/we-forms.php:276 widgets/we-forms/we-forms.php:440
-#: widgets/wp-forms/wp-forms.php:268 widgets/wp-forms/wp-forms.php:367
-#: widgets/wp-forms/wp-forms.php:566
+#: widgets/video/video.php:964 widgets/we-forms/we-forms.php:124
+#: widgets/we-forms/we-forms.php:280 widgets/we-forms/we-forms.php:444
+#: widgets/wp-forms/wp-forms.php:273 widgets/wp-forms/wp-forms.php:372
+#: widgets/wp-forms/wp-forms.php:571
 msgid "Padding"
 msgstr ""
 
 #: widgets/accordion/accordion.php:499
-#: widgets/contact-form7/contact-form7.php:230
+#: widgets/contact-form7/contact-form7.php:236
 #: widgets/countdown-timer/countdown-timer.php:328
 #: widgets/countdown-timer/countdown-timer.php:399
 #: widgets/countdown-timer/countdown-timer.php:609
@@ -3988,12 +3929,12 @@ msgstr ""
 #: widgets/client-logo/client-logo.php:1232
 #: widgets/client-logo/client-logo.php:1319
 #: widgets/client-logo/client-logo.php:1408
-#: widgets/contact-form7/contact-form7.php:178
-#: widgets/contact-form7/contact-form7.php:662
+#: widgets/contact-form7/contact-form7.php:184
+#: widgets/contact-form7/contact-form7.php:668
 #: widgets/countdown-timer/countdown-timer.php:253
 #: widgets/dual-button/dual-button.php:939
-#: widgets/fluent-forms/fluent-forms.php:2324
-#: widgets/fluent-forms/fluent-forms.php:2338 widgets/funfact/funfact.php:1226
+#: widgets/fluent-forms/fluent-forms.php:2328
+#: widgets/fluent-forms/fluent-forms.php:2342 widgets/funfact/funfact.php:1226
 #: widgets/header-offcanvas/header-offcanvas.php:781
 #: widgets/header-search/header-search.php:267
 #: widgets/header-search/header-search.php:455 widgets/heading/heading.php:900
@@ -4019,8 +3960,8 @@ msgstr ""
 #: widgets/testimonial/testimonial.php:2000
 #: widgets/testimonial/testimonial.php:2119
 #: widgets/testimonial/testimonial.php:2278 widgets/video/video.php:1120
-#: widgets/video/video.php:1641 widgets/wp-forms/wp-forms.php:425
-#: widgets/wp-forms/wp-forms.php:469
+#: widgets/video/video.php:1641 widgets/wp-forms/wp-forms.php:430
+#: widgets/wp-forms/wp-forms.php:474
 msgid "Width"
 msgstr ""
 
@@ -4043,7 +3984,7 @@ msgstr ""
 #: widgets/accordion/accordion.php:748 widgets/accordion/accordion.php:836
 #: widgets/category-list/category-list.php:387
 #: widgets/client-logo/client-logo.php:849
-#: widgets/fluent-forms/fluent-forms.php:947 widgets/funfact/funfact.php:750
+#: widgets/fluent-forms/fluent-forms.php:951 widgets/funfact/funfact.php:750
 #: widgets/icon-box/icon-box.php:1108 widgets/page-list/page-list.php:745
 #: widgets/post-list/post-list.php:908 widgets/pricing/pricing.php:1273
 msgid "Size"
@@ -4061,8 +4002,8 @@ msgstr ""
 #: widgets/business-hours/business-hours.php:207
 #: widgets/client-logo/client-logo.php:480
 #: widgets/client-logo/client-logo.php:643
-#: widgets/contact-form7/contact-form7.php:113
-#: widgets/contact-form7/contact-form7.php:637
+#: widgets/contact-form7/contact-form7.php:119
+#: widgets/contact-form7/contact-form7.php:643
 #: widgets/countdown-timer/countdown-timer.php:494
 #: widgets/countdown-timer/countdown-timer.php:744
 #: widgets/countdown-timer/countdown-timer.php:1021
@@ -4070,12 +4011,12 @@ msgstr ""
 #: widgets/countdown-timer/countdown-timer.php:1569
 #: widgets/drop-caps/drop-caps.php:161 widgets/dual-button/dual-button.php:535
 #: widgets/dual-button/dual-button.php:755
-#: widgets/fluent-forms/fluent-forms.php:272
-#: widgets/fluent-forms/fluent-forms.php:347
-#: widgets/fluent-forms/fluent-forms.php:466
-#: widgets/fluent-forms/fluent-forms.php:1188
-#: widgets/fluent-forms/fluent-forms.php:1243
-#: widgets/fluent-forms/fluent-forms.php:2612
+#: widgets/fluent-forms/fluent-forms.php:276
+#: widgets/fluent-forms/fluent-forms.php:351
+#: widgets/fluent-forms/fluent-forms.php:470
+#: widgets/fluent-forms/fluent-forms.php:1192
+#: widgets/fluent-forms/fluent-forms.php:1247
+#: widgets/fluent-forms/fluent-forms.php:2616
 #: widgets/header-info/header-info.php:134
 #: widgets/header-offcanvas/header-offcanvas.php:562
 #: widgets/header-offcanvas/header-offcanvas.php:748
@@ -4107,9 +4048,9 @@ msgstr ""
 #: widgets/testimonial/testimonial.php:1106
 #: widgets/testimonial/testimonial.php:1603
 #: widgets/testimonial/testimonial.php:1731
-#: widgets/testimonial/testimonial.php:1949 widgets/we-forms/we-forms.php:264
-#: widgets/we-forms/we-forms.php:428 widgets/wp-forms/wp-forms.php:281
-#: widgets/wp-forms/wp-forms.php:578
+#: widgets/testimonial/testimonial.php:1949 widgets/we-forms/we-forms.php:268
+#: widgets/we-forms/we-forms.php:432 widgets/wp-forms/wp-forms.php:286
+#: widgets/wp-forms/wp-forms.php:583
 msgid "Margin"
 msgstr ""
 
@@ -4169,15 +4110,15 @@ msgstr ""
 #: widgets/blog-posts/blog-posts.php:2204
 #: widgets/blog-posts/blog-posts.php:2417 widgets/button/button.php:143
 #: widgets/category-list/category-list.php:172
-#: widgets/contact-form7/contact-form7.php:578
+#: widgets/contact-form7/contact-form7.php:584
 #: widgets/dual-button/dual-button.php:86
 #: widgets/dual-button/dual-button.php:547
 #: widgets/dual-button/dual-button.php:767
-#: widgets/fluent-forms/fluent-forms.php:203
-#: widgets/fluent-forms/fluent-forms.php:438
-#: widgets/fluent-forms/fluent-forms.php:562
-#: widgets/fluent-forms/fluent-forms.php:1255
-#: widgets/fluent-forms/fluent-forms.php:2297 widgets/funfact/funfact.php:845
+#: widgets/fluent-forms/fluent-forms.php:207
+#: widgets/fluent-forms/fluent-forms.php:442
+#: widgets/fluent-forms/fluent-forms.php:566
+#: widgets/fluent-forms/fluent-forms.php:1259
+#: widgets/fluent-forms/fluent-forms.php:2301 widgets/funfact/funfact.php:845
 #: widgets/header-offcanvas/header-offcanvas.php:490
 #: widgets/header-search/header-search.php:322
 #: widgets/header-search/header-search.php:524 widgets/heading/heading.php:434
@@ -4192,7 +4133,7 @@ msgstr ""
 #: widgets/social-share/social-share.php:433 widgets/team/team.php:715
 #: widgets/team/team.php:1075 widgets/team/team.php:1581
 #: widgets/testimonial/testimonial.php:1848 widgets/video/video.php:852
-#: widgets/wp-forms/wp-forms.php:113 widgets/wp-forms/wp-forms.php:439
+#: widgets/wp-forms/wp-forms.php:118 widgets/wp-forms/wp-forms.php:444
 msgid "Alignment"
 msgstr ""
 
@@ -4201,15 +4142,15 @@ msgstr ""
 #: widgets/blog-posts/blog-posts.php:2212
 #: widgets/blog-posts/blog-posts.php:2425 widgets/button/button.php:152
 #: widgets/category-list/category-list.php:180
-#: widgets/contact-form7/contact-form7.php:586
+#: widgets/contact-form7/contact-form7.php:592
 #: widgets/dual-button/dual-button.php:94
 #: widgets/dual-button/dual-button.php:555
 #: widgets/dual-button/dual-button.php:775
-#: widgets/fluent-forms/fluent-forms.php:211
-#: widgets/fluent-forms/fluent-forms.php:451
-#: widgets/fluent-forms/fluent-forms.php:570
-#: widgets/fluent-forms/fluent-forms.php:1263
-#: widgets/fluent-forms/fluent-forms.php:2305 widgets/funfact/funfact.php:853
+#: widgets/fluent-forms/fluent-forms.php:215
+#: widgets/fluent-forms/fluent-forms.php:455
+#: widgets/fluent-forms/fluent-forms.php:574
+#: widgets/fluent-forms/fluent-forms.php:1267
+#: widgets/fluent-forms/fluent-forms.php:2309 widgets/funfact/funfact.php:853
 #: widgets/header-offcanvas/header-offcanvas.php:498
 #: widgets/header-search/header-search.php:330 widgets/heading/heading.php:442
 #: widgets/icon-box/icon-box.php:409
@@ -4232,8 +4173,8 @@ msgstr ""
 #: widgets/team/team.php:1589 widgets/testimonial/testimonial.php:958
 #: widgets/testimonial/testimonial.php:987
 #: widgets/testimonial/testimonial.php:1856 widgets/video/video.php:861
-#: widgets/we-forms/we-forms.php:406 widgets/wp-forms/wp-forms.php:121
-#: widgets/wp-forms/wp-forms.php:447
+#: widgets/we-forms/we-forms.php:410 widgets/wp-forms/wp-forms.php:126
+#: widgets/wp-forms/wp-forms.php:452
 msgid "Center"
 msgstr ""
 
@@ -4255,32 +4196,32 @@ msgstr ""
 
 #: widgets/back-to-top/back-to-top.php:219
 #: widgets/blog-posts/blog-posts.php:2827 widgets/button/button.php:234
-#: widgets/contact-form7/contact-form7.php:93
-#: widgets/contact-form7/contact-form7.php:135
-#: widgets/contact-form7/contact-form7.php:474
-#: widgets/contact-form7/contact-form7.php:484
-#: widgets/contact-form7/contact-form7.php:605
+#: widgets/contact-form7/contact-form7.php:99
+#: widgets/contact-form7/contact-form7.php:141
+#: widgets/contact-form7/contact-form7.php:480
+#: widgets/contact-form7/contact-form7.php:490
+#: widgets/contact-form7/contact-form7.php:611
 #: widgets/dual-button/dual-button.php:460
 #: widgets/dual-button/dual-button.php:680
 #: widgets/dual-button/dual-button.php:890
-#: widgets/fluent-forms/fluent-forms.php:261
-#: widgets/fluent-forms/fluent-forms.php:335
-#: widgets/fluent-forms/fluent-forms.php:543
-#: widgets/fluent-forms/fluent-forms.php:778
-#: widgets/fluent-forms/fluent-forms.php:1167
-#: widgets/fluent-forms/fluent-forms.php:1222
-#: widgets/fluent-forms/fluent-forms.php:1334
-#: widgets/fluent-forms/fluent-forms.php:1430
-#: widgets/fluent-forms/fluent-forms.php:1503
-#: widgets/fluent-forms/fluent-forms.php:1578
-#: widgets/fluent-forms/fluent-forms.php:1670
-#: widgets/fluent-forms/fluent-forms.php:1758
-#: widgets/fluent-forms/fluent-forms.php:1789
-#: widgets/fluent-forms/fluent-forms.php:1972
-#: widgets/fluent-forms/fluent-forms.php:2176
-#: widgets/fluent-forms/fluent-forms.php:2448
-#: widgets/fluent-forms/fluent-forms.php:2560
-#: widgets/fluent-forms/fluent-forms.php:2592 widgets/funfact/funfact.php:894
+#: widgets/fluent-forms/fluent-forms.php:265
+#: widgets/fluent-forms/fluent-forms.php:339
+#: widgets/fluent-forms/fluent-forms.php:547
+#: widgets/fluent-forms/fluent-forms.php:782
+#: widgets/fluent-forms/fluent-forms.php:1171
+#: widgets/fluent-forms/fluent-forms.php:1226
+#: widgets/fluent-forms/fluent-forms.php:1338
+#: widgets/fluent-forms/fluent-forms.php:1434
+#: widgets/fluent-forms/fluent-forms.php:1507
+#: widgets/fluent-forms/fluent-forms.php:1582
+#: widgets/fluent-forms/fluent-forms.php:1674
+#: widgets/fluent-forms/fluent-forms.php:1762
+#: widgets/fluent-forms/fluent-forms.php:1793
+#: widgets/fluent-forms/fluent-forms.php:1976
+#: widgets/fluent-forms/fluent-forms.php:2180
+#: widgets/fluent-forms/fluent-forms.php:2452
+#: widgets/fluent-forms/fluent-forms.php:2564
+#: widgets/fluent-forms/fluent-forms.php:2596 widgets/funfact/funfact.php:894
 #: widgets/funfact/funfact.php:1039 widgets/header-info/header-info.php:182
 #: widgets/header-search/header-search.php:396
 #: widgets/icon-box/icon-box.php:1313 widgets/icon-box/icon-box.php:1748
@@ -4305,9 +4246,9 @@ msgstr ""
 #: widgets/social-share/social-share.php:634 widgets/tab/tab.php:664
 #: widgets/team/team.php:1717 widgets/testimonial/testimonial.php:1098
 #: widgets/video/video.php:1082 widgets/video/video.php:1095
-#: widgets/we-forms/we-forms.php:146 widgets/wp-forms/wp-forms.php:94
-#: widgets/wp-forms/wp-forms.php:359 widgets/wp-forms/wp-forms.php:393
-#: widgets/wp-forms/wp-forms.php:501
+#: widgets/we-forms/we-forms.php:150 widgets/wp-forms/wp-forms.php:99
+#: widgets/wp-forms/wp-forms.php:364 widgets/wp-forms/wp-forms.php:398
+#: widgets/wp-forms/wp-forms.php:506
 msgid "Typography"
 msgstr ""
 
@@ -4344,18 +4285,18 @@ msgstr ""
 #: widgets/client-logo/client-logo.php:730
 #: widgets/client-logo/client-logo.php:1067
 #: widgets/client-logo/client-logo.php:1482
-#: widgets/contact-form7/contact-form7.php:312
-#: widgets/contact-form7/contact-form7.php:755
+#: widgets/contact-form7/contact-form7.php:318
+#: widgets/contact-form7/contact-form7.php:761
 #: widgets/dual-button/dual-button.php:439
 #: widgets/dual-button/dual-button.php:659
-#: widgets/fluent-forms/fluent-forms.php:590
-#: widgets/fluent-forms/fluent-forms.php:975
-#: widgets/fluent-forms/fluent-forms.php:1524
-#: widgets/fluent-forms/fluent-forms.php:1686
-#: widgets/fluent-forms/fluent-forms.php:1885
-#: widgets/fluent-forms/fluent-forms.php:2022
-#: widgets/fluent-forms/fluent-forms.php:2156
-#: widgets/fluent-forms/fluent-forms.php:2362 widgets/funfact/funfact.php:531
+#: widgets/fluent-forms/fluent-forms.php:594
+#: widgets/fluent-forms/fluent-forms.php:979
+#: widgets/fluent-forms/fluent-forms.php:1528
+#: widgets/fluent-forms/fluent-forms.php:1690
+#: widgets/fluent-forms/fluent-forms.php:1889
+#: widgets/fluent-forms/fluent-forms.php:2026
+#: widgets/fluent-forms/fluent-forms.php:2160
+#: widgets/fluent-forms/fluent-forms.php:2366 widgets/funfact/funfact.php:531
 #: widgets/funfact/funfact.php:636 widgets/header-search/header-search.php:130
 #: widgets/header-search/header-search.php:614
 #: widgets/icon-box/icon-box.php:575 widgets/icon-box/icon-box.php:972
@@ -4390,8 +4331,8 @@ msgstr ""
 #: widgets/testimonial/testimonial.php:1508
 #: widgets/testimonial/testimonial.php:2352 widgets/video/video.php:1288
 #: widgets/video/video.php:1430 widgets/video/video.php:1836
-#: widgets/we-forms/we-forms.php:180 widgets/we-forms/we-forms.php:506
-#: widgets/wp-forms/wp-forms.php:141 widgets/wp-forms/wp-forms.php:493
+#: widgets/we-forms/we-forms.php:184 widgets/we-forms/we-forms.php:510
+#: widgets/wp-forms/wp-forms.php:146 widgets/wp-forms/wp-forms.php:498
 msgid "Normal"
 msgstr ""
 
@@ -4409,13 +4350,13 @@ msgstr ""
 #: widgets/client-logo/client-logo.php:766
 #: widgets/client-logo/client-logo.php:1102
 #: widgets/client-logo/client-logo.php:1501
-#: widgets/contact-form7/contact-form7.php:365
-#: widgets/contact-form7/contact-form7.php:812
+#: widgets/contact-form7/contact-form7.php:371
+#: widgets/contact-form7/contact-form7.php:818
 #: widgets/dual-button/dual-button.php:580
 #: widgets/dual-button/dual-button.php:799
-#: widgets/fluent-forms/fluent-forms.php:1596
-#: widgets/fluent-forms/fluent-forms.php:2229
-#: widgets/fluent-forms/fluent-forms.php:2468 widgets/funfact/funfact.php:567
+#: widgets/fluent-forms/fluent-forms.php:1600
+#: widgets/fluent-forms/fluent-forms.php:2233
+#: widgets/fluent-forms/fluent-forms.php:2472 widgets/funfact/funfact.php:567
 #: widgets/funfact/funfact.php:691
 #: widgets/header-offcanvas/header-offcanvas.php:386
 #: widgets/header-offcanvas/header-offcanvas.php:613
@@ -4453,7 +4394,7 @@ msgstr ""
 #: widgets/testimonial/testimonial.php:1528
 #: widgets/testimonial/testimonial.php:2402 widgets/video/video.php:1319
 #: widgets/video/video.php:1457 widgets/video/video.php:1905
-#: widgets/we-forms/we-forms.php:538 widgets/wp-forms/wp-forms.php:592
+#: widgets/we-forms/we-forms.php:542 widgets/wp-forms/wp-forms.php:597
 msgid "Hover"
 msgstr ""
 
@@ -4696,13 +4637,13 @@ msgid "Read More Button"
 msgstr ""
 
 #: widgets/blog-posts/blog-posts.php:672 widgets/button/button.php:64
-#: widgets/contact-form7/contact-form7.php:84
+#: widgets/contact-form7/contact-form7.php:90
 #: widgets/countdown-timer/countdown-timer.php:420
 #: widgets/countdown-timer/countdown-timer.php:632
 #: widgets/countdown-timer/countdown-timer.php:908
 #: widgets/countdown-timer/countdown-timer.php:1183
 #: widgets/countdown-timer/countdown-timer.php:1459
-#: widgets/fluent-forms/fluent-forms.php:1146 widgets/icon-box/icon-box.php:226
+#: widgets/fluent-forms/fluent-forms.php:1150 widgets/icon-box/icon-box.php:226
 #: widgets/image-box/image-box.php:318
 #: widgets/image-comparison/image-comparison.php:100
 #: widgets/image-comparison/image-comparison.php:133
@@ -4711,7 +4652,7 @@ msgstr ""
 #: widgets/mail-chimp/mail-chimp.php:373 widgets/page-list/page-list.php:195
 #: widgets/page-list/page-list.php:891 widgets/pricing/pricing.php:382
 #: widgets/social/social.php:188 widgets/social-share/social-share.php:237
-#: widgets/team/team.php:258 widgets/we-forms/we-forms.php:256
+#: widgets/team/team.php:258 widgets/we-forms/we-forms.php:260
 msgid "Label"
 msgstr ""
 
@@ -4938,15 +4879,15 @@ msgstr ""
 #: widgets/category-list/category-list.php:273
 #: widgets/client-logo/client-logo.php:1255
 #: widgets/client-logo/client-logo.php:1345
-#: widgets/contact-form7/contact-form7.php:206
-#: widgets/contact-form7/contact-form7.php:263
-#: widgets/contact-form7/contact-form7.php:692
+#: widgets/contact-form7/contact-form7.php:212
+#: widgets/contact-form7/contact-form7.php:269
+#: widgets/contact-form7/contact-form7.php:698
 #: widgets/countdown-timer/countdown-timer.php:276
 #: widgets/countdown-timer/countdown-timer.php:1779
 #: widgets/dual-button/dual-button.php:962
-#: widgets/fluent-forms/fluent-forms.php:1343
-#: widgets/fluent-forms/fluent-forms.php:1438
-#: widgets/fluent-forms/fluent-forms.php:2060 widgets/funfact/funfact.php:1249
+#: widgets/fluent-forms/fluent-forms.php:1347
+#: widgets/fluent-forms/fluent-forms.php:1442
+#: widgets/fluent-forms/fluent-forms.php:2064 widgets/funfact/funfact.php:1249
 #: widgets/header-search/header-search.php:285 widgets/heading/heading.php:1005
 #: widgets/heading/heading.php:1179 widgets/icon-box/icon-box.php:1200
 #: widgets/image-box/image-box.php:426
@@ -5038,7 +4979,7 @@ msgstr ""
 #: widgets/blog-posts/blog-posts.php:2620
 #: widgets/client-logo/client-logo.php:1490
 #: widgets/client-logo/client-logo.php:1509
-#: widgets/fluent-forms/fluent-forms.php:1278
+#: widgets/fluent-forms/fluent-forms.php:1282
 #: widgets/testimonial/testimonial.php:1515
 #: widgets/testimonial/testimonial.php:1535
 msgid "Separator Color"
@@ -5081,16 +5022,16 @@ msgstr ""
 
 #: widgets/blog-posts/blog-posts.php:2783 widgets/button/button-handler.php:11
 #: widgets/button/button.php:202 widgets/button/button.php:601
-#: widgets/contact-form7/contact-form7.php:570
+#: widgets/contact-form7/contact-form7.php:576
 #: widgets/dual-button/dual-button.php:177
 #: widgets/dual-button/dual-button.php:306
-#: widgets/fluent-forms/fluent-forms.php:2142
+#: widgets/fluent-forms/fluent-forms.php:2146
 #: widgets/icon-box/icon-box.php:1279
 #: widgets/image-accordion/image-accordion.php:623
 #: widgets/image-box/image-box.php:303 widgets/image-box/image-box.php:1345
 #: widgets/mail-chimp/mail-chimp.php:997 widgets/pricing/pricing.php:376
 #: widgets/pricing/pricing.php:2115 widgets/pricing/pricing.php:2499
-#: widgets/video/video.php:921 widgets/we-forms/we-forms.php:349
+#: widgets/video/video.php:921 widgets/we-forms/we-forms.php:353
 msgid "Button"
 msgstr ""
 
@@ -5102,14 +5043,14 @@ msgstr ""
 #: widgets/blog-posts/blog-posts.php:2844
 #: widgets/blog-posts/blog-posts.php:2872 widgets/button/button.php:259
 #: widgets/button/button.php:288 widgets/category-list/category-list.php:416
-#: widgets/fluent-forms/fluent-forms.php:531
-#: widgets/fluent-forms/fluent-forms.php:609
-#: widgets/fluent-forms/fluent-forms.php:855
-#: widgets/fluent-forms/fluent-forms.php:1615
-#: widgets/fluent-forms/fluent-forms.php:2046
-#: widgets/fluent-forms/fluent-forms.php:2381
-#: widgets/fluent-forms/fluent-forms.php:2487
-#: widgets/fluent-forms/fluent-forms.php:2537
+#: widgets/fluent-forms/fluent-forms.php:535
+#: widgets/fluent-forms/fluent-forms.php:613
+#: widgets/fluent-forms/fluent-forms.php:859
+#: widgets/fluent-forms/fluent-forms.php:1619
+#: widgets/fluent-forms/fluent-forms.php:2050
+#: widgets/fluent-forms/fluent-forms.php:2385
+#: widgets/fluent-forms/fluent-forms.php:2491
+#: widgets/fluent-forms/fluent-forms.php:2541
 #: widgets/header-info/header-info.php:158 widgets/icon-box/icon-box.php:1393
 #: widgets/icon-box/icon-box.php:1457
 #: widgets/image-accordion/image-accordion.php:669
@@ -5127,11 +5068,11 @@ msgstr ""
 #: widgets/post-list/post-list.php:939 widgets/pricing/pricing.php:1473
 #: widgets/pricing/pricing.php:2220 widgets/pricing/pricing.php:2323
 #: widgets/tablepress/tablepress.php:342 widgets/tablepress/tablepress.php:517
-#: widgets/tablepress/tablepress.php:564 widgets/we-forms/we-forms.php:513
-#: widgets/we-forms/we-forms.php:545 widgets/wp-forms/wp-forms.php:82
-#: widgets/wp-forms/wp-forms.php:160 widgets/wp-forms/wp-forms.php:347
-#: widgets/wp-forms/wp-forms.php:402 widgets/wp-forms/wp-forms.php:522
-#: widgets/wp-forms/wp-forms.php:611 widgets/wp-forms/wp-forms.php:650
+#: widgets/tablepress/tablepress.php:564 widgets/we-forms/we-forms.php:517
+#: widgets/we-forms/we-forms.php:549 widgets/wp-forms/wp-forms.php:87
+#: widgets/wp-forms/wp-forms.php:165 widgets/wp-forms/wp-forms.php:352
+#: widgets/wp-forms/wp-forms.php:407 widgets/wp-forms/wp-forms.php:527
+#: widgets/wp-forms/wp-forms.php:616 widgets/wp-forms/wp-forms.php:655
 msgid "Text Color"
 msgstr ""
 
@@ -5230,8 +5171,8 @@ msgstr ""
 msgid "Hover Box Shadow"
 msgstr ""
 
-#: widgets/button/button.php:458 widgets/contact-form7/contact-form7.php:515
-#: widgets/fluent-forms/fluent-forms.php:1845
+#: widgets/button/button.php:458 widgets/contact-form7/contact-form7.php:521
+#: widgets/fluent-forms/fluent-forms.php:1849
 #: widgets/header-search/header-search.php:101
 #: widgets/mail-chimp/mail-chimp.php:969 widgets/nav-menu/nav-menu.php:681
 #: widgets/team/team.php:1149 widgets/team/team.php:2237
@@ -5624,55 +5565,55 @@ msgid "Separator"
 msgstr ""
 
 #: widgets/contact-form7/contact-form7-handler.php:11
-#: widgets/contact-form7/contact-form7.php:62
+#: widgets/contact-form7/contact-form7.php:68
 msgid "Contact Form 7"
 msgstr ""
 
-#: widgets/contact-form7/contact-form7.php:125
+#: widgets/contact-form7/contact-form7.php:131
 msgid "Hint"
 msgstr ""
 
-#: widgets/contact-form7/contact-form7.php:158
+#: widgets/contact-form7/contact-form7.php:164
 #: widgets/mail-chimp/mail-chimp.php:662
 msgid "Input"
 msgstr ""
 
-#: widgets/contact-form7/contact-form7.php:254
+#: widgets/contact-form7/contact-form7.php:260
 #: widgets/mail-chimp/mail-chimp.php:155
 msgid "Textarea"
 msgstr ""
 
-#: widgets/contact-form7/contact-form7.php:418
-#: widgets/fluent-forms/fluent-forms.php:798
+#: widgets/contact-form7/contact-form7.php:424
+#: widgets/fluent-forms/fluent-forms.php:802
 #: widgets/mail-chimp/mail-chimp.php:580 widgets/mail-chimp/mail-chimp.php:805
-#: widgets/ninja-forms/ninja-forms.php:473 widgets/we-forms/we-forms.php:216
-#: widgets/wp-forms/wp-forms.php:305
+#: widgets/ninja-forms/ninja-forms.php:473 widgets/we-forms/we-forms.php:220
+#: widgets/wp-forms/wp-forms.php:310
 msgid "Focus"
 msgstr ""
 
-#: widgets/contact-form7/contact-form7.php:506
-#: widgets/fluent-forms/fluent-forms.php:155
-#: widgets/fluent-forms/fluent-forms.php:844
+#: widgets/contact-form7/contact-form7.php:512
+#: widgets/fluent-forms/fluent-forms.php:159
+#: widgets/fluent-forms/fluent-forms.php:848
 #: widgets/mail-chimp/mail-chimp.php:175 widgets/mail-chimp/mail-chimp.php:177
 #: widgets/mail-chimp/mail-chimp.php:945
-#: widgets/ninja-forms/ninja-forms.php:569 widgets/wp-forms/wp-forms.php:384
+#: widgets/ninja-forms/ninja-forms.php:569 widgets/wp-forms/wp-forms.php:389
 msgid "Placeholder"
 msgstr ""
 
-#: widgets/contact-form7/contact-form7.php:545
+#: widgets/contact-form7/contact-form7.php:551
 #: widgets/header-search/header-search.php:381
 #: widgets/mail-chimp/mail-chimp.php:954
 msgid "Placeholder Color"
 msgstr ""
 
-#: widgets/contact-form7/contact-form7.php:650
+#: widgets/contact-form7/contact-form7.php:656
 #: widgets/header-search/header-search.php:255 widgets/social/social.php:549
 #: widgets/social-share/social-share.php:515 widgets/team/team.php:1170
 #: widgets/team/team.php:1725 widgets/team/team.php:2271
 msgid "Use Height Width"
 msgstr ""
 
-#: widgets/contact-form7/contact-form7.php:722
+#: widgets/contact-form7/contact-form7.php:728
 #: widgets/countdown-timer/countdown-timer.php:300
 #: widgets/countdown-timer/countdown-timer.php:1808
 #: widgets/header-search/header-search.php:303
@@ -5874,7 +5815,7 @@ msgstr ""
 msgid "Or"
 msgstr ""
 
-#: widgets/dual-button/dual-button.php:109 widgets/we-forms/we-forms.php:369
+#: widgets/dual-button/dual-button.php:109 widgets/we-forms/we-forms.php:373
 msgid "Button Width"
 msgstr ""
 
@@ -5966,89 +5907,89 @@ msgstr ""
 msgid "Fluent Forms"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:55
+#: widgets/fluent-forms/fluent-forms.php:59
 msgid "Please install the 'Fluent Forms' plugin."
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:65
+#: widgets/fluent-forms/fluent-forms.php:69
 msgid "Select a Fluent Form"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:82
-#: widgets/fluent-forms/fluent-forms.php:90
+#: widgets/fluent-forms/fluent-forms.php:86
+#: widgets/fluent-forms/fluent-forms.php:94
 msgid "Fluent Form"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:101
+#: widgets/fluent-forms/fluent-forms.php:105
 msgid "Custom Title & Description"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:143
-#: widgets/fluent-forms/fluent-forms.php:523
-#: widgets/ninja-forms/ninja-forms.php:164 widgets/wp-forms/wp-forms.php:74
+#: widgets/fluent-forms/fluent-forms.php:147
+#: widgets/fluent-forms/fluent-forms.php:527
+#: widgets/ninja-forms/ninja-forms.php:164 widgets/wp-forms/wp-forms.php:79
 msgid "Labels"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:170
-#: widgets/ninja-forms/ninja-forms.php:855 widgets/wp-forms/wp-forms.php:642
+#: widgets/fluent-forms/fluent-forms.php:174
+#: widgets/ninja-forms/ninja-forms.php:855 widgets/wp-forms/wp-forms.php:647
 msgid "Errors"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:177
+#: widgets/fluent-forms/fluent-forms.php:181
 #: widgets/ninja-forms/ninja-forms.php:863
 msgid "Error Messages"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:192
+#: widgets/fluent-forms/fluent-forms.php:196
 #: widgets/ninja-forms/ninja-forms.php:78
 msgid "Title & Description"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:384
+#: widgets/fluent-forms/fluent-forms.php:388
 msgid "Form Container"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:404
+#: widgets/fluent-forms/fluent-forms.php:408
 msgid "Link Color"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:416
+#: widgets/fluent-forms/fluent-forms.php:420
 msgid "Max Width"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:554
-#: widgets/ninja-forms/ninja-forms.php:246 widgets/wp-forms/wp-forms.php:105
+#: widgets/fluent-forms/fluent-forms.php:558
+#: widgets/ninja-forms/ninja-forms.php:246 widgets/wp-forms/wp-forms.php:110
 msgid "Input & Textarea"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:645
-#: widgets/fluent-forms/fluent-forms.php:908
+#: widgets/fluent-forms/fluent-forms.php:649
+#: widgets/fluent-forms/fluent-forms.php:912
 #: widgets/ninja-forms/ninja-forms.php:323
 msgid "Text Indent"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:670
-#: widgets/ninja-forms/ninja-forms.php:381 widgets/we-forms/we-forms.php:76
-#: widgets/wp-forms/wp-forms.php:203
+#: widgets/fluent-forms/fluent-forms.php:674
+#: widgets/ninja-forms/ninja-forms.php:381 widgets/we-forms/we-forms.php:80
+#: widgets/wp-forms/wp-forms.php:208
 msgid "Input Width"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:689
+#: widgets/fluent-forms/fluent-forms.php:693
 msgid "Input Height"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:708
-#: widgets/ninja-forms/ninja-forms.php:401 widgets/wp-forms/wp-forms.php:230
+#: widgets/fluent-forms/fluent-forms.php:712
+#: widgets/ninja-forms/ninja-forms.php:401 widgets/wp-forms/wp-forms.php:235
 msgid "Textarea Width"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:727
-#: widgets/ninja-forms/ninja-forms.php:420 widgets/wp-forms/wp-forms.php:249
+#: widgets/fluent-forms/fluent-forms.php:731
+#: widgets/ninja-forms/ninja-forms.php:420 widgets/wp-forms/wp-forms.php:254
 msgid "Textarea Height"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:758
-#: widgets/fluent-forms/fluent-forms.php:1983 widgets/funfact/funfact.php:903
+#: widgets/fluent-forms/fluent-forms.php:762
+#: widgets/fluent-forms/fluent-forms.php:1987 widgets/funfact/funfact.php:903
 #: widgets/funfact/funfact.php:947 widgets/icon-box/icon-box.php:1133
 #: widgets/image-box/image-box.php:1180 widgets/image-box/image-box.php:1267
 #: widgets/nav-menu/nav-menu.php:815 widgets/ninja-forms/ninja-forms.php:215
@@ -6057,26 +5998,26 @@ msgstr ""
 msgid "Spacing"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:873
+#: widgets/fluent-forms/fluent-forms.php:877
 msgid "Radio & Checkbox"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:881
-#: widgets/fluent-forms/fluent-forms.php:1490
-#: widgets/fluent-forms/fluent-forms.php:1957
+#: widgets/fluent-forms/fluent-forms.php:885
+#: widgets/fluent-forms/fluent-forms.php:1494
+#: widgets/fluent-forms/fluent-forms.php:1961
 msgid "Label Color"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:894
-#: widgets/fluent-forms/fluent-forms.php:899 widgets/we-forms/we-forms.php:297
+#: widgets/fluent-forms/fluent-forms.php:898
+#: widgets/fluent-forms/fluent-forms.php:903 widgets/we-forms/we-forms.php:301
 msgid "Label Typography"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:936
+#: widgets/fluent-forms/fluent-forms.php:940
 msgid "Custom Styles"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1000 widgets/heading/heading.php:521
+#: widgets/fluent-forms/fluent-forms.php:1004 widgets/heading/heading.php:521
 #: widgets/heading/heading.php:1280
 #: widgets/image-accordion/image-accordion.php:854
 #: widgets/image-box/image-box.php:760 widgets/tablepress/tablepress.php:250
@@ -6084,125 +6025,125 @@ msgstr ""
 msgid "Border Width"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1037
+#: widgets/fluent-forms/fluent-forms.php:1041
 msgid "Checkbox"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1063
+#: widgets/fluent-forms/fluent-forms.php:1067
 msgid "Radio Buttons"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1091
+#: widgets/fluent-forms/fluent-forms.php:1095
 msgid "Checked"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1138
+#: widgets/fluent-forms/fluent-forms.php:1142
 msgid "Section Break"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1292
+#: widgets/fluent-forms/fluent-forms.php:1296
 msgid "Checkbox Grid"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1300
+#: widgets/fluent-forms/fluent-forms.php:1304
 msgid "Grid Table Head"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1384
+#: widgets/fluent-forms/fluent-forms.php:1388
 msgid "Grid Table Item"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1417
+#: widgets/fluent-forms/fluent-forms.php:1421
 msgid "Odd Item Background Color"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1482
+#: widgets/fluent-forms/fluent-forms.php:1486
 msgid "Address Line"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1514
+#: widgets/fluent-forms/fluent-forms.php:1518
 msgid "Image Upload"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1650
+#: widgets/fluent-forms/fluent-forms.php:1654
 msgid "Range Slider"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1658
+#: widgets/fluent-forms/fluent-forms.php:1662
 msgid "Counter Color"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1675
+#: widgets/fluent-forms/fluent-forms.php:1679
 msgid "Counter Typography"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1729
+#: widgets/fluent-forms/fluent-forms.php:1733
 msgid "Net Promoter Score"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1737
+#: widgets/fluent-forms/fluent-forms.php:1741
 msgid "Label:"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1767
+#: widgets/fluent-forms/fluent-forms.php:1771
 msgid "Input:"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1820
+#: widgets/fluent-forms/fluent-forms.php:1824
 msgid "Hover Border Color"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1837
+#: widgets/fluent-forms/fluent-forms.php:1841
 #: widgets/testimonial/testimonial.php:1122
 msgid "Rating"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1864
+#: widgets/fluent-forms/fluent-forms.php:1868
 msgid "Gap"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1927
+#: widgets/fluent-forms/fluent-forms.php:1931
 msgid "Pagination"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1935
+#: widgets/fluent-forms/fluent-forms.php:1939
 msgid "Progressbar Label"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1943
+#: widgets/fluent-forms/fluent-forms.php:1947
 #: widgets/page-list/page-list.php:183
 msgid "Show Label"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:1999
+#: widgets/fluent-forms/fluent-forms.php:2003
 msgid "Progressbar"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:2007
+#: widgets/fluent-forms/fluent-forms.php:2011
 msgid "Show Progressbar"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:2111
+#: widgets/fluent-forms/fluent-forms.php:2115
 msgid "Filled"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:2289
-#: widgets/ninja-forms/ninja-forms.php:595 widgets/wp-forms/wp-forms.php:417
+#: widgets/fluent-forms/fluent-forms.php:2293
+#: widgets/ninja-forms/ninja-forms.php:595 widgets/wp-forms/wp-forms.php:422
 msgid "Submit Button"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:2428
+#: widgets/fluent-forms/fluent-forms.php:2432
 #: widgets/image-box/image-box.php:541
 msgid "Margin Top"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:2518
+#: widgets/fluent-forms/fluent-forms.php:2522
 #: widgets/mail-chimp/mail-chimp.php:356
 #: widgets/ninja-forms/ninja-forms.php:824
 msgid "Success Message"
 msgstr ""
 
-#: widgets/fluent-forms/fluent-forms.php:2571
+#: widgets/fluent-forms/fluent-forms.php:2575
 msgid "Error Message"
 msgstr ""
 
@@ -6562,9 +6503,9 @@ msgid "Size (px)"
 msgstr ""
 
 #: widgets/header-search/header-search.php:701
-#: widgets/header-search/header-search.php:703
-#: widgets/header-search/header-search.php:721
-#: widgets/header-search/header-search.php:726
+#: widgets/header-search/header-search.php:707
+#: widgets/header-search/header-search.php:725
+#: widgets/header-search/header-search.php:730
 msgid "Search"
 msgstr ""
 
@@ -6759,6 +6700,10 @@ msgstr ""
 msgid "Separator color"
 msgstr ""
 
+#: widgets/heading/heading.php:1266
+msgid "Text color"
+msgstr ""
+
 #: widgets/icon-box/icon-box-handler.php:11 widgets/icon-box/icon-box.php:56
 msgid "Icon Box"
 msgstr ""
@@ -6829,6 +6774,10 @@ msgstr ""
 #: widgets/icon-box/icon-box.php:401 widgets/piechart/piechart.php:339
 #: widgets/pricing/pricing.php:1798
 msgid "Content Alignment"
+msgstr ""
+
+#: widgets/icon-box/icon-box.php:446 widgets/icon-box/icon-box.php:1666
+msgid "Badge"
 msgstr ""
 
 #: widgets/icon-box/icon-box.php:454
@@ -7269,11 +7218,11 @@ msgstr ""
 msgid "Go to slide {{index}}"
 msgstr ""
 
-#: widgets/lottie/json-handler.php:72
+#: widgets/lottie/json-handler.php:83
 msgid "The uploaded"
 msgstr ""
 
-#: widgets/lottie/json-handler.php:74
+#: widgets/lottie/json-handler.php:85
 msgid "file is not supported. Please upload a valid JSON file"
 msgstr ""
 
@@ -7803,8 +7752,8 @@ msgstr ""
 msgid "Ninja Form"
 msgstr ""
 
-#: widgets/ninja-forms/ninja-forms.php:59 widgets/we-forms/we-forms.php:55
-#: widgets/wp-forms/wp-forms.php:60
+#: widgets/ninja-forms/ninja-forms.php:59 widgets/we-forms/we-forms.php:59
+#: widgets/wp-forms/wp-forms.php:65
 msgid "Select Your Form"
 msgstr ""
 
@@ -7812,7 +7761,7 @@ msgstr ""
 msgid "Required Fields Notice"
 msgstr ""
 
-#: widgets/ninja-forms/ninja-forms.php:519 widgets/wp-forms/wp-forms.php:339
+#: widgets/ninja-forms/ninja-forms.php:519 widgets/wp-forms/wp-forms.php:344
 msgid "Field Description"
 msgstr ""
 
@@ -9139,6 +9088,14 @@ msgstr ""
 msgid "Nav"
 msgstr ""
 
+#: widgets/testimonial/testimonial.php:2234
+msgid "Prev"
+msgstr ""
+
+#: widgets/testimonial/testimonial.php:2256
+msgid "Next"
+msgstr ""
+
 #: widgets/video/parts/video-button.php:54
 msgid "Play video"
 msgstr ""
@@ -9339,47 +9296,47 @@ msgstr ""
 msgid "We Forms"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:48
+#: widgets/we-forms/we-forms.php:52
 msgid "weForm"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:68
+#: widgets/we-forms/we-forms.php:72
 msgid "Fields"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:108
+#: widgets/we-forms/we-forms.php:112
 msgid "Input Spacing"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:154
+#: widgets/we-forms/we-forms.php:158
 msgid "Input Text Color"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:165
+#: widgets/we-forms/we-forms.php:169
 msgid "Input Placeholder Color"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:306
+#: widgets/we-forms/we-forms.php:310
 msgid "Help Text Typography"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:314
+#: widgets/we-forms/we-forms.php:318
 msgid "Label Text Color"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:325
+#: widgets/we-forms/we-forms.php:329
 msgid "Required Label Color"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:336
+#: widgets/we-forms/we-forms.php:340
 msgid "Help Text Color"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:357
+#: widgets/we-forms/we-forms.php:361
 msgid "Button Full Width?"
 msgstr ""
 
-#: widgets/we-forms/we-forms.php:398
+#: widgets/we-forms/we-forms.php:402
 msgid "Button Position"
 msgstr ""
 
@@ -9398,7 +9355,7 @@ msgstr ""
 msgid "Wp Forms"
 msgstr ""
 
-#: widgets/wp-forms/wp-forms.php:53
+#: widgets/wp-forms/wp-forms.php:58
 msgid "wpForm"
 msgstr ""
 

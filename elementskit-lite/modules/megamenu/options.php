@@ -73,10 +73,6 @@ class Options {
 		return $this->current_menu_id;
 	}
 	
-	public static function get_icons() {
-		return include \ElementsKit_Lite::module_dir() . 'elementskit-icon-pack/icon-list.php';
-	}    
-
 	function options_menu_item() {
 		$screen = get_current_screen();
 		if ( $screen->base != 'nav-menus' ) {

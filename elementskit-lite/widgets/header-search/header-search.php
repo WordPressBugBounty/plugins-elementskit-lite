@@ -699,6 +699,10 @@ class ElementsKit_Widget_Header_Search extends Widget_Base
 		// Persistent accessible name for the search field: reuse the placeholder text
 		// when set (placeholders alone are an unreliable label), otherwise "Search".
 		$ekit_search_field_label = ( '' !== trim( (string) $placeholder_and_label ) ) ? $placeholder_and_label : esc_html__( 'Search', 'elementskit-lite' );
+		// The ?s= value is visitor input printed inside the_content. esc_attr() leaves [ and ] alone,
+		// so encode them the way core's do_shortcodes_in_html_tags() does; otherwise the later
+		// do_shortcode() pass would run any shortcode a visitor puts in the URL.
+		$ekit_search_query = strtr( get_search_query( false ), array( '[' => '&#91;', ']' => '&#93;' ) );
         ?>
         <a href="#ekit_modal-popup-<?php echo esc_attr($this->get_id()); ?>" class="ekit_navsearch-button ekit-modal-popup" role="button" aria-haspopup="dialog" aria-label="<?php echo esc_attr__( 'Search', 'elementskit-lite' ); ?>">
             <?php
@@ -722,7 +726,7 @@ class ElementsKit_Widget_Header_Search extends Widget_Base
             <div class="ekit-search-panel">
             <!-- Polylang search - thanks to Alain Melsens -->
                 <form role="search" method="get" class="ekit-search-group" action="<?php echo esc_url( $ekit_search_link ); ?>">
-                    <input type="search" class="ekit_search-field" aria-label="<?php echo esc_attr($ekit_search_field_label); ?>" placeholder="<?php echo esc_attr($placeholder_and_label); ?>" value="<?php echo esc_attr(get_search_query()); ?>" name="s">
+                    <input type="search" class="ekit_search-field" aria-label="<?php echo esc_attr($ekit_search_field_label); ?>" placeholder="<?php echo esc_attr($placeholder_and_label); ?>" value="<?php echo esc_attr( $ekit_search_query ); ?>" name="s">
 					<button type="submit" class="ekit_search-button" aria-label="<?php echo esc_attr__( 'Search', 'elementskit-lite' ); ?>">
                         <?php
                             // new icon

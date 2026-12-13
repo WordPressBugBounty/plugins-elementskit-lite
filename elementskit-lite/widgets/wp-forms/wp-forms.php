@@ -44,8 +44,13 @@ class ElementsKit_Widget_Wp_Forms extends Widget_Base {
 		return ['ekit-wp-forms'];
 	}
 
+    /**
+     * WPForms output is per-request (submitted values reflected after a failed
+     * non-AJAX submit, tokens, messages). It must never be stored in Elementor's
+     * element cache, or one visitor's input would be served to everyone.
+     */
     protected function is_dynamic_content(): bool {
-        return false;
+        return true;
     }
     protected function register_controls() {
         $this->start_controls_section(

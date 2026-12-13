@@ -11,6 +11,12 @@ class Init {
 	
 	public $url;
 		
+	/**
+	 * Version of the menu item extension hooks (elementskit/megamenu/*).
+	 * Extensions check it before attaching, so they skip older Lite versions.
+	 */
+	const EXTENSION_API = 1;
+
 	public static $menuitem_settings_key = 'elementskit_menuitem_settings';
 	public static $megamenu_settings_key = 'megamenu_settings';
 	
@@ -45,8 +51,8 @@ class Init {
 	public function enqueue_styles() {
 		$screen = get_current_screen();
 		if ( $screen->base == 'nav-menus' ) {
-			wp_enqueue_style( 'wp-color-picker' );
-			wp_enqueue_style( 'fonticonpicker', $this->url . 'assets/css/jquery.fonticonpicker.css', false, \ElementsKit_Lite::version() );
+			// registered only: extensions that add menu item options enqueue it
+			wp_register_style( 'fonticonpicker', $this->url . 'assets/css/jquery.fonticonpicker.css', false, \ElementsKit_Lite::version() );
 			wp_enqueue_style( 'elementskit-menu-admin-style', $this->url . 'assets/css/admin-style.css', false, \ElementsKit_Lite::version() );
 		}
 	}
@@ -54,19 +60,9 @@ class Init {
 	public function enqueue_scripts() {
 		$screen = get_current_screen();
 		if ( $screen->base == 'nav-menus' ) {
-			wp_enqueue_script( 'fonticonpicker', \ElementsKit_Lite::plugin_url() . 'assets/libs/fonticonpicker/jquery.fonticonpicker.min.js', array( 'jquery' ), \ElementsKit_Lite::version(), true );
-			wp_enqueue_script( 'elementskit-menu-admin-script', $this->url . 'assets/js/admin-script.js', array( 'jquery', 'wp-color-picker' ), \ElementsKit_Lite::version(), true );
-
-			// fontIconPicker builds its pager markup in JS, so the labels the
-			// script adds to the icon-only arrows have to be handed to it here
-			wp_localize_script(
-				'elementskit-menu-admin-script',
-				'elementskit_megamenu_i18n',
-				array(
-					'prev' => __( 'Prev', 'elementskit-lite' ),
-					'next' => __( 'Next', 'elementskit-lite' ),
-				)
-			);
+			// registered only: extensions that add menu item options enqueue it
+			wp_register_script( 'fonticonpicker', \ElementsKit_Lite::plugin_url() . 'assets/libs/fonticonpicker/jquery.fonticonpicker.min.js', array( 'jquery' ), \ElementsKit_Lite::version(), true );
+			wp_enqueue_script( 'elementskit-menu-admin-script', $this->url . 'assets/js/admin-script.js', array( 'jquery' ), \ElementsKit_Lite::version(), true );
 		}
 	}
 }

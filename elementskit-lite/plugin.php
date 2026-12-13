@@ -323,22 +323,15 @@ class Plugin {
 		}
 
 		/**
-		 * Initializes the Template Library of the Gutenkit plugin
+		 * GutenKit template library button in the block editor.
 		 *
-		 * This code block checks if certain conditions are met and then initializes the Template Library of the Gutenkit plugin.
-		 *
-		 * Conditions:
-		 * - The action 'edit_with_gutenkit_loaded' has not been performed yet.
-		 * - The class '\ElementsKit_Lite\Libs\Template_Library\Init' exists.
-		 * - The setting 'ekit_user_consent_for_banner' in the Utils class is set to 'yes'.
-		 * - The plugin 'gutenkit-blocks-addon' is not active or install.
-		 *
-		 * If any of the above conditions are met, the Template Library is initialized by creating a new instance of
-		 * the class '\ElementsKit_Lite\Libs\Template_Library\Init'.
+		 * Only with the 'ekit_user_consent_for_banner' setting on. Loaded while
+		 * GutenKit is active too: the button then steps aside for GutenKit's own
+		 * one and only opens GutenKit's library after an install from it.
 		 *
 		 * @since 3.1.4
 		 */
-		if ($user_consent && class_exists('\ElementsKit_Lite\Libs\Template_Library\Init') && !did_action('gutenkit/init')) {
+		if ($user_consent && class_exists('\ElementsKit_Lite\Libs\Template_Library\Init')) {
 			new \ElementsKit_Lite\Libs\Template_Library\Init();
 		}
 	}

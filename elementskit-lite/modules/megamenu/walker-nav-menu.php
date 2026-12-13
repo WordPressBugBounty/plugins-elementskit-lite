@@ -30,17 +30,21 @@ class ElementsKit_Menu_Walker extends \Walker_Nav_Menu {
 			'menu_id'                         => null,
 			'menu_has_child'                  => '',
 			'menu_enable'                     => 0,
-			'menu_icon'                       => '',
-			'menu_icon_color'                 => '',
-			'menu_badge_text'                 => '',
-			'menu_badge_color'                => '',
-			'menu_badge_background'           => '',
-			'mobile_submenu_content_type'     => 'builder_content',
 			'vertical_megamenu_position_type' => 'relative_position',
 			'vertical_menu_width'             => '',
 			'megamenu_width_type'             => 'default_width',
 			'megamenu_ajax_load'              => 'no',
 		);
+
+		/**
+		 * Filters the default menu item settings.
+		 *
+		 * Extensions that save their own menu item fields add their defaults here.
+		 *
+		 * @param array $default Default settings.
+		 */
+		$default = apply_filters( 'elementskit/megamenu/menuitem_default_settings', $default );
+
 		return array_merge( $default, $data );
 	}
 
@@ -176,7 +180,14 @@ class ElementsKit_Menu_Walker extends \Walker_Nav_Menu {
 			$class_names .= ' elementskit-megamenu-has';
 		}
 
-		if ( $item_meta['mobile_submenu_content_type'] == 'builder_content' ) {
+		/**
+		 * Filters whether the item shows its megamenu builder content on mobile.
+		 *
+		 * @param bool    $builder_content True to show the builder content, false for the WP submenu list.
+		 * @param array   $item_meta       Menu item settings.
+		 * @param \WP_Post $item            Menu item.
+		 */
+		if ( apply_filters( 'elementskit/megamenu/item_mobile_builder_content', true, $item_meta, $item ) ) {
 			$class_names .= ' elementskit-mobile-builder-content';
 		}
 
@@ -304,20 +315,16 @@ class ElementsKit_Menu_Walker extends \Walker_Nav_Menu {
 		$item_output .= '<a' . $attributes . '>';
 
 		if ( $this->is_megamenu( $args->menu ) == 1 ) {
-			// add badge text
-			if ( $item_meta['menu_badge_text'] != '' ) {
-				$badge_background   = sanitize_hex_color( $item_meta['menu_badge_background'] );
-				$badge_color        = sanitize_hex_color( $item_meta['menu_badge_color'] );
-				$badge_style        = 'background:' . $badge_background . '; color:' . $badge_color;
-				$badge_carret_style = 'border-top-color:' . $badge_background;
-				$item_output       .= '<span style="' . esc_attr( $badge_style ) . '" class="ekit-menu-badge">' . esc_html( $item_meta['menu_badge_text'] ) . '<i style="' . esc_attr( $badge_carret_style ) . '" class="ekit-menu-badge-arrow"></i></span>';
-			}
-
-			// add menu icon & style
-			if ( $item_meta['menu_icon'] != '' ) {
-				$icon_style   = 'color:' . sanitize_hex_color( $item_meta['menu_icon_color'] );
-				$item_output .= '<i class="ekit-menu-icon ' . esc_attr( $item_meta['menu_icon'] ) . '" style="' . esc_attr( $icon_style ) . '" aria-hidden="true"></i>';
-			}
+			/**
+			 * Filters the markup printed inside a megamenu item's link, before its title.
+			 *
+			 * @param string   $html      Markup to print. Must be escaped.
+			 * @param array    $item_meta Menu item settings.
+			 * @param \WP_Post $item      Menu item.
+			 * @param \stdClass $args      wp_nav_menu() arguments.
+			 * @param int      $depth     Depth of the menu item.
+			 */
+			$item_output .= apply_filters( 'elementskit/megamenu/item_link_before_title', '', $item_meta, $item, $args, $depth );
 		}
 
 		/** This filter is documented in wp-includes/post-template.php */
